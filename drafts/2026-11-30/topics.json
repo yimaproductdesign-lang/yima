@@ -1,0 +1,154 @@
+{
+  "date": "2026-11-30",
+  "T": {
+    "topic_fa": "اسپاتیفای رپد: بزرگ‌ترین تبلیغ سال اسپاتیفای را خود کاربرها می‌سازند و مجانی پست می‌کنند؛ پارسال ۲۰۰ میلیون نفر در یک روز و ۵۰۰ میلیون اشتراک‌گذاری",
+    "topic_en": "Spotify Wrapped: Spotify's biggest ad of the year is made by its users, from their own data, and posted for free. Last year: 200 million people in one day, 500 million shares",
+    "topic_type": 3,
+    "pillar": "brand_ritual_earned_media",
+    "central_tension_fa": "همه فکر می‌کنند بهترین تبلیغ را برند می‌سازد؛ ولی پربازدیدترین تبلیغ هر دسامبر اصلاً تبلیغ نیست. اسپاتیفای به هر کاربر یک آینه می‌دهد و آدم‌ها خودشان را پست می‌کنند، نه اسپاتیفای را. رقبا کپی‌اش کردند، ولی آینه را نه، فقط قابش را.",
+    "central_tension_en": "We assume the best ads are made by brands. Every December the most-shared ad on the internet isn't an ad at all. Spotify hands each user a mirror, and people post themselves, not Spotify. Rivals copied the frame; nobody copied the mirror.",
+    "working_hook_fa": "پربازدیدترین تبلیغ این ماه را شما می‌سازید. و اسپاتیفای یک ریال هم بابتش نمی‌دهد.",
+    "working_hook_en": "This month's most-shared ad will be made by you. Spotify won't pay you a cent.",
+    "cover_idea": {
+      "kicker_fa": "راز اسپاتیفای رپد",
+      "kicker_en": "The Wrapped trick",
+      "title_fa": [
+        "تبلیغش را",
+        "*شما* می‌سازید."
+      ],
+      "title_en": [
+        "You make",
+        "*their* ad."
+      ],
+      "object": "a wrapped gift box whose ribbon is a headphone cable; lid slightly open with a mirror inside (monochrome, no logo)"
+    },
+    "key_sources": [
+      {
+        "url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day",
+        "publisher": "TechCrunch",
+        "date": "2025-12-04",
+        "claim": "Wrapped 2025: 200M+ engaged users (viewed at least one story) in the first 24 hours; in 2024 it took 62 hours to reach 200M. 500M+ shares (in-app shares, screenshots, downloads), up 41% YoY. Credited to Spotify's announcement."
+      },
+      {
+        "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase",
+        "publisher": "Music Business Worldwide",
+        "date": "2025-12-08",
+        "claim": "Same 200M/24h and ~500M shares (+41%) figures; Apple Music Replay and YouTube Music recap since 2019, Amazon Music Delivered since 2024. Marc Hazan (Spotify SVP Marketing) verbatim: 'This year, we pushed to make Wrapped bigger, bolder, and rooted in human creativity and connection.'"
+      },
+      {
+        "url": "https://newsroom.spotify.com/?p=32167",
+        "publisher": "Spotify Newsroom (official)",
+        "date": "2024-12 (date not shown in fetch)",
+        "claim": "2015 first version 'Spotify Year in Music' drew more than 5 million unique users; 2016 rebranded 'Wrapped'; 2019 built into the app; 2023 engaged 227 million monthly active users."
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+        "publisher": "Wikipedia (secondary; used only for timeline and pointers)",
+        "date": "living page",
+        "claim": "Story format modelled on social media stories from 2019, shareable to Instagram; lists copycats (Apple Music Replay, Tidal, YouTube Music, Deezer, Steam, Discord); cites The Atlantic (2018) calling it 'a masterful coup of free advertising' and privacy critiques (CNN 2021). Atlantic quote NOT read at primary level — do not put on screen without checking."
+      },
+      {
+        "url": "https://sg.finance.yahoo.com/news/spotify-says-thanks-2016-weird-104243220.html",
+        "publisher": "Yahoo Finance SG",
+        "date": "2016-11-29",
+        "claim": "'Thanks 2016, it's been weird' — Spotify's largest ad campaign at the time, 14 markets, in-house team, data-driven billboards. Verbatim line: 'Dear person in the Theater District who listened to the Hamilton soundtrack 5,376 times this year. Can you get us tickets?'"
+      },
+      {
+        "url": "https://www.bandt.com.au/spotify-says-thanks-2016-weird-witty-home-ad-campaign/",
+        "publisher": "B&T",
+        "date": "2016-11-30",
+        "claim": "Same campaign, 14 markets listed; quotes the UK Brexit-day and US playlist billboard lines (political — keep off screen)."
+      },
+      {
+        "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/",
+        "publisher": "Official Charts",
+        "date": "2026-11-27",
+        "claim": "Spotify has NOT announced a Wrapped 2026 date; past launches 29 Nov–4 Dec (2025: 3 Dec). The article's own guess is 2 Dec 2026 — a prediction, not a fact."
+      },
+      {
+        "url": "https://www.slashgear.com/1731101/spotify-wrapped-history-untold-story-creator-no-credit",
+        "publisher": "SlashGear",
+        "date": "2024-12-12",
+        "claim": "Year in Music (2015) was a separate website; moved into the app in 2019. Notes an ex-intern's claim she pitched the Story format, denied by Spotify (disputed — do not use)."
+      }
+    ],
+    "music_mood": "dark",
+    "framing_note": "Type 3 (secret behind a familiar brand) with a timely hook: Wrapped lands every year between 29 Nov and 4 Dec; 2026 date NOT announced — never state one ('any day now, like every December'). Spine: (1) Hook: this month's most-shared ad is made by you, unpaid. (2) Last year: 200 million people opened it in the first 24 hours; 500 million shares (Spotify's figures; shares include screenshots) — show ONE number on screen (500 million shares), the other in voice or caption. (3) It started small: 2015 'Year in Music', a separate website, ~5 million users. (4) 2016: Spotify put user data on billboards in 14 markets — 'Dear person in the Theater District who listened to the Hamilton soundtrack 5,376 times this year. Can you get us tickets?' (5) The switch (2019): Wrapped moved into the app in a story format made for Instagram. The billboard moved into your pocket. (6) Why it works: people don't share ads, they share themselves — identity, a little vanity, a yearly ritual. (7) Apple, YouTube and Amazon made their own versions; Wrapped is still the one people wait for (say 'rivals copied the format', no ranking claim beyond that). (8) Honest beat: critics have called it free advertising built on your data — one line, then land. (9) Lesson: give your customer a mirror, not a megaphone. What could you show customers about themselves that they'd want to post? Rules: never draw the Spotify logo or Wrapped graphics with AI; real logo/key visual only from owner uploads (T-a), framed and credited 'Image: Spotify'; billboard photo T-b framed, credited 'Image: Spotify (2016 campaign)'. Political billboard lines (Brexit, Jeb Bush) stay off. Do not use the disputed intern-origin story. Do not call Wrapped 2026 viral before it launches. No phone UI that imitates Spotify's real interface — use a blank phone mockup + real uploaded visual. Never name the UAE, Dubai or any emirate.",
+    "image_requests": [
+      {
+        "id": "T-a",
+        "description": "تصویر رسمی لوگو/کاور «Spotify Wrapped 2025» (تصویر اصلی بالای مقاله با اعتبار Image Credits: Spotify) را ذخیره کن",
+        "page_url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day",
+        "scene_idea": "S2: '200 million people in one day' — the real Wrapped visual framed on a dark scene, then it multiplies into a grid of shares"
+      },
+      {
+        "id": "T-b",
+        "description": "عکس بیلبورد اسپاتیفای از کمپین ۲۰۱۶ («A Spotify ad in the US»، اعتبار: Spotify) را از همین مقاله ذخیره کن",
+        "page_url": "https://sg.finance.yahoo.com/news/spotify-says-thanks-2016-weird-104243220.html",
+        "scene_idea": "S4: 2016 data billboards — the real billboard framed, before the Hamilton line types on screen"
+      }
+    ],
+    "object_plan": [
+      {
+        "object": "gift box tied with a ribbon (ribbon ends like a headphone cable)",
+        "line_idea": "Hook/cover: Wrapped — a present you open, and the present is you",
+        "reuse_path_or_new": "new (gift box)"
+      },
+      {
+        "object": "smartphone, screen blank",
+        "line_idea": "200 million people opened it in the first 24 hours",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-25/phone.png"
+      },
+      {
+        "object": "megaphone",
+        "line_idea": "500 million shares — and Spotify didn't post them, you did",
+        "reuse_path_or_new": "reuse: assets/objects/2026-11-06/megaphone.png"
+      },
+      {
+        "object": "tear-off desk calendar showing one page",
+        "line_idea": "2015: a small website called 'Year in Music', ~5 million users",
+        "reuse_path_or_new": "new (tear-off calendar)"
+      },
+      {
+        "object": "theatre ticket",
+        "line_idea": "'Hamilton 5,376 times… Can you get us tickets?' (2016 billboard)",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-31/ticket.png"
+      },
+      {
+        "object": "hand mirror",
+        "line_idea": "People don't share ads; they share themselves",
+        "reuse_path_or_new": "new (hand mirror)"
+      },
+      {
+        "object": "name plate",
+        "line_idea": "Identity: 'this is who I am this year'",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-31/nameplate.png"
+      },
+      {
+        "object": "rubber stamp",
+        "line_idea": "Apple, YouTube, Amazon copied the format",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-29/stamp.png"
+      },
+      {
+        "object": "magnifier",
+        "line_idea": "Critics: free advertising built on your data",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-22/magnifier.png"
+      },
+      {
+        "object": "price tag, blank",
+        "line_idea": "What Spotify pays for the year's most-shared ad: nothing",
+        "reuse_path_or_new": "reuse: assets/objects/2026-10-25/price_tag.png"
+      },
+      {
+        "object": "headphones",
+        "line_idea": "A year of listening, turned into one story",
+        "reuse_path_or_new": "new (over-ear headphones, no logo)"
+      },
+      {
+        "object": "gift box again, lid open, mirror inside (loop to opener)",
+        "line_idea": "Close: give customers a mirror, not a megaphone. Write to me.",
+        "reuse_path_or_new": "new composite (gift box + hand mirror; same key as opener)"
+      }
+    ]
+  }
+}

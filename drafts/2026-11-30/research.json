@@ -1,0 +1,415 @@
+{
+  "date": "2026-11-30",
+  "retrieved": "2026-11-29T20:50-21:40+04:00",
+  "stage": 1,
+  "method": "WebSearch (~16 queries, standard + extended) and web-fetch agents. Read in full this run: TechCrunch, MBW, Spotify Newsroom, Wikipedia (secondary), Yahoo Finance SG, B&T, IAB UK, SlashGear, Official Charts, eMarketer (undated), Creative Bloq x2, Attack of the Fanboy (plain-text extraction), VRT NWS, Fortune, Packaging Europe, Malay Mail. Items with read_this_run=false are headline-level or carried over from 2026-11-29 research and were not re-verified.",
+  "failed_fetches": [
+    "https://www.marketingweek.com/adidas-brand-year-accolade/ (client error)",
+    "https://www.thedrum.com/news/2016/11/29/spotify-celebrates-weird-2016-largest-ever-campaign-push (empty body)"
+  ],
+  "scoring_rule": "README 'Topic selection' rubric (owner rule 2026-11-11) + stage prompt rubric for top 2.",
+  "stage_prompt_rubric_for_top2": {
+    "C1": {
+      "freshness_10": 8,
+      "growth_15": 12,
+      "reach_15": 15,
+      "qualified_follower_15": 14,
+      "regional_business_relevance_15": 13,
+      "audience_psychology_10": 10,
+      "commercial_utility_10": 10,
+      "originality_5": 4,
+      "verifiability_5": 5,
+      "total_100": 91,
+      "note": "estimates except verifiability"
+    },
+    "C2": {
+      "freshness_10": 3,
+      "growth_15": 8,
+      "reach_15": 15,
+      "qualified_follower_15": 13,
+      "regional_business_relevance_15": 13,
+      "audience_psychology_10": 9,
+      "commercial_utility_10": 10,
+      "originality_5": 3,
+      "verifiability_5": 5,
+      "total_100": 79,
+      "note": "estimates except verifiability"
+    }
+  },
+  "type_rotation": {
+    "2026-11-27": 3,
+    "2026-11-28": 3,
+    "2026-11-29": 1,
+    "2026-11-30": "any allowed -> 3 (with a timely launch hook)"
+  },
+  "recent_topics_checked": "drafts/2026-11-23..29: Burger King x GTA VI, Prada/Dior AI, Black Friday name, Maybelline slogan, Visa stripes, Hershey film, Gucci price cuts. Wrapped (user data as self-made advertising) does not repeat any.",
+  "candidates": [
+    {
+      "id": "C1",
+      "title": "Spotify Wrapped: the biggest ad of the year that users make and post themselves (200M in a day, 500M shares); Wrapped 2026 due any day",
+      "brand": "Spotify",
+      "topic_type": 3,
+      "classification": "evergreen + timely (annual launch expected 29 Nov–4 Dec; date not announced)",
+      "sources": [
+        {
+          "url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day",
+          "publisher": "TechCrunch",
+          "date": "2025-12-04",
+          "claim": "Wrapped 2025: 200M+ engaged users (viewed at least one story) in the first 24 hours; in 2024 it took 62 hours to reach 200M. 500M+ shares (in-app shares, screenshots, downloads), up 41% YoY. Credited to Spotify's announcement.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase",
+          "publisher": "Music Business Worldwide",
+          "date": "2025-12-08",
+          "claim": "Same 200M/24h and ~500M shares (+41%) figures; Apple Music Replay and YouTube Music recap since 2019, Amazon Music Delivered since 2024. Marc Hazan (Spotify SVP Marketing) verbatim: 'This year, we pushed to make Wrapped bigger, bolder, and rooted in human creativity and connection.'",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://newsroom.spotify.com/?p=32167",
+          "publisher": "Spotify Newsroom (official)",
+          "date": "2024-12 (date not shown in fetch)",
+          "claim": "2015 first version 'Spotify Year in Music' drew more than 5 million unique users; 2016 rebranded 'Wrapped'; 2019 built into the app; 2023 engaged 227 million monthly active users.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+          "publisher": "Wikipedia (secondary; used only for timeline and pointers)",
+          "date": "living page",
+          "claim": "Story format modelled on social media stories from 2019, shareable to Instagram; lists copycats (Apple Music Replay, Tidal, YouTube Music, Deezer, Steam, Discord); cites The Atlantic (2018) calling it 'a masterful coup of free advertising' and privacy critiques (CNN 2021). Atlantic quote NOT read at primary level — do not put on screen without checking.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://sg.finance.yahoo.com/news/spotify-says-thanks-2016-weird-104243220.html",
+          "publisher": "Yahoo Finance SG",
+          "date": "2016-11-29",
+          "claim": "'Thanks 2016, it's been weird' — Spotify's largest ad campaign at the time, 14 markets, in-house team, data-driven billboards. Verbatim line: 'Dear person in the Theater District who listened to the Hamilton soundtrack 5,376 times this year. Can you get us tickets?'",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.bandt.com.au/spotify-says-thanks-2016-weird-witty-home-ad-campaign/",
+          "publisher": "B&T",
+          "date": "2016-11-30",
+          "claim": "Same campaign, 14 markets listed; quotes the UK Brexit-day and US playlist billboard lines (political — keep off screen).",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/",
+          "publisher": "Official Charts",
+          "date": "2026-11-27",
+          "claim": "Spotify has NOT announced a Wrapped 2026 date; past launches 29 Nov–4 Dec (2025: 3 Dec). The article's own guess is 2 Dec 2026 — a prediction, not a fact.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.slashgear.com/1731101/spotify-wrapped-history-untold-story-creator-no-credit",
+          "publisher": "SlashGear",
+          "date": "2024-12-12",
+          "claim": "Year in Music (2015) was a separate website; moved into the app in 2019. Notes an ex-intern's claim she pitched the Story format, denied by Spotify (disputed — do not use).",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": true,
+      "scores_readme_rubric": {
+        "virality_25": 20,
+        "recognition_20": 19,
+        "curiosity_15": 13,
+        "story_15": 13,
+        "freshness_10": 8,
+        "lesson_10": 10,
+        "verifiability_5": 5,
+        "total_100": 88,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C2",
+      "title": "Coca-Cola's one-look packaging makes Coke Zero hard to tell from regular Coke; diabetics and flight attendants complain; Coca-Cola: no plans to bring back old packs",
+      "brand": "Coca-Cola",
+      "topic_type": 1,
+      "classification": "emerging-to-stale (launched 22 Jul 2026; reaction Sep–Oct)",
+      "sources": [
+        {
+          "url": "https://packagingeurope.com/news/coca-cola-unveils-visual-rebrand-for-consistency-across-packaging/14521.article",
+          "publisher": "Packaging Europe",
+          "date": "2026-07-22",
+          "claim": "One visual identity across 200 markets (JKR; The Superultrarare). Rapha Abreu verbatim: 'Now, with one seamless visual identity, we can deliver one recognizable brand experience to consumers.' Zero Sugar cans now white-labelled; X posts call variants 'indistinguishable'.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.vrt.be/vrtnws/nl/2026/09/07/nieuwe-verpakking-coca-cola-zero-frustratie-diabetes/",
+          "publisher": "VRT NWS",
+          "date": "2026-09-07",
+          "claim": "Diabetes Liga received reports of people taking the wrong can; Coca-Cola Belgium-Lux: complaints 'limited', no plans to bring back old packaging.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://creativebloq.com/news/the-coca-cola-rebrand-is-still-causing-confusion-three-months-on",
+          "publisher": "Creative Bloq",
+          "date": "2026-10-11",
+          "claim": "Only a black ribbon distinguishes Zero now; Australian flight attendant TikTok (@avamorello) 'thousands of likes', diabetic commenters quoted.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        },
+        {
+          "url": "https://www.fortune.com/2026/07/23/what-is-fridge-cigarette-coca-cola-marlboro-font-rebrand/",
+          "publisher": "Fortune",
+          "date": "2026-07-23",
+          "claim": "New typography compared to Marlboro; Diet Coke 'fridge cigarette' meme.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": true,
+      "scores_readme_rubric": {
+        "virality_25": 15,
+        "recognition_20": 20,
+        "curiosity_15": 11,
+        "story_15": 12,
+        "freshness_10": 3,
+        "lesson_10": 10,
+        "verifiability_5": 5,
+        "total_100": 76,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C3",
+      "title": "CJ (GTA San Andreas) meme wave after GTA VI; FairPrice, Visit Singapore, Life4Cuts join",
+      "brand": "GTA / regional brands",
+      "topic_type": 2,
+      "classification": "breaking (Nov 2026)",
+      "sources": [
+        {
+          "url": "https://www.malaymail.com/news/tech-gadgets/2026/11/28/singapore-brands-jump-on-cj-meme-bandwagon-after-gta-vi-release/245162",
+          "publisher": "Malay Mail (via AsiaOne)",
+          "date": "2026-11-28",
+          "claim": "13 Nov X post 14M+ views, 777k likes; FairPrice TikTok 'We've seen the memes'.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": true,
+      "scores_readme_rubric": {
+        "virality_25": 22,
+        "recognition_20": 14,
+        "curiosity_15": 7,
+        "story_15": 8,
+        "freshness_10": 10,
+        "lesson_10": 5,
+        "verifiability_5": 4,
+        "total_100": 70,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C4",
+      "title": "Tesla logo compared to a uterus/IUD again after a reality-TV personality's Instagram post",
+      "brand": "Tesla",
+      "topic_type": 1,
+      "classification": "breaking but recycled joke",
+      "sources": [
+        {
+          "url": "https://creativebloq.com/news/everyones-saying-the-same-thing-about-the-tesla-logo-again",
+          "publisher": "Creative Bloq",
+          "date": "2026-11-29",
+          "claim": "Recurring comparison; caption quoted from OK Magazine; no reaction counts.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": true,
+      "scores_readme_rubric": {
+        "virality_25": 10,
+        "recognition_20": 19,
+        "curiosity_15": 6,
+        "story_15": 5,
+        "freshness_10": 8,
+        "lesson_10": 2,
+        "verifiability_5": 3,
+        "total_100": 53,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C5",
+      "title": "Converse pulls Karina (aespa) Chuck 70 image after KKK/lynching imagery accusations",
+      "brand": "Converse",
+      "topic_type": 1,
+      "classification": "stale (Sept 2026)",
+      "sources": [
+        {
+          "url": "https://www.euronews.com/2026/09/22/converse-apologises-and-removes-ad-featuring-k-pop-singer-karina-over-image-critics-say-ev",
+          "publisher": "Euronews",
+          "date": "2026-09-22",
+          "claim": "Headline-level only (search result); wide coverage NBC, PBS, CBC, CBS.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 17,
+        "recognition_20": 17,
+        "curiosity_15": 6,
+        "story_15": 10,
+        "freshness_10": 1,
+        "lesson_10": 6,
+        "verifiability_5": 4,
+        "total_100": 61,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C6",
+      "title": "Jaguar Type 01 revealed (Oct 2026) two years after 'Copy Nothing' rebrand",
+      "brand": "Jaguar",
+      "topic_type": 1,
+      "classification": "stale (7 Oct 2026); carried from 11-29 research",
+      "sources": [
+        {
+          "url": "https://www.businessday.co.za/motoring/2026-10-07-global-reveal-jaguar-type-01-ushers-in-a-new-electric-era/",
+          "publisher": "BusinessDay",
+          "date": "2026-10-07",
+          "claim": "Headline only.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 12,
+        "recognition_20": 16,
+        "curiosity_15": 6,
+        "story_15": 9,
+        "freshness_10": 2,
+        "lesson_10": 7,
+        "verifiability_5": 3,
+        "total_100": 55,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C7",
+      "title": "Coca-Cola's two Christmases: US 'Enjoy Joy' moves away from AI ads; UK runs AI trucks again",
+      "brand": "Coca-Cola",
+      "topic_type": 1,
+      "classification": "emerging; carried over from 2026-11-29 research (not re-verified tonight)",
+      "sources": [],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 13,
+        "recognition_20": 20,
+        "curiosity_15": 8,
+        "story_15": 10,
+        "freshness_10": 6,
+        "lesson_10": 7,
+        "verifiability_5": 2,
+        "total_100": 66,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C8",
+      "title": "John Lewis 'Gloria and Pickles' Christmas ad mauled online while System1 scores it 5.6 stars",
+      "brand": "John Lewis",
+      "topic_type": 1,
+      "classification": "emerging; carried over from 2026-11-29 (UK-only recognition)",
+      "sources": [],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 14,
+        "recognition_20": 9,
+        "curiosity_15": 7,
+        "story_15": 10,
+        "freshness_10": 7,
+        "lesson_10": 6,
+        "verifiability_5": 2,
+        "total_100": 55,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C9",
+      "title": "Holiday drinks as the new Starbucks vs McDonald's battlefront",
+      "brand": "Starbucks / McDonald's",
+      "topic_type": 2,
+      "classification": "emerging (headline only)",
+      "sources": [
+        {
+          "url": "https://foodchainmagazine.com/holiday-drinks-are-the-new-front-in-the-starbucks-and-mcdonalds-race/",
+          "publisher": "FoodChain Magazine",
+          "date": "2026-11 (not read)",
+          "claim": "Headline only.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 8,
+        "recognition_20": 19,
+        "curiosity_15": 5,
+        "story_15": 6,
+        "freshness_10": 7,
+        "lesson_10": 6,
+        "verifiability_5": 2,
+        "total_100": 53,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C10",
+      "title": "REI #OptOutside: closing on Black Friday as a brand position (evergreen)",
+      "brand": "REI / Patagonia",
+      "topic_type": 3,
+      "classification": "evergreen; Black Friday already covered 2026-11-25",
+      "sources": [
+        {
+          "url": "https://www.rei.com/newsroom/article/rei-co-op-continues-to-opt-outside-on-black-friday",
+          "publisher": "REI newsroom",
+          "date": "n/a (not read)",
+          "claim": "Headline only.",
+          "retrieved": "2026-11-29T20:50-21:40+04:00"
+        }
+      ],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 8,
+        "recognition_20": 12,
+        "curiosity_15": 8,
+        "story_15": 10,
+        "freshness_10": 3,
+        "lesson_10": 8,
+        "verifiability_5": 3,
+        "total_100": 52,
+        "note": "all estimates except verifiability"
+      }
+    },
+    {
+      "id": "C11",
+      "title": "NeeDoh squishy craze / life after Labubu (Pop Mart slowdown)",
+      "brand": "NeeDoh / Pop Mart",
+      "topic_type": 2,
+      "classification": "emerging; carried over from 2026-11-29 (not re-verified)",
+      "sources": [],
+      "read_this_run": false,
+      "scores_readme_rubric": {
+        "virality_25": 15,
+        "recognition_20": 14,
+        "curiosity_15": 7,
+        "story_15": 8,
+        "freshness_10": 6,
+        "lesson_10": 6,
+        "verifiability_5": 2,
+        "total_100": 58,
+        "note": "all estimates except verifiability"
+      }
+    }
+  ],
+  "lenses": {
+    "verification_red_team": "C1: every on-screen number is from Spotify via 2 outlets (TechCrunch, MBW) or Spotify's own newsroom. Risks: Wrapped 2026 date is NOT announced — never state a date, say 'every year around this time'. '200 million in one day' = engaged users (viewed one story), not posts; '500 million shares' includes screenshots. Atlantic 'free advertising' quote is secondhand via Wikipedia — paraphrase as the idea, not a quote. Intern-origin claim is disputed — exclude. 2016 billboard lines: use only the Hamilton line (Brexit/Jeb Bush lines are political). C2 strong but its news peak was Jul–Oct; held as runner-up.",
+    "audience_psychology": "Wrapped works because people do not share ads, they share themselves: identity, a little vanity, belonging (Clubs, listening age), and the yearly ritual. Persian audience: Spotify not officially offered in Iran, but Wrapped screenshots fill Persian-speaking Instagram every December (estimate, not measured); the lesson is platform-agnostic.",
+    "brand_fit": "Fits Behnood's strategist voice: a concrete, copyable principle for any business owner — give customers a mirror, not a megaphone. Not tech-niche: it is about brand ritual and earned media."
+  },
+  "gates": {
+    "brand_fit": "pass (C1, C2)",
+    "story": "C1: tension 'the most-shared ad of the year has no ad in it — users make it from their own data and post it for free'; concrete image: a phone screen/gift box that is a mirror. C2: two near-identical cans. C1 wins on freshness (launch imminent) and on a lesson that transfers to every business."
+  },
+  "winner": {
+    "id": "C1",
+    "why": "Highest on both rubrics (README 88, stage 91, estimates). Universally recognised, timely without being dependent on a single news item, verifiable numbers from the brand itself, strong identity-psychology angle, and a direct lesson for business owners. Runner-up C2 (Coca-Cola Zero confusion) kept for a later day."
+  }
+}
