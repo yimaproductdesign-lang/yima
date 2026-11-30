@@ -1,0 +1,695 @@
+{
+ "reel_id": "2026-11-30_EN",
+ "date": "2026-11-30",
+ "lang": "en",
+ "style": "editorial",
+ "motion": "v2",
+ "topic": "Spotify Wrapped: Spotify's best yearly ad is made by its users, from their own data, and posted for free",
+ "pillar": "brand_ritual_earned_media",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "audio": {
+  "mode": "generative",
+  "mood": "dark",
+  "drop_scene": "S6"
+ },
+ "cover": {
+  "bg": "graphite",
+  "kicker": "The Spotify Wrapped trick",
+  "title": [
+   "You make",
+   "*their* ad."
+  ],
+  "objects": [
+   {
+    "src": "assets/objects/2026-10-25/box_half.png",
+    "x": 540,
+    "y": 1400,
+    "w": 600,
+    "rot": 0
+   },
+   {
+    "src": "assets/objects/2026-10-25/phone.png",
+    "x": 540,
+    "y": 1230,
+    "w": 430,
+    "rot": -14
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "گوشی که داخل جعبه‌ی کادو می‌افتد = «رپد»: هدیه‌ای که باز می‌کنید و تبلیغی که خودتان در گوشی‌تان می‌سازید",
+   "lines": [
+    {
+     "text": "Spotify's best ad every year",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "is made by *you*. For free.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "box",
+     "src": "assets/objects/2026-10-25/box_half.png",
+     "x": 540,
+     "y": 1360,
+     "w": 600,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "rise"
+    },
+    {
+     "key": "phone",
+     "src": "assets/objects/2026-10-25/phone.png",
+     "x": 540,
+     "y": 1190,
+     "w": 440,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": -14,
+     "anim": "drop",
+     "delay": 0.5,
+     "z": 2
+    }
+   ],
+   "spot_y": 1280,
+   "shake": [
+    0.9,
+    8
+   ]
+  },
+  {
+   "id": "S2",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day",
+     "publisher": "TechCrunch",
+     "event_date": "2025-12-04",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "Over 200M engaged users (viewed at least one story) in the first 24 hours; shared more than 500M times, 41% more than last year; shares include native in-app shares, screenshots and downloads. Figures from Spotify."
+    },
+    {
+     "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase",
+     "publisher": "Music Business Worldwide",
+     "event_date": "2025-12-08",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "~500M shares; Apple Music Replay since 2019, YouTube Music Recap 2019, Amazon Music Delivered 2024; Wrapped inspired other streamers' recaps."
+    }
+   ],
+   "motion_rationale": "شمارنده‌ای که تا ۵۰۰ میلیون بالا می‌رود = مقیاس اشتراک‌گذاری‌ها؛ نوار پر می‌شود",
+   "lines": [
+    {
+     "text": "Last year, people shared Wrapped",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*500 million* times.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "Spotify's count, screenshots included.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "counter",
+     "x": 540,
+     "y": 1210,
+     "size": 124,
+     "acc": true,
+     "t": 0.4,
+     "dur": 1.6,
+     "bar": [
+      150,
+      930,
+      1400
+     ],
+     "max": 500,
+     "to": 500,
+     "comma": false,
+     "label": "2025",
+     "suffix": " million"
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "بلندگو = پخش پیام؛ این بار بلندگو دست کاربر است، نه برند",
+   "lines": [
+    {
+     "text": "Spotify didn't post it.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*You* did.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mega",
+     "src": "assets/objects/2026-11-06/megaphone.png",
+     "x": 540,
+     "y": 1270,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise",
+     "vibrate": 3
+    }
+   ],
+   "spot_y": 1270
+  },
+  {
+   "id": "S4",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://newsroom.spotify.com/?p=32167",
+     "publisher": "Spotify Newsroom",
+     "event_date": "2024-12",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "2015 'Year in Music' (5M+ unique users); 2016 renamed Wrapped; 2019 built into the app."
+    }
+   ],
+   "motion_rationale": "خط زمان ۲۰۱۵ ← ۲۰۱۶ ← ۲۰۱۹؛ نقطه‌ی فعال ۲۰۱۵ = شروع کوچک",
+   "lines": [
+    {
+     "text": "It started small:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "a website called *Year in Music*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "timeline",
+     "y": 1290,
+     "x0": 230,
+     "x1": 850,
+     "items": [
+      {
+       "label": "2015",
+       "note": "a website"
+      },
+      {
+       "label": "2016",
+       "note": "billboards"
+      },
+      {
+       "label": "2019",
+       "note": "in the app"
+      }
+     ],
+     "active": 0,
+     "t": 0.3,
+     "span": 2.0,
+     "size": 58,
+     "note_size": 42
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://sg.finance.yahoo.com/news/spotify-says-thanks-2016-weird-104243220.html",
+     "publisher": "Yahoo Finance SG",
+     "event_date": "2016-11-29",
+     "retrieved_at": "2026-11-29 (stage 1)",
+     "claim": "2016 'Thanks 2016, it's been weird' data billboards in 14 markets: 'Dear person in the Theater District who listened to the Hamilton soundtrack 5,376 times this year. Can you get us tickets?'"
+    },
+    {
+     "url": "https://www.bandt.com.au/spotify-says-thanks-2016-weird-witty-home-ad-campaign/",
+     "publisher": "B&T",
+     "event_date": "2016-11-30",
+     "retrieved_at": "2026-11-29 (stage 1)",
+     "claim": "Same 2016 data-driven billboard campaign across 14 markets."
+    }
+   ],
+   "motion_rationale": "بلیت تئاتر = همان درخواست شوخ بیلبورد ۲۰۱۶ از کسی که همیلتون را هزاران بار گوش داده بود",
+   "lines": [
+    {
+     "text": "2016: billboards talked to strangers.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Someone played Hamilton *5,376 times*.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "It asked them for tickets.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "ticket",
+     "src": "assets/objects/2026-10-31/ticket.png",
+     "x": 540,
+     "y": 1300,
+     "w": 600,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": -8,
+     "anim": "drop",
+     "float": 6
+    }
+   ],
+   "spot_y": 1290
+  },
+  {
+   "id": "S6",
+   "bg": "primary",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://newsroom.spotify.com/?p=32167",
+     "publisher": "Spotify Newsroom",
+     "event_date": "2024-12",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "2015 'Year in Music' (5M+ unique users); 2016 renamed Wrapped; 2019 built into the app."
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+     "publisher": "Wikipedia (secondary)",
+     "event_date": "living page",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "Story format from 2019 made to share on Instagram; commentators called it free advertising; privacy critiques of using listening data."
+    }
+   ],
+   "motion_rationale": "لحظه‌ی چرخش (drop): بیلبورد کوچک می‌شود و در صفحه‌ی گوشی جا می‌گیرد",
+   "lines": [
+    {
+     "text": "2019: it moved into the app.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "The billboard went into your *pocket*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "phone",
+     "src": "assets/objects/2026-10-25/phone.png",
+     "x": 540,
+     "y": 1280,
+     "w": 520,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": 0,
+     "anim": "zoom"
+    }
+   ],
+   "spot_y": 1280,
+   "flash": true,
+   "wipe": "iris",
+   "shake": [
+    0.05,
+    8
+   ]
+  },
+  {
+   "id": "S7",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "کلمه‌هایی که درباره‌ی خود کاربرند (آهنگ اولم، خواننده‌ی محبوبم…) صفحه را پر می‌کنند = محتوای پست خود آدم است، نه برند",
+   "lines": [
+    {
+     "text": "Here's the trick:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "people don't post ads.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "They post *themselves*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "labels",
+     "items": [
+      {
+       "text": "my top song",
+       "x": 380,
+       "y": 1110,
+       "t": 0.4,
+       "size": 54,
+       "acc": false
+      },
+      {
+       "text": "my top artist",
+       "x": 750,
+       "y": 1150,
+       "t": 0.7,
+       "size": 54,
+       "acc": false
+      },
+      {
+       "text": "my taste",
+       "x": 540,
+       "y": 1270,
+       "t": 1.0,
+       "size": 62,
+       "acc": true
+      },
+      {
+       "text": "my year",
+       "x": 350,
+       "y": 1400,
+       "t": 1.3,
+       "size": 54,
+       "acc": false
+      },
+      {
+       "text": "my mood",
+       "x": 730,
+       "y": 1430,
+       "t": 1.6,
+       "size": 54,
+       "acc": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S8",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "پلاک اسم = هویت؛ فهرست آهنگ‌ها تبدیل می‌شود به «این منم»",
+   "lines": [
+    {
+     "text": "Your playlist becomes",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*this is me*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "name",
+     "src": "assets/objects/2026-10-31/nameplate.png",
+     "x": 540,
+     "y": 1290,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "rise",
+     "push": 0.05
+    }
+   ],
+   "spot_y": 1290,
+   "wipe": "v"
+  },
+  {
+   "id": "S9",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase",
+     "publisher": "Music Business Worldwide",
+     "event_date": "2025-12-08",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "~500M shares; Apple Music Replay since 2019, YouTube Music Recap 2019, Amazon Music Delivered 2024; Wrapped inspired other streamers' recaps."
+    }
+   ],
+   "motion_rationale": "مهر لاستیکی = کپی؛ رقبا قالب را مهر زدند",
+   "lines": [
+    {
+     "text": "Apple, YouTube and Amazon",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "built their own *versions*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "stamp",
+     "src": "assets/objects/2026-10-29/stamp.png",
+     "x": 540,
+     "y": 1290,
+     "w": 470,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "drop"
+    }
+   ],
+   "shake": [
+    0.7,
+    12
+   ]
+  },
+  {
+   "id": "S10",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "قابی که خودش را می‌کشد ولی داخلش فقط رنگ است = قاب را کپی کردند، آینه را نه",
+   "lines": [
+    {
+     "text": "My take: they copied the frame.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Not the *mirror*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "frameline",
+     "box": [
+      230,
+      1060,
+      850,
+      1520
+     ],
+     "gap": 34,
+     "t": 0.3,
+     "wash_op": 0.35
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+     "publisher": "Wikipedia (secondary)",
+     "event_date": "living page",
+     "retrieved_at": "2026-11-29T20:50-21:40+04:00 (stage 1); key figures re-checked 2026-11-30",
+     "claim": "Story format from 2019 made to share on Instagram; commentators called it free advertising; privacy critiques of using listening data."
+    }
+   ],
+   "motion_rationale": "ذره‌بین = نگاه منتقدها به داده‌ای که پشت این بازی است",
+   "lines": [
+    {
+     "text": "Critics call it free advertising,",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "built from *your data*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mag",
+     "src": "assets/objects/2026-10-22/magnifier.png",
+     "x": 540,
+     "y": 1290,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": -10,
+     "anim": "slide_r"
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "برچسب قیمت سفید = اسپاتیفای برای این تبلیغ به پست‌کننده هیچ پولی نمی‌دهد",
+   "lines": [
+    {
+     "text": "What Spotify pays for it:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*nothing*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "tag",
+     "src": "assets/objects/2026-10-25/price_tag.png",
+     "x": 540,
+     "y": 1290,
+     "w": 560,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": 8,
+     "anim": "swing"
+    }
+   ],
+   "spot_y": 1290
+  },
+  {
+   "id": "S13",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "بلندگو بیرون می‌رود و صفحه‌ی سیاه گوشی (آینه‌ای که چهره‌ی شما را برمی‌گرداند) می‌ماند؛ بستن دایره با گوشیِ صحنه‌ی اول",
+   "lines": [
+    {
+     "text": "Don't hand customers a megaphone.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Hand them a *mirror*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mega",
+     "src": "assets/objects/2026-11-06/megaphone.png",
+     "x": 300,
+     "y": 1330,
+     "w": 420,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "exit": [
+      "left",
+      1.2
+     ]
+    },
+    {
+     "key": "phone",
+     "src": "assets/objects/2026-10-25/phone.png",
+     "x": 620,
+     "y": 1270,
+     "w": 460,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": -10,
+     "anim": "rise",
+     "delay": 0.9,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "bg": "primary",
+   "claim_type": "interpretation",
+   "motion_rationale": "کارت پایانی",
+   "lines": [
+    {
+     "text": "Write to me.",
+     "kind": "b",
+     "dim": false
+    }
+   ],
+   "logo": true,
+   "txt_top": 1080
+  }
+ ],
+ "caption": "Spotify's best ad every year is made by you. And you post it for free.\n\nWrapped shows every user what they listened to that year. Last year (2025), Spotify says more than 200 million people opened it in the first 24 hours, and it was shared more than 500 million times. That count includes in-app shares, screenshots and downloads.\n\nIt started small: in 2015, a separate website called Year in Music. In 2016 Spotify put listening data on billboards; one spoke to someone who had played the Hamilton soundtrack 5,376 times and asked them for tickets. In 2019 Wrapped moved into the app, in a story format built for Instagram.\n\nMy take: people don't post ads. They post themselves. Apple Music, YouTube Music and Amazon Music built their own versions. You can copy the frame. The mirror is harder.\n\nLimits: every number here comes from Spotify and has not been independently measured. Critics have long called Wrapped free advertising built on personal data, and that critique is fair. Spotify has not announced a date for Wrapped 2026. Sources: TechCrunch, Music Business Worldwide, Spotify Newsroom, Yahoo Finance/AFP, B&T. Objects in the reel are AI-generated.\n\nWhat could you show your customers about themselves that they would want to post? Write to me.\n\n— Behnood Kavian",
+ "hashtags": [
+  "#branding",
+  "#marketing",
+  "#spotifywrapped",
+  "#brandstrategy"
+ ],
+ "sources": [
+  {
+   "publisher": "TechCrunch",
+   "title": "Spotify says Wrapped 2025 is its biggest yet with 200M users in its first day",
+   "date": "2025-12-04",
+   "url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day"
+  },
+  {
+   "publisher": "Music Business Worldwide",
+   "title": "Spotify Wrapped campaign hit 200M engaged users in 24 hours – a 19% YoY increase",
+   "date": "2025-12-08",
+   "url": "https://www.musicbusinessworldwide.com/spotify-wrapped-campaign-hit-200m-engaged-users-in-24-hours-a-19-yoy-increase"
+  },
+  {
+   "publisher": "Spotify Newsroom",
+   "title": "Spotify Wrapped history (Year in Music 2015, Wrapped 2016, in-app 2019)",
+   "date": "2024-12",
+   "url": "https://newsroom.spotify.com/?p=32167"
+  },
+  {
+   "publisher": "Yahoo Finance (via AFP)",
+   "title": "Spotify says 'Thanks 2016, it's been weird'",
+   "date": "2016-11-29",
+   "url": "https://sg.finance.yahoo.com/news/spotify-says-thanks-2016-weird-104243220.html"
+  },
+  {
+   "publisher": "B&T",
+   "title": "Spotify says thanks 2016, it's been weird in witty home-grown ad campaign",
+   "date": "2016-11-30",
+   "url": "https://www.bandt.com.au/spotify-says-thanks-2016-weird-witty-home-ad-campaign/"
+  },
+  {
+   "publisher": "Wikipedia (secondary)",
+   "title": "Spotify Wrapped",
+   "date": "retrieved 2026-11-30",
+   "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped"
+  }
+ ],
+ "cta": "Write to me.",
+ "status": "DRAFT"
+}
