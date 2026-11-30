@@ -1,0 +1,346 @@
+{
+ "date": "2026-12-01",
+ "retrieved": "2026-11-30T20:55-21:40+04:00",
+ "stage": "1 (evening research)",
+ "method": "WebSearch (12 queries) + page reads via fetch agent; Hollywood Reporter, Campaign Live, Primetimer and Dezeen fetches failed (client errors).",
+ "failed_fetches": [
+  "https://www.hollywoodreporter.com/business/digital/coke-new-ai-holiday-ad-video-1236416491/",
+  "https://www.campaignlive.com/article/coca-cola-reignites-ai-ad-debate-new-holiday-campaign/1938664",
+  "https://www.primetimer.com/features/john-lewis-christmas-advert-2026-garners-whopping-20x-more-dislikes-than-likes-as-concept-sparks-online-backlash",
+  "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/"
+ ],
+ "scoring_rule": "README 'Topic selection' rubric (owner rule 2026-11-11) plus stage-prompt rubric (freshness 10, growth 15, reach 15, qualified-follower 15, regional relevance 15, psychology 10, commercial 10, originality 5, verifiability 5) for the winner. All but verifiability are estimates.",
+ "type_rotation": {
+  "2026-11-28": 3,
+  "2026-11-29": 1,
+  "2026-11-30": 3,
+  "2026-12-01": "1 (famous-brand controversy)"
+ },
+ "recent_topics_checked": {
+  "2026-11-24": "Dior AI accusation vs Prada hand-drawn (Christmas films)",
+  "2026-11-25": "Black Friday naming",
+  "2026-11-26": "Maybelline slogan",
+  "2026-11-27": "Visa stripes",
+  "2026-11-28": "Hershey film",
+  "2026-11-29": "luxury pricing (Gucci/LVMH/Hermès)",
+  "2026-11-30": "Spotify Wrapped"
+ },
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "Coca-Cola split its Christmas: AI trucks for a third year in the UK (tested 5.7/5.9), live-action humans in the US after positive online conversation fell from 23.8% to 10.2%",
+   "brand": "Coca-Cola",
+   "topic_type": 1,
+   "classification": "emerging (2026 campaigns launched early-mid Nov; two outlets, verified at article level)",
+   "sources": [
+    {
+     "url": "https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough",
+     "publisher": "The Drum (opinion, Andrew Tindall)",
+     "date": "2026-11-09",
+     "claim": "Coca-Cola's AI 'Holidays Are Coming' trucks are back for a third year in the UK (2024, 2025, 2026). System1 test of the 2026 ad: 300 people, 5.7 Stars (2024 and 2025 AI ads both 5.9). Column also cites 68% feeling happy and 5% contempt (UK average) — not explicit that these refer only to the 2026 ad, so keep off screen. Author: 'Coke has asked them three Christmases running. Brits love the trucks.' Same column: Prada scored 3.4, Levi's claymation 3.8.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    },
+    {
+     "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads",
+     "publisher": "DesignRush",
+     "date": "2026-11-20",
+     "claim": "For the US, Coca-Cola's 2026 holiday work 'Enjoy Joy' is live-action (WPP Open X, Ogilvy in the lead role, director Paul Dektor), ending two years of AI trucks there; 'The AI trucks are back for a third Christmas in markets like the U.K.' CARMA: positive conversation about the 2025 AI trucks fell to 10.2% from 23.8% after launch. Stacy Jackson (VP Coca-Cola Trademark, Coca-Cola North America): 'People look forward to seeing how we'll show up each year'. Holiday Caravan: six trucks, 270+ stops, 28+ US cities, 5 Nov–20 Dec.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    },
+    {
+     "url": "https://www.techradar.com/ai-platforms-assistants/coca-cola-faces-backlash-again-for-missing-the-spirit-of-the-holidays-with-another-ai-slop-ad",
+     "publisher": "TechRadar",
+     "date": "2025-11-04",
+     "claim": "Background on the 2025 AI ad (NOT 2026): reviewer called it 'still soulless' and 'an imitation of nostalgia instead of nostalgia itself'.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    },
+    {
+     "url": "https://www.aol.com/articles/coca-cola-holiday-ads-went-130000302.html",
+     "publisher": "AOL",
+     "date": "undated on page (refers to 'last year's all-AI attempt'; likely the 2025 ads — inference)",
+     "claim": "YouTube comments quoted: 'Just because you can, doesn't mean you should.' Coca-Cola's gen-AI lead Pratik Thakar described results as 'authentic and emotionally resonant'. Year uncertain — use only as background, not on screen.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores": {
+    "freshness_10": 7,
+    "growth_15": 11,
+    "reach_15": 15,
+    "qualified_follower_15": 13,
+    "regional_business_relevance_15": 13,
+    "audience_psychology_10": 9,
+    "commercial_utility_10": 10,
+    "originality_5": 4,
+    "verifiability_5": 4,
+    "total_100": 86
+   },
+   "scores_readme_rubric": {
+    "virality_25": 18,
+    "recognition_20": 20,
+    "curiosity_15": 13,
+    "story_15": 14,
+    "freshness_10": 7,
+    "lesson_10": 10,
+    "verifiability_5": 4,
+    "total_100": 86
+   },
+   "note": "all scores are estimates except verifiability; virality evidence = repeated coverage across The Drum, DesignRush, Campaign, Hollywood Reporter, Marketing Dive headlines (search results) + CARMA sentiment figure."
+  },
+  {
+   "id": "C2",
+   "title": "John Lewis 'Gloria and Pickles': called 'the worst advert' online, yet its best-tested Christmas ad since 2019",
+   "brand": "John Lewis",
+   "topic_type": 1,
+   "classification": "emerging (4–5 Nov 2026)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling",
+     "publisher": "Creative Bloq",
+     "date": "2026-11-05",
+     "claim": "John Lewis 2026 ad 'Gloria and Pickles' mauled online; some called for a boycott; Piers Morgan on X: 'possibly the worst advert I've ever seen for anything'. Yet System1 gave it 5.6 stars, 'John Lewis's strongest-performing festive campaign since Excitable Edgar in 2019'; 61% felt happy, nearly twice the UK TV ad average. Image credit: John Lewis.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    },
+    {
+     "url": "https://news.designrush.com/john-lewis-saatchi-2026-christmas-ad-backlash",
+     "publisher": "DesignRush",
+     "date": "2026-11-04",
+     "claim": "Saatchi & Saatchi, director Lucy Forbes; Sarah Vine called the grandchildren 'spoilt, entitled, rude and overindulged'; The Independent called it 'tone deaf'. System1 5.6/5.9; only 15% of tested viewers recalled the children as rude. OnePulse: 68% liked or loved it; 36% more likely to shop at John Lewis, 58% no difference. Rosie Hanley (marketing and loyalty director): 'We hope this restores the nation's gift-giving confidence.'",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": {
+    "virality_25": 18,
+    "recognition_20": 9,
+    "curiosity_15": 13,
+    "story_15": 13,
+    "freshness_10": 5,
+    "lesson_10": 10,
+    "verifiability_5": 5,
+    "total_100": 73
+   },
+   "note": "Brand barely known to Persian audience; used as SECOND proof inside C1. Primetimer '20x more dislikes' claim could not be fetched — excluded."
+  },
+  {
+   "id": "C3",
+   "title": "The Ordinary closes stores on Black Friday for the 7th year and turns NYC/Toronto stores into blood donation centres",
+   "brand": "The Ordinary (Deciem)",
+   "topic_type": 1,
+   "classification": "breaking (26–27 Nov 2026)",
+   "sources": [
+    {
+     "url": "https://www.inc.com/liyana-illyas/ordinary-closing-stores-black-friday-what-it-wants-is-not-money/91443237",
+     "publisher": "Inc.",
+     "date": "2026-11-26",
+     "claim": "7th consecutive Black Friday closure; 'The Ordinary Blood Drive' on 27 Nov; $125,000 commitment; Slowvember moved to April. No reaction data.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": {
+    "virality_25": 9,
+    "recognition_20": 13,
+    "curiosity_15": 11,
+    "story_15": 10,
+    "freshness_10": 9,
+    "lesson_10": 8,
+    "verifiability_5": 5,
+    "total_100": 65
+   },
+   "note": "No virality evidence; Black Friday angle used on 2026-11-25."
+  },
+  {
+   "id": "C4",
+   "title": "Docker relaunches its brand for AI agents and redesigns the Moby whale (with agency Motto)",
+   "brand": "Docker",
+   "topic_type": 1,
+   "classification": "emerging (19 Nov 2026)",
+   "sources": [
+    {
+     "url": "https://www.docker.com/blog/meet-the-new-docker-built-to-run-on-trust/",
+     "publisher": "Docker (official blog, CMO Terri Avnaim)",
+     "date": "2026-11-19",
+     "claim": "New brand 'built to run on trust'; Moby whale redesigned; no reaction data on page.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": {
+    "virality_25": 8,
+    "recognition_20": 6,
+    "curiosity_15": 9,
+    "story_15": 7,
+    "freshness_10": 8,
+    "lesson_10": 6,
+    "verifiability_5": 5,
+    "total_100": 49
+   },
+   "note": "Developer niche; fails recognition rule."
+  },
+  {
+   "id": "C5",
+   "title": "Visa brand refresh by Base Design",
+   "brand": "Visa",
+   "topic_type": 1,
+   "classification": "breaking (26 Nov 2026) — Dezeen fetch failed",
+   "sources": [
+    {
+     "url": "https://www.dezeen.com/2026/11/26/visa-logo-redesign-base-design/",
+     "publisher": "Dezeen (fetch failed; seen in search only)",
+     "date": "2026-11-26",
+     "claim": "Visa refresh 'for the next generation' (headline only).",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": false,
+   "scores_readme_rubric": null,
+   "note": "Excluded: Visa was the 2026-11-27 topic."
+  },
+  {
+   "id": "C6",
+   "title": "Hershey's 'Christmas Bells' (1989) — 15-second ad still airing; 2020 new version drew backlash so both ran",
+   "brand": "Hershey's",
+   "topic_type": 3,
+   "classification": "evergreen",
+   "sources": [
+    {
+     "url": "https://www.wikiwand.com/en/articles/Christmas_Bells_(advertisement)",
+     "publisher": "Wikiwand mirror of Wikipedia (secondary)",
+     "date": "living page",
+     "claim": "Debuted Dec 1989, Ogilvy & Mather; CGI remake 2012; slogan tweak 2019; 2020 new version backlash.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": {
+    "virality_25": 6,
+    "recognition_20": 12,
+    "curiosity_15": 11,
+    "story_15": 9,
+    "freshness_10": 3,
+    "lesson_10": 8,
+    "verifiability_5": 3,
+    "total_100": 52
+   },
+   "note": "Hershey was the 2026-11-28 topic; secondary source only."
+  },
+  {
+   "id": "C7",
+   "title": "Starbucks 2026 holiday cups",
+   "brand": "Starbucks",
+   "topic_type": 2,
+   "classification": "unverified trend (search results only; no reaction evidence)",
+   "sources": [
+    {
+     "url": "https://www.nbcnewyork.com/entertainment/the-scene/starbucks-holiday-cups-designs-2026/6568447/",
+     "publisher": "NBC New York (search result, not read)",
+     "date": "2026-11 (not read)",
+     "claim": "Cup designs announced.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": false,
+   "scores_readme_rubric": null,
+   "note": "Not scored: no evidence of reaction."
+  },
+  {
+   "id": "C8",
+   "title": "McLaren quieter wordmark — 'blandardisation'",
+   "brand": "McLaren",
+   "topic_type": 1,
+   "classification": "stale (22 Sep 2026)",
+   "sources": [
+    {
+     "url": "https://inkbotdesign.com/controversial-rebrands/",
+     "publisher": "Inkbot Design (secondary roundup)",
+     "date": "2026-09-29",
+     "claim": "Some fans read the new wordmark as loss of character; Yahoo Sports framed it as 'blandardisation'.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": {
+    "virality_25": 8,
+    "recognition_20": 13,
+    "curiosity_15": 8,
+    "story_15": 8,
+    "freshness_10": 2,
+    "lesson_10": 7,
+    "verifiability_5": 3,
+    "total_100": 49
+   },
+   "note": "Too old; secondary."
+  },
+  {
+   "id": "C9",
+   "title": "Galway City Council drops the 'G' (€28,000 rebrand)",
+   "brand": "Galway City",
+   "topic_type": 1,
+   "classification": "stale, local",
+   "sources": [
+    {
+     "url": "https://inkbotdesign.com/controversial-rebrands/",
+     "publisher": "Inkbot Design",
+     "date": "2026-09-29",
+     "claim": "Residents objected; reported cost €28,000.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": null,
+   "note": "Fails recognition rule."
+  },
+  {
+   "id": "C10",
+   "title": "Spotify temporary disco-ball app icon caused confusion",
+   "brand": "Spotify",
+   "topic_type": 1,
+   "classification": "stale (2026, month not given)",
+   "sources": [
+    {
+     "url": "https://inkbotdesign.com/controversial-rebrands/",
+     "publisher": "Inkbot Design",
+     "date": "2026-09-29",
+     "claim": "Limited-time icon caused annoyance and confusion.",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": true,
+   "scores_readme_rubric": null,
+   "note": "Spotify was 2026-11-30's topic."
+  },
+  {
+   "id": "C11",
+   "title": "Converse pulls ad after racist-imagery claims and apologises",
+   "brand": "Converse",
+   "topic_type": 1,
+   "classification": "stale (20 Sep 2026); sensitive",
+   "sources": [
+    {
+     "url": "https://www.cnn.com/2026/09/20/us/converse-ad-controversy-hnk",
+     "publisher": "CNN (search result, not read)",
+     "date": "2026-09-20",
+     "claim": "Ad pulled after criticism (headline only).",
+     "retrieved": "2026-11-30T20:55-21:40+04:00"
+    }
+   ],
+   "read_this_run": false,
+   "scores_readme_rubric": null,
+   "note": "Too old, sensitive imagery; not pursued."
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "C1 rests on two outlets read this run (The Drum 9 Nov, DesignRush 20 Nov) that agree: AI trucks back for a 3rd year in the UK, US moved to live-action. The '5.7 Stars, 300 people' is System1's test as reported by a System1-affiliated columnist (The Drum opinion by Andrew Tindall) — say 'in an audience test', not 'audiences loved it'. CARMA 23.8%→10.2% is about the 2025 AI ad's online conversation, reported by DesignRush — attribute it. DesignRush does NOT say Coca-Cola switched the US BECAUSE of backlash; never state a cause — say 'in the US it went back to humans' and let the viewer connect it, or say 'Coca-Cola hasn't said why'. 'Markets like the UK' — do not list other markets. 68%/5% figures ambiguous — keep off screen. AOL/TechRadar are 2025 background only. John Lewis: Piers Morgan is a public figure — quote attributed, fine; avoid naming Sarah Vine on screen. Overlap risk with 2026-11-24 (Dior AI accusation): keep AI as the setting, not the subject — the subject is 'loud vs large: whose reaction should steer a brand'.",
+  "audience_psychology": "Everyone has seen comment-section pile-ons and assumes they equal public opinion. The reveal that the 'hated' ads tested well (and that the same brand made opposite choices in two countries) creates a satisfying curiosity gap and flatters the viewer's judgement. Business owners fear online criticism; giving them a tool (separate the loud from the large) is high save/share value.",
+  "brand_fit": "Behnood's strategist voice: a decision principle, not gossip. Fits Persian business owners who over-react to Instagram comments, and international marketers. Coca-Cola is universally recognised; John Lewis is the supporting proof, introduced as 'Britain's most-watched Christmas ad' only if sourced — otherwise 'a big British retailer, John Lewis'."
+ },
+ "gates": {
+  "brand_fit": "pass C1, C2, C3",
+  "story": "C1: tension — the internet booed, the test room smiled, and Coca-Cola gave two different answers in two countries; concrete image: two toy trucks on a signpost fork, one lit, one plain. Wins over C2 (recognition) and C3 (no reaction evidence)."
+ },
+ "winner": {
+  "id": "C1",
+  "why": "Highest score (86, estimate). Global brand, fresh (Nov 2026), verified at article level by two outlets, a clear conflict with a measurable twist, and a lesson that travels to any business: separate loud reactions from large ones."
+ }
+}
