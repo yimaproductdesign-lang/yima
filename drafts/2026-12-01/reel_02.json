@@ -1,0 +1,797 @@
+{
+ "reel_id": "2026-12-01_EN",
+ "date": "2026-12-01",
+ "lang": "en",
+ "style": "editorial",
+ "motion": "v2",
+ "topic": "Coca-Cola's split Christmas and John Lewis's 'worst advert': loud comments versus audience tests",
+ "pillar": "brand_feedback_signal_vs_noise",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "audio": {
+  "mode": "generative",
+  "mood": "dark",
+  "drop_scene": "S5"
+ },
+ "cover": {
+  "bg": "graphite",
+  "kicker": "Coca-Cola's Christmas trucks",
+  "title": [
+   "Booed twice.",
+   "Aired it *again*."
+  ],
+  "objects": [
+   {
+    "src": "assets/objects/2026-11-06/megaphone.png",
+    "x": 520,
+    "y": 1330,
+    "w": 660,
+    "rot": 0
+   },
+   {
+    "src": "assets/objects/2026-11-14/santa_hat.png",
+    "x": 670,
+    "y": 1150,
+    "w": 290,
+    "rot": 14
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.techradar.com/ai-platforms-assistants/coca-cola-faces-backlash-again-for-missing-the-spirit-of-the-holidays-with-another-ai-slop-ad",
+     "publisher": "TechRadar",
+     "event_date": "2025-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Backlash again (2025, after 2024); reviewer called the 2025 AI ad 'still soulless'."
+    },
+    {
+     "url": "https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-09",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "AI Holidays Are Coming trucks back for a third year (UK). Author tested the new 2026 AI ad with 300 people: 5.7 Stars; 2024 and 2025 AI versions scored 5.9."
+    }
+   ],
+   "motion_rationale": "بلندگو با کلاه بابانوئل = هوِ کریسمس؛ اعتراض بلندِ آنلاین به تبلیغ کریسمس کوکاکولا",
+   "lines": [
+    {
+     "text": "The internet booed Coca-Cola's",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "AI Christmas trucks. *Twice*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mega",
+     "src": "assets/objects/2026-11-06/megaphone.png",
+     "x": 520,
+     "y": 1320,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise",
+     "vibrate": 3
+    },
+    {
+     "key": "hat",
+     "src": "assets/objects/2026-11-14/santa_hat.png",
+     "x": 660,
+     "y": 1160,
+     "w": 270,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "rot": 14,
+     "anim": "drop",
+     "delay": 0.6,
+     "z": 2
+    }
+   ],
+   "spot_y": 1280,
+   "shake": [
+    1.0,
+    8
+   ]
+  },
+  {
+   "id": "S2",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-09",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "AI Holidays Are Coming trucks back for a third year (UK). Author tested the new 2026 AI ad with 300 people: 5.7 Stars; 2024 and 2025 AI versions scored 5.9."
+    },
+    {
+     "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-20",
+     "retrieved_at": "2026-11-30 (stage 1; page blocked on re-check 2026-12-01)",
+     "claim": "US 2026 holiday work 'Enjoy Joy' is live-action; AI trucks back for a third Christmas in markets like the UK."
+    }
+   ],
+   "motion_rationale": "خط زمان ۲۰۲۴ ← ۲۰۲۵ ← ۲۰۲۶؛ نقطه‌ی فعال ۲۰۲۶ = بار سوم، با وجود دو بار هو",
+   "lines": [
+    {
+     "text": "This Christmas, in the UK,",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "it ran them *again*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "timeline",
+     "y": 1290,
+     "x0": 230,
+     "x1": 850,
+     "items": [
+      {
+       "label": "2024",
+       "note": "booed"
+      },
+      {
+       "label": "2025",
+       "note": "booed"
+      },
+      {
+       "label": "2026",
+       "note": "aired again"
+      }
+     ],
+     "active": 2,
+     "t": 0.3,
+     "span": 2.0,
+     "size": 58,
+     "note_size": 42
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.techradar.com/ai-platforms-assistants/coca-cola-faces-backlash-again-for-missing-the-spirit-of-the-holidays-with-another-ai-slop-ad",
+     "publisher": "TechRadar",
+     "event_date": "2025-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Backlash again (2025, after 2024); reviewer called the 2025 AI ad 'still soulless'."
+    }
+   ],
+   "motion_rationale": "بلندگوی لرزان = صدای بلند منتقدها؛ همان بلندگوی صحنه‌ی اول نزدیک‌تر می‌آید",
+   "lines": [
+    {
+     "text": "Critics called last year's version",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*soulless*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mega",
+     "src": "assets/objects/2026-11-06/megaphone.png",
+     "x": 540,
+     "y": 1300,
+     "w": 680,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "zoom",
+     "vibrate": 5
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S4",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-09",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "AI Holidays Are Coming trucks back for a third year (UK). Author tested the new 2026 AI ad with 300 people: 5.7 Stars; 2024 and 2025 AI versions scored 5.9."
+    }
+   ],
+   "motion_rationale": "ردیف ستاره‌ها = نمره‌ی آزمون مخاطب (۵٫۷ از ۵٫۹)؛ داده در برابر کامنت",
+   "lines": [
+    {
+     "text": "Then 300 people watched this year's:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*5.7* stars out of 5.9.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "An audience test.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "stars",
+     "src": "assets/objects/2026-11-12/stars_row.png",
+     "x": 540,
+     "y": 1300,
+     "w": 760,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
+     "publisher": "Marketing Dive",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "'Enjoy Joy' spots (WPP Open X, led by Ogilvy) highlight real people and pivot away from generative AI after two divisive AI years; Coca-Cola's quoted statements give no reason for the change."
+    },
+    {
+     "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-20",
+     "retrieved_at": "2026-11-30 (stage 1; page blocked on re-check 2026-12-01)",
+     "claim": "US 2026 holiday work 'Enjoy Joy' is live-action; AI trucks back for a third Christmas in markets like the UK."
+    }
+   ],
+   "motion_rationale": "چرخش (drop): تابلوی دوراهی = یک برند در یک کریسمس دو راه رفت",
+   "lines": [
+    {
+     "text": "In America,",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "it switched to *real people*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "sign",
+     "src": "assets/objects/2026-10-22/signpost.png",
+     "x": 540,
+     "y": 1290,
+     "w": 620,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "rise",
+     "push": 0.05
+    }
+   ],
+   "spot_y": 1290,
+   "flash": true,
+   "wipe": "iris",
+   "shake": [
+    0.05,
+    8
+   ]
+  },
+  {
+   "id": "S6",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/",
+     "publisher": "Marketing Dive",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "'Enjoy Joy' spots (WPP Open X, led by Ogilvy) highlight real people and pivot away from generative AI after two divisive AI years; Coca-Cola's quoted statements give no reason for the change."
+    },
+    {
+     "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-20",
+     "retrieved_at": "2026-11-30 (stage 1; page blocked on re-check 2026-12-01)",
+     "claim": "US 2026 holiday work 'Enjoy Joy' is live-action; AI trucks back for a third Christmas in markets like the UK."
+    }
+   ],
+   "motion_rationale": "دو برچسب در دو سوی صفحه = دو جواب کوکاکولا در دو کشور",
+   "lines": [
+    {
+     "text": "Same brand. Same Christmas.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*Two* answers.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "Coca-Cola hasn't said why.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "labels",
+     "items": [
+      {
+       "text": "UK: AI trucks",
+       "x": 380,
+       "y": 1200,
+       "t": 9,
+       "size": 58
+      },
+      {
+       "text": "US: real people",
+       "x": 640,
+       "y": 1360,
+       "t": 9,
+       "size": 64,
+       "acc": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling",
+     "publisher": "Creative Bloq",
+     "event_date": "2026-11-05",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Gloria and Pickles mauled online; Piers Morgan: 'possibly the worst advert I've ever seen for anything'; System1 5.6 stars, strongest John Lewis festive campaign since Excitable Edgar (2019)."
+    }
+   ],
+   "motion_rationale": "مهر لاستیکی که فرود می‌آید = حکم یک‌خطیِ «بدترین تبلیغ»",
+   "lines": [
+    {
+     "text": "Piers Morgan on John Lewis:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "“possibly the *worst advert*",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "I've ever seen.”",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "stamp",
+     "src": "assets/objects/2026-10-29/stamp.png",
+     "x": 540,
+     "y": 1385,
+     "w": 360,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "drop",
+     "rot": -6
+    }
+   ],
+   "spot_y": 1320,
+   "shake": [
+    0.75,
+    12
+   ]
+  },
+  {
+   "id": "S8",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling",
+     "publisher": "Creative Bloq",
+     "event_date": "2026-11-05",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Gloria and Pickles mauled online; Piers Morgan: 'possibly the worst advert I've ever seen for anything'; System1 5.6 stars, strongest John Lewis festive campaign since Excitable Edgar (2019)."
+    },
+    {
+     "url": "https://www.thedrum.com/opinion/andrew-tindall-they-may-be-loud-but-only-6-hated-the-john-lewis-christmas-ad-it-will-work",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Hundreds of people, nationally representative sample: 69% positive, 10% negative, 6% contempt; best John Lewis Christmas ad since Excitable Edgar in 2019."
+    }
+   ],
+   "motion_rationale": "جام = همان تبلیغ در آزمون مخاطب بهترین نتیجه‌ی شش سال اخیر جان لوئیس را گرفت",
+   "lines": [
+    {
+     "text": "It tested as John Lewis's",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*best* Christmas ad since 2019.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "trophy",
+     "src": "assets/objects/2026-10-24/trophy.png",
+     "x": 540,
+     "y": 1310,
+     "w": 420,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "rise",
+     "float": 5
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.thedrum.com/opinion/andrew-tindall-they-may-be-loud-but-only-6-hated-the-john-lewis-christmas-ad-it-will-work",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Hundreds of people, nationally representative sample: 69% positive, 10% negative, 6% contempt; best John Lewis Christmas ad since Excitable Edgar in 2019."
+    }
+   ],
+   "motion_rationale": "شمارنده که فقط تا ۶ می‌رسد و نوار تقریباً خالی می‌ماند = اقلیتِ واقعاً ناراضی",
+   "lines": [
+    {
+     "text": "Real dislike in that test:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "just *6%*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "counter",
+     "x": 540,
+     "y": 1230,
+     "size": 200,
+     "acc": true,
+     "t": 0.4,
+     "dur": 1.3,
+     "bar": [
+      150,
+      930,
+      1430
+     ],
+     "max": 100,
+     "to": 6,
+     "suffix": "%"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://www.techradar.com/ai-platforms-assistants/coca-cola-faces-backlash-again-for-missing-the-spirit-of-the-holidays-with-another-ai-slop-ad",
+     "publisher": "TechRadar",
+     "event_date": "2025-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Backlash again (2025, after 2024); reviewer called the 2025 AI ad 'still soulless'."
+    },
+    {
+     "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling",
+     "publisher": "Creative Bloq",
+     "event_date": "2026-11-05",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Gloria and Pickles mauled online; Piers Morgan: 'possibly the worst advert I've ever seen for anything'; System1 5.6 stars, strongest John Lewis festive campaign since Excitable Edgar (2019)."
+    },
+    {
+     "url": "https://www.thedrum.com/opinion/andrew-tindall-they-may-be-loud-but-only-6-hated-the-john-lewis-christmas-ad-it-will-work",
+     "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+     "event_date": "2026-11-04",
+     "retrieved_at": "2026-11-30T20:55-21:40+04:00 (stage 1); re-checked 2026-12-01 morning",
+     "claim": "Hundreds of people, nationally representative sample: 69% positive, 10% negative, 6% contempt; best John Lewis Christmas ad since Excitable Edgar in 2019."
+    }
+   ],
+   "motion_rationale": "کلمه‌های پرسروصدای کامنت‌ها محو می‌شوند و فقط عدد آرامِ «۶۹٪ مثبت» می‌ماند = بلند در برابر بزرگ",
+   "lines": [
+    {
+     "text": "My take:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "loud is not *large*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "words",
+     "mode": "fade",
+     "words": [
+      "soulless",
+      "boycott",
+      "tone deaf",
+      "worst ever",
+      "AI slop",
+      "69% positive"
+     ],
+     "keep": [
+      "69% positive"
+     ],
+     "keep_at": [
+      540,
+      1270
+     ],
+     "box": [
+      130,
+      1020,
+      950,
+      1500
+     ],
+     "size": 50
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "شیپور گوش = راضی‌ها ساکت‌اند؛ برای شنیدنشان باید خودت گوش بدهی",
+   "lines": [
+    {
+     "text": "Happy viewers",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "don't *post* about it.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "ear",
+     "src": "assets/objects/2026-11-06/ear_trumpet.png",
+     "x": 540,
+     "y": 1300,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "slide_l"
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S12",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "ترازو: «کامنت‌ها» سبک‌اند و بالا می‌روند، «مشتری‌ها» سنگین‌اند و پایین می‌نشینند = سروصدا را وزن کن",
+   "lines": [
+    {
+     "text": "Noise is still a signal.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*Weigh* it. Don't obey it.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "scale",
+     "src": "assets/objects/2026-10-22/scale.png",
+     "x": 540,
+     "y": 1330,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "rise"
+    }
+   ],
+   "fx": [
+    {
+     "type": "labels",
+     "items": [
+      {
+       "text": "comments",
+       "x": 340,
+       "y": 1010,
+       "t": 1.4,
+       "size": 52,
+       "move": "up"
+      },
+      {
+       "text": "customers",
+       "x": 740,
+       "y": 1010,
+       "t": 1.4,
+       "size": 56,
+       "acc": true,
+       "move": "down"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "ذره‌بین = پیش از تغییر مسیر، ببین چه کسی معترض است",
+   "lines": [
+    {
+     "text": "Before you turn, ask:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "my *customers*, or the internet?",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mag",
+     "src": "assets/objects/2026-10-22/magnifier.png",
+     "x": 540,
+     "y": 1300,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "rot": -10,
+     "anim": "slide_r"
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S14",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "بستن دایره با صحنه‌ی اول: بلندگو بیرون می‌رود و کلاه کریسمس (فصل، بازار) می‌ماند",
+   "lines": [
+    {
+     "text": "The comment section is a room.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Your *market* is the city.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mega",
+     "src": "assets/objects/2026-11-06/megaphone.png",
+     "x": 380,
+     "y": 1360,
+     "w": 420,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "exit": [
+      "left",
+      1.4
+     ]
+    },
+    {
+     "key": "hat",
+     "src": "assets/objects/2026-11-14/santa_hat.png",
+     "x": 600,
+     "y": 1250,
+     "w": 420,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "rot": 0,
+     "anim": "rise",
+     "delay": 0.4,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "bg": "primary",
+   "claim_type": "interpretation",
+   "motion_rationale": "کارت پایانی",
+   "lines": [
+    {
+     "text": "Write to me.",
+     "kind": "b",
+     "dim": false
+    }
+   ],
+   "logo": true,
+   "txt_top": 1080
+  }
+ ],
+ "caption": "The internet booed Coca-Cola's AI Christmas trucks two years running. This Christmas, in the UK, Coca-Cola ran them again.\n\nThe 2024 and 2025 AI versions of \"Holidays Are Coming\" both drew waves of online criticism; one reviewer called last year's \"still soulless\". This year the trucks are back in the UK for a third time. Andrew Tindall of System1 showed the 2026 version to 300 people: 5.7 stars out of a possible 5.9. Meanwhile in the US, Coca-Cola's new \"Enjoy Joy\" campaign features real people and steps away from generative AI. Coca-Cola hasn't said why the two markets differ.\n\nThe same month, Piers Morgan called John Lewis's \"Gloria and Pickles\" \"possibly the worst advert I've ever seen for anything\". In System1's testing it scored 5.6 stars, John Lewis's best Christmas ad since 2019. 69% reacted positively; 6% felt real contempt.\n\nMy take: loud is not large. People who liked an ad rarely post about it. But don't throw the noise away either. It's a signal. Weigh it; don't obey it.\n\nLimits: both System1 results were published by a System1 executive in an opinion column in The Drum. The Coca-Cola test is his own 300-person test; the John Lewis sample is described only as \"hundreds of people\". Star ratings predict ad effect; they are not sales. No source says Coca-Cola changed course in the US because of the backlash. Sources: The Drum, Marketing Dive, DesignRush, TechRadar, Creative Bloq. Objects in the reel are AI-generated.\n\nThe last time comments talked you out of a decision, did you count how many of them were your customers? Write to me.\n\n— Behnood Kavian",
+ "hashtags": [
+  "#branding",
+  "#marketing",
+  "#cocacola",
+  "#christmasads"
+ ],
+ "sources": [
+  {
+   "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+   "title": "Coca-Cola wouldn't make a third AI Christmas ad if online backlash mattered enough",
+   "date": "2026-11-09",
+   "url": "https://www.thedrum.com/opinion/coca-cola-wouldn-t-make-a-third-ai-christmas-ad-if-online-backlash-mattered-enough"
+  },
+  {
+   "publisher": "Marketing Dive",
+   "title": "Coca-Cola pivots from divisive AI-generated ads for holiday campaign",
+   "date": "2026-11-19",
+   "url": "https://www.marketingdive.com/news/coca-cola-pivots-from-divisive-ai-generated-ads-for-holiday-campaign/875215/"
+  },
+  {
+   "publisher": "DesignRush",
+   "title": "Coca-Cola, Ogilvy and WPP: 'Enjoy Joy' holiday ads",
+   "date": "2026-11-20",
+   "url": "https://news.designrush.com/coca-cola-ogilvy-wpp-enjoy-joy-holiday-ads"
+  },
+  {
+   "publisher": "TechRadar",
+   "title": "Coca-Cola faces backlash again for missing the spirit of the holidays with another AI-slop ad",
+   "date": "2025-11-04",
+   "url": "https://www.techradar.com/ai-platforms-assistants/coca-cola-faces-backlash-again-for-missing-the-spirit-of-the-holidays-with-another-ai-slop-ad"
+  },
+  {
+   "publisher": "Creative Bloq",
+   "title": "The John Lewis Christmas advert is getting a mauling",
+   "date": "2026-11-05",
+   "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling"
+  },
+  {
+   "publisher": "The Drum (opinion, Andrew Tindall, System1)",
+   "title": "They are loud, but only 6% really dislike the John Lewis Christmas ad",
+   "date": "2026-11-04",
+   "url": "https://www.thedrum.com/opinion/andrew-tindall-they-may-be-loud-but-only-6-hated-the-john-lewis-christmas-ad-it-will-work"
+  }
+ ],
+ "cta": "Write to me.",
+ "status": "DRAFT"
+}
