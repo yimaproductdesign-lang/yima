@@ -1,0 +1,398 @@
+{
+ "date": "2026-12-02",
+ "retrieved": "2026-12-01T20:55-21:25+04:00",
+ "stage": "1 (evening research)",
+ "method": "WebSearch (extended+standard) + WebFetch via fetch agents; 3 reasoning lenses; scoring per README owner rule 2026-11-11 (trend 25, recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5). Scores are editorial estimates.",
+ "failed_fetches": [
+  "https://www.creativereview.co.uk/gta-vi-launch-rockstar-games-marketing-brands/",
+  "https://lbbonline.com/news/Grand-theft-auto-vi-global-brands-marketing-round-up-news-list",
+  "https://www.thedrum.com/news/gta-vi-may-not-be-ripe-for-sponsorship-but-it-s-the-season-s-biggest-creator-event (empty body)",
+  "https://www.gamespot.com/articles/gta-6-promo-at-kfc-is-a-fake-funeral-so-you-can-take-the-day-off-to-play/",
+  "https://www.marketingweek.com/best-marketing-campaigns-2026/"
+ ],
+ "type_rotation": "last 6 days: 1,3,3,1,3,1 → type 2 chosen",
+ "recent_topics_checked": [
+  "2026-11-25 Black Friday name",
+  "2026-11-26 Maybelline",
+  "2026-11-27 Visa",
+  "2026-11-28 Hershey film",
+  "2026-11-29 Gucci/Hermès pricing",
+  "2026-11-30 Spotify Wrapped",
+  "2026-12-01 Coca-Cola/John Lewis Christmas"
+ ],
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "GTA VI: the biggest entertainment launch ever ($3.79B day one) keeps real brands out of its world, so the winners borrowed the day instead: Specsavers sponsored the wrong GTA, KFC held a funeral as an alibi, Logitech gave 7,000 staff the day off",
+   "brand": "GTA VI / Specsavers / KFC / Logitech",
+   "topic_type": 2,
+   "classification": "breaking→emerging (launch 19 Nov; 6+ outlets, verified at article level)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/the-specsavers-gta-6-campaign-is-hilariously-on-brand",
+     "publisher": "Creative Bloq (Joe Foley)",
+     "date": "2026-11-19",
+     "claim": "Specsavers announced its 'biggest partnership of all time' with GTA: GTA Transport Ltd, a road haulage company in Leicester, UK, not the game. Free eye test for every GTA Transport driver. Neil Liddle (Specsavers brand partnerships and sponsorships lead): 'It might not be the GTA partnership I originally had in mind but a deal's a deal.' Bugz Singh (GTA Transport): 'We were surprised when Specsavers got in touch, but we're delighted to be the GTA they've teamed up with.' Article: 'rises above most of the GTA VI trendjacking'; Rockstar 'has very limited collaborations' and uses 'parody fake brands' in-game. Image credit: Specsavers / Rockstar Games.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://news.designrush.com/specsavers-gta-vi-launch-gta-transport-partnership-marketing-stunt",
+     "publisher": "DesignRush (Roberto Orosa)",
+     "date": "2026-11-19",
+     "claim": "Same facts; in-house Specsavers partnerships team, no agency named. Specsavers' account replied 'Shaking our heads in the office rn.' Pre-launch copy counts differ across outlets (16m/17m/19m) — do NOT put a pre-order number on screen.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.mediaweek.com.au/kfc-stages-funeral-gta-vi-fans-alibi",
+     "publisher": "Mediaweek (Australia)",
+     "date": "2026-11-16",
+     "claim": "KFC Australia staged a funeral for fictional 'Ann Alibi' at KFC Robina, Gold Coast, Thursday 19 Nov, 11am (during working hours), livestreamed on Instagram; free KFC in person, free delivery via app on orders over $30. 'An independent initiative, with no official partnership with Rockstar Games or Grand Theft Auto VI.' Campaign notes: attending 'does not automatically qualify an employee for compassionate leave'.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.inc.com/annabel-burba/kfc-fake-funeral-gta-vi-release-marketing-stunt/91438945",
+     "publisher": "Inc. (Annabel Burba)",
+     "date": "2026-11-18",
+     "claim": "KFC post: 'Any resemblance to a certain launch date is purely coincidental and deeply respectful.' Attendees get proof of attendance via Instagram channel 'Kentucky Fried Yapping'. BambooHR: 18% of salaried workers planned the day off; PTO requests ~13% higher than comparable days; half planned to call in sick.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://fortune.com/2026/11/10/logitech-gaming-day-off-ahead-of-grand-theft-auto-six-release-ceo-hanneke-faber-boost-productivity/",
+     "publisher": "Fortune (Preston Fore)",
+     "date": "2026-11-10",
+     "claim": "Logitech 'Logi Game Day': one day off for 7,000 global employees to play a game; CEO Hanneke Faber plans to play on Nov 19. Faber: 'It's time to retire the stereotype that gaming is a waste of time.' CPO Elaine Laird: 'Play is not the opposite of work.' A US Army unit offered a four-day pass as a reenlistment incentive.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412",
+     "publisher": "ABC News",
+     "date": "2026-11-20",
+     "claim": "Per Take-Two press release: GTA VI reached $3.79 billion in first-day retail sales, a record for entertainment across any medium; 32.5 million units sold before release.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.foxbusiness.com/entertainment/grand-theft-auto-vi-shatters-entertainment-records-staggering-3-79b-debut",
+     "publisher": "Fox Business (Reuters contributed)",
+     "date": "2026-11-21",
+     "claim": "$3.79B estimated first-day sales (company figures through end of Nov 19), above Avengers: Endgame's ~$2.94B worldwide box office (different revenue measures — say so if compared); nearly five times GTA V's estimated $800M first 24h.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.adweek.com/brand-marketing/6-ways-brands-are-capturing-buzz-around-gta-6s-release/",
+     "publisher": "Adweek (Christopher Cicchiello; paywalled, intro only)",
+     "date": "2026-11-18",
+     "claim": "The franchise is 'notorious for rejecting in-game brand integrations', using parodied brands; examples include Logitech's day off and Popeyes' 'Spice City' sandwich (details paywalled, not verified).",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://news.designrush.com/gta-6-brand-partners-rockstar-netflix-nike-spotify-miami-heat-atlantic",
+     "publisher": "DesignRush",
+     "date": "2026-11-19",
+     "claim": "Rockstar's few official partners: Netflix (Extended Look, 31.1M views in four days), YouTube, Atlantic Records album, Spotify, Miami Heat 'A Night in Vice City', Nike x Cactus Jack AF1, Oakley Frogskins collector box.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://gtaintel.com/news/gta-6-gta-flu-launch-day-productivity",
+     "publisher": "GTA Intel (independent fan site; low weight)",
+     "date": "2026-07-28",
+     "claim": "'GTA Flu' running joke; Burger Motorsports memo announced an 'operational pause' on Nov 19; Take-Two CEO Strauss Zelnick (April 2026): 'a lot of people will be calling in sick on November 19.' The '$1 billion lost productivity' figure is back-of-envelope — keep off screen.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.socialsamosa.com/samosa-snippets/pop-culture-trends-kept-scrolling-november-2026-12854033",
+     "publisher": "Social Samosa (Payal Navarkar)",
+     "date": "2026-12-01",
+     "claim": "November roundup: KFC Australia GTA VI funeral (Nov 19); @007 X post 'Robert Pattinson is James Bond' (Nov 16) 'crossed 69.1 million views and 1.35 million likes within a couple of days', brands joined with welcome posts; Finnish Embassy Canberra 'closure' post (~Nov 10) watched nearly 10 million times, tied to Visit Finland 'Love at First Bite'.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 24,
+    "brand_recognition_20": 19,
+    "curiosity_surprise_15": 14,
+    "story_drama_15": 14,
+    "freshness_10": 8,
+    "business_lesson_10": 9,
+    "verifiability_5": 5,
+    "total": 93
+   },
+   "notes": "Virality evidence: $3.79B record (Take-Two), multi-outlet coverage of the brand stunts, Creative Bloq calls Specsavers 'best brand collaboration of the year' (opinion). Engagement numbers for the stunts themselves NOT found — don't claim stunt view counts.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C2",
+   "title": "'Robert Pattinson is James Bond': @007 post hit 69.1M views; brands piled in with welcome posts",
+   "brand": "007 / Amazon MGM",
+   "topic_type": 2,
+   "classification": "emerging (16 Nov; one roundup read, casting widely covered)",
+   "sources": [
+    {
+     "url": "https://www.socialsamosa.com/samosa-snippets/pop-culture-trends-kept-scrolling-november-2026-12854033",
+     "publisher": "Social Samosa (Payal Navarkar)",
+     "date": "2026-12-01",
+     "claim": "November roundup: KFC Australia GTA VI funeral (Nov 19); @007 X post 'Robert Pattinson is James Bond' (Nov 16) 'crossed 69.1 million views and 1.35 million likes within a couple of days', brands joined with welcome posts; Finnish Embassy Canberra 'closure' post (~Nov 10) watched nearly 10 million times, tied to Visit Finland 'Love at First Bite'.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 20,
+    "brand_recognition_20": 19,
+    "curiosity_surprise_15": 8,
+    "story_drama_15": 8,
+    "freshness_10": 8,
+    "business_lesson_10": 5,
+    "verifiability_5": 3,
+    "total": 71
+   },
+   "notes": "Mostly a casting story; brand angle thin (which brands, what worked not verified). Fails brand-fit gate as main topic.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C3",
+   "title": "Finnish Embassy's fake 'closure' post (~10M views) was a Visit Finland campaign",
+   "brand": "Visit Finland",
+   "topic_type": 2,
+   "classification": "emerging (~10 Nov, at edge of 14-day window)",
+   "sources": [
+    {
+     "url": "https://www.socialsamosa.com/samosa-snippets/pop-culture-trends-kept-scrolling-november-2026-12854033",
+     "publisher": "Social Samosa (Payal Navarkar)",
+     "date": "2026-12-01",
+     "claim": "November roundup: KFC Australia GTA VI funeral (Nov 19); @007 X post 'Robert Pattinson is James Bond' (Nov 16) 'crossed 69.1 million views and 1.35 million likes within a couple of days', brands joined with welcome posts; Finnish Embassy Canberra 'closure' post (~Nov 10) watched nearly 10 million times, tied to Visit Finland 'Love at First Bite'.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 17,
+    "brand_recognition_20": 10,
+    "curiosity_surprise_15": 12,
+    "story_drama_15": 10,
+    "freshness_10": 5,
+    "business_lesson_10": 7,
+    "verifiability_5": 3,
+    "total": 64
+   },
+   "notes": "Low recognition for Persian audience; country-tourism branding; only one roundup read.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C4",
+   "title": "Lala (Mexico) redesigned its cream tub with a label space because people reuse it for leftovers",
+   "brand": "Lala",
+   "topic_type": 3,
+   "classification": "hidden_gem (12 Oct; older than window)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/this-ingenious-packaging-design-went-viral-simply-by-recognising-how-people-were-already-using-it",
+     "publisher": "Creative Bloq (Joe Foley)",
+     "date": "2026-10-12",
+     "claim": "Lala tub redesigned with space to write what's stored inside, recognising the reuse habit; agencies Zurda México and Conciergency; no metrics given.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 10,
+    "brand_recognition_20": 7,
+    "curiosity_surprise_15": 13,
+    "story_drama_15": 10,
+    "freshness_10": 3,
+    "business_lesson_10": 9,
+    "verifiability_5": 3,
+    "total": 55
+   },
+   "notes": "Lovely insight story but brand unknown to both audiences; no virality numbers. Keep for an evergreen slot.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C5",
+   "title": "'2026 is the year of the cancelled ad': Pepsi, Callaway, Novig/Sydney Sweeney, Converse ads pulled",
+   "brand": "Pepsi / Converse / Novig",
+   "topic_type": 1,
+   "classification": "evergreen roundup (28 Sep; stale)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/design/advertising/2026-is-the-year-of-the-cancelled-ad",
+     "publisher": "Creative Bloq (Tom May, opinion)",
+     "date": "2026-09-28",
+     "claim": "Ads 'have simply stopped being things we watch, and become things we argue about instead'; Pepsi Wild Cherry Threads post deleted; Callaway ad deleted same day; Converse Karina image read as KKK hood.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 12,
+    "brand_recognition_20": 16,
+    "curiosity_surprise_15": 8,
+    "story_drama_15": 10,
+    "freshness_10": 2,
+    "business_lesson_10": 8,
+    "verifiability_5": 4,
+    "total": 60
+   },
+   "notes": "Too old for type 1 freshness; overlaps 12-01 backlash theme.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C6",
+   "title": "Converse pulled an Instagram ad over KKK-hood resemblance",
+   "brand": "Converse",
+   "topic_type": 1,
+   "classification": "stale (Sep 2026)",
+   "sources": [
+    {
+     "url": "https://spillhour.com/converse-pulls-2026-deeply-upsetting-advert-after-kkk-hood-backlash-brand-vows-review/",
+     "publisher": "SpillHour (aggregator; low reliability)",
+     "date": "2026-09-20",
+     "claim": "Post removed, internal review; details conflict with Creative Bloq.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 8,
+    "brand_recognition_20": 15,
+    "curiosity_surprise_15": 7,
+    "story_drama_15": 9,
+    "freshness_10": 1,
+    "business_lesson_10": 6,
+    "verifiability_5": 2,
+    "total": 48
+   },
+   "notes": "Unreliable source; old; sensitive.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C7",
+   "title": "DJI pulled an AI-generated TikTok ad after creators spotted a mangled logo",
+   "brand": "DJI",
+   "topic_type": 1,
+   "classification": "stale (28 Jul 2026)",
+   "sources": [
+    {
+     "url": "https://www.videomaker.com/news/dji-pulls-ai-generated-tiktok-ad-after-angry-response-from-creators/",
+     "publisher": "Videomaker (Pete Tomkies)",
+     "date": "2026-07-28",
+     "claim": "DJI Mic Mini AI ad pulled; creators: 'For a camera company this is inexcusable.'",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 8,
+    "brand_recognition_20": 12,
+    "curiosity_surprise_15": 9,
+    "story_drama_15": 9,
+    "freshness_10": 1,
+    "business_lesson_10": 7,
+    "verifiability_5": 4,
+    "total": 50
+   },
+   "notes": "Old; AI-ad angle used 11-24 and 12-01.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C8",
+   "title": "Logitech gives 7,000 employees a game day off — employer branding via GTA VI",
+   "brand": "Logitech",
+   "topic_type": 2,
+   "classification": "emerging (10 Nov)",
+   "sources": [
+    {
+     "url": "https://fortune.com/2026/11/10/logitech-gaming-day-off-ahead-of-grand-theft-auto-six-release-ceo-hanneke-faber-boost-productivity/",
+     "publisher": "Fortune (Preston Fore)",
+     "date": "2026-11-10",
+     "claim": "Logitech 'Logi Game Day': one day off for 7,000 global employees to play a game; CEO Hanneke Faber plans to play on Nov 19. Faber: 'It's time to retire the stereotype that gaming is a waste of time.' CPO Elaine Laird: 'Play is not the opposite of work.' A US Army unit offered a four-day pass as a reenlistment incentive.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 15,
+    "brand_recognition_20": 14,
+    "curiosity_surprise_15": 10,
+    "story_drama_15": 8,
+    "freshness_10": 6,
+    "business_lesson_10": 8,
+    "verifiability_5": 5,
+    "total": 66
+   },
+   "notes": "Strong, but stronger as one proof inside C1.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C9",
+   "title": "Sinulog 2027 festival logo changed after public backlash",
+   "brand": "Sinulog (Cebu festival)",
+   "topic_type": 1,
+   "classification": "breaking (26 Nov) — headline only, not fetched",
+   "sources": [
+    {
+     "url": "https://www.manilatimes.net/2026/11/26/regions/sinulog-2027-logo-changed-after-public-backlash/2478481",
+     "publisher": "The Manila Times",
+     "date": "2026-11-26",
+     "claim": "Headline: logo changed after public backlash (article body not read).",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 8,
+    "brand_recognition_20": 4,
+    "curiosity_surprise_15": 8,
+    "story_drama_15": 9,
+    "freshness_10": 9,
+    "business_lesson_10": 7,
+    "verifiability_5": 2,
+    "total": 47
+   },
+   "notes": "Unknown brand to both audiences; not read in full.",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  },
+  {
+   "id": "C10",
+   "title": "Rockstar's own launch: Netflix premiere window (31.1M views in four days), Atlantic album, Nike/Oakley/Miami Heat — almost no paid ads, very few partners",
+   "brand": "Rockstar / Netflix / Nike",
+   "topic_type": 2,
+   "classification": "emerging",
+   "sources": [
+    {
+     "url": "https://news.designrush.com/gta-6-brand-partners-rockstar-netflix-nike-spotify-miami-heat-atlantic",
+     "publisher": "DesignRush",
+     "date": "2026-11-19",
+     "claim": "Rockstar's few official partners: Netflix (Extended Look, 31.1M views in four days), YouTube, Atlantic Records album, Spotify, Miami Heat 'A Night in Vice City', Nike x Cactus Jack AF1, Oakley Frogskins collector box.",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    },
+    {
+     "url": "https://www.adweek.com/brand-marketing/6-ways-brands-are-capturing-buzz-around-gta-6s-release/",
+     "publisher": "Adweek (Christopher Cicchiello; paywalled, intro only)",
+     "date": "2026-11-18",
+     "claim": "The franchise is 'notorious for rejecting in-game brand integrations', using parodied brands; examples include Logitech's day off and Popeyes' 'Spice City' sandwich (details paywalled, not verified).",
+     "retrieved": "2026-12-01T20:55-21:25+04:00"
+    }
+   ],
+   "scores": {
+    "trend_virality_25": 18,
+    "brand_recognition_20": 19,
+    "curiosity_surprise_15": 9,
+    "story_drama_15": 8,
+    "freshness_10": 8,
+    "business_lesson_10": 7,
+    "verifiability_5": 3,
+    "total": 72
+   },
+   "notes": "Folded into C1 as context (why outsiders had to hijack: the official door is nearly shut).",
+   "sources_retrieved": "2026-12-01T20:55-21:25+04:00"
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "C1 core facts verified in multiple outlets: $3.79B/record (ABC citing Take-Two, Fox Business citing Rockstar/Reuters); Specsavers x GTA Transport (Creative Bloq, DesignRush, with quotes); KFC Ann Alibi funeral (Mediaweek, Inc., Social Samosa); Logitech 7,000 (Fortune). Risks: pre-order counts conflict (16/17/19/32.5M across outlets) — use only $3.79B on screen; '$1B productivity' is back-of-envelope — off screen; no engagement numbers for the stunts — never call any stunt 'viral' with a number; Rockstar's ban on real brands is described as 'notorious for rejecting in-game brand integrations' (Adweek) and 'very limited collaborations' (Creative Bloq) — phrase as 'keeps real brands out of its game world', not as an absolute legal ban; KFC Robina was 'subject to final site approvals' — say KFC 'announced/staged', don't claim attendance. Creative Review, LBB, The Drum, GameSpot fetches failed.",
+  "audience_psychology": "Universal recognisability: GTA is known to Persian and international young audiences alike; 'calling in sick for a game' is a relatable shared joke; Specsavers' 'wrong GTA' is a send-to-a-friend punchline; the funeral-alibi is absurd and memorable. Curiosity gap: 'the biggest launch in history let almost no brands in — so how did KFC and Specsavers get in?'",
+  "brand_fit": "Behnood Kavian = brand strategy for business owners. Lesson transfers directly to small brands: you can't buy the cultural moment, but you can enter it through your own brand truth (Specsavers' 2002 line 'Should've gone to Specsavers', KFC's delivery, Logitech = gaming). Contrast with lazy trendjacking (logo + hashtag). Type 2 — breaks run of types 1/3 (last six: 1,3,3,1,3,1)."
+ },
+ "gates": {
+  "brand_fit_gate": {
+   "C1": "pass",
+   "C2": "fail (casting story, brand angle unverified)",
+   "C3": "pass (weak recognition)",
+   "C4": "pass",
+   "C10": "pass as context"
+  },
+  "story_gate": "C1 wins: tension = the biggest launch ever kept the door shut to brands, and the brands that won didn't pay to get in; concrete images = a driver getting an eye test under a 'GTA' truck, a funeral with a condolence book for 'Ann Alibi', an empty office on a Thursday."
+ },
+ "winner": "C1"
+}
