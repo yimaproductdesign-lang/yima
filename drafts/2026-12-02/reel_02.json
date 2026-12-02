@@ -1,0 +1,836 @@
+{
+ "reel_id": "2026-12-02_EN",
+ "date": "2026-12-02",
+ "lang": "en",
+ "style": "editorial",
+ "motion": "v2",
+ "topic": "GTA VI kept real brands out of the biggest entertainment launch ever; Specsavers, KFC and Logitech walked in through their own door",
+ "pillar": "trendjacking_cultural_moments",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "audio": {
+  "mode": "generative",
+  "mood": "dark",
+  "drop_scene": "S5"
+ },
+ "cover": {
+  "bg": "graphite",
+  "kicker": "The GTA VI launch",
+  "title": [
+   "Locked out.",
+   "Got in *anyway*."
+  ],
+  "objects": [
+   {
+    "src": "assets/objects/2026-12-02/truck.png",
+    "x": 540,
+    "y": 1420,
+    "w": 760,
+    "rot": 0
+   },
+   {
+    "src": "assets/objects/2026-12-02/glasses.png",
+    "x": 560,
+    "y": 1230,
+    "w": 520,
+    "rot": -4
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026075217/exhibit9918k.htm",
+     "publisher": "Take-Two Interactive (Form 8-K press release)",
+     "event_date": "2026-11",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Day one retail sales reached $3.79 billion, a new record for entertainment across any medium; 'biggest entertainment launch in history'; company estimates through end of day 19 Nov worldwide."
+    },
+    {
+     "url": "https://www.creativeboom.com/insight/why-gta-6-is-the-years-biggest-campaign-for-a-brand-that-refuses-to-sell-ad-space/",
+     "publisher": "Creative Boom (Katy Cowan)",
+     "event_date": "2026-11-18",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "'Rockstar refuses product placement, yet brands everywhere are copying Vice City.' Take-Two CEO Strauss Zelnick reportedly: 'all the brands are made up.' In-game parody brands designed in-house."
+    }
+   ],
+   "motion_rationale": "دسته‌ی بازی = بزرگ‌ترین عرضه‌ی سرگرمی؛ قفلی که رویش می‌افتد = در به روی برندها بسته است",
+   "lines": [
+    {
+     "text": "The biggest entertainment launch ever",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "kept *brands* out.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "ctrl",
+     "src": "assets/objects/2026-12-02/controller.png",
+     "x": 540,
+     "y": 1300,
+     "w": 620,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    },
+    {
+     "key": "lock",
+     "src": "assets/objects/2026-11-28/padlock.png",
+     "x": 700,
+     "y": 1180,
+     "w": 230,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "drop",
+     "delay": 0.7,
+     "rot": 8,
+     "z": 2
+    }
+   ],
+   "spot_y": 1280,
+   "shake": [
+    0.95,
+    8
+   ]
+  },
+  {
+   "id": "S2",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026075217/exhibit9918k.htm",
+     "publisher": "Take-Two Interactive (Form 8-K press release)",
+     "event_date": "2026-11",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Day one retail sales reached $3.79 billion, a new record for entertainment across any medium; 'biggest entertainment launch in history'; company estimates through end of day 19 Nov worldwide."
+    },
+    {
+     "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412",
+     "publisher": "ABC News",
+     "event_date": "2026-11-20",
+     "retrieved_at": "2026-12-01 evening (stage 1); morning re-fetch blocked, corroborated by search results 2026-12-02",
+     "claim": "Per Take-Two: $3.79B first-day retail sales, record for entertainment across any medium."
+    }
+   ],
+   "motion_rationale": "شمارنده‌ای که تا ۳٫۷۹ میلیارد دلار بالا می‌رود = مقیاس رکورد روز اول؛ تنها عدد ریل",
+   "lines": [
+    {
+     "text": "GTA VI on day one:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "a *record* for any medium.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "The publisher's own estimate.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "counter",
+     "x": 540,
+     "y": 1210,
+     "size": 190,
+     "acc": true,
+     "t": 0.4,
+     "dur": 1.4,
+     "from": 0,
+     "to": 3.79,
+     "dec": 2,
+     "prefix": "$",
+     "label": "billion, day one",
+     "label_size": 52
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.creativeboom.com/insight/why-gta-6-is-the-years-biggest-campaign-for-a-brand-that-refuses-to-sell-ad-space/",
+     "publisher": "Creative Boom (Katy Cowan)",
+     "event_date": "2026-11-18",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "'Rockstar refuses product placement, yet brands everywhere are copying Vice City.' Take-Two CEO Strauss Zelnick reportedly: 'all the brands are made up.' In-game parody brands designed in-house."
+    }
+   ],
+   "motion_rationale": "همان قفل نزدیک می‌آید = بازی برند واقعی را راه نمی‌دهد؛ همه‌ی برندهای داخلش ساختگی‌اند",
+   "lines": [
+    {
+     "text": "Inside the game,",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "every brand is *made up*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "lock",
+     "src": "assets/objects/2026-11-28/padlock.png",
+     "x": 540,
+     "y": 1300,
+     "w": 420,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "zoom",
+     "vibrate": 2
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S4",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.creativebloq.com/news/from-burger-king-to-shrek-gta-vi-trend-jacking-is-out-of-control",
+     "publisher": "Creative Bloq",
+     "event_date": "2026-10-22",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Brands from Burger King to Hyundai, JBL and Axe dressed posts in GTA VI's style; 'lazy trendjacking that's more likely to attract ridicule'."
+    }
+   ],
+   "motion_rationale": "کلمه‌های تکراری پست‌های ترند (نئون، نخل، غروب) شلوغ و هم‌شکل می‌جوشند = همه یک لباس قرضی پوشیدند",
+   "lines": [
+    {
+     "text": "So most brands borrowed its look:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "the same *neon* sunset.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "words",
+     "mode": "pop",
+     "words": [
+      "neon pink",
+      "palm trees",
+      "#GTA6",
+      "sunset",
+      "game font",
+      "sports car"
+     ],
+     "box": [
+      110,
+      1010,
+      970,
+      1520
+     ],
+     "size": 56,
+     "seed": 11
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://news.designrush.com/specsavers-gta-vi-launch-gta-transport-partnership-marketing-stunt",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Specsavers' 'Biggest Partnership of All Time' with GTA Transport Ltd, a haulage company in Leicester; free eye test for every GTA Transport driver; plays on 'Should've gone to Specsavers'; Neil Liddle: 'It might not be the GTA partnership I originally had in mind, but a deal's a deal.'"
+    },
+    {
+     "url": "https://www.inc.com/annabel-burba/kfc-fake-funeral-gta-vi-release-marketing-stunt/91438945",
+     "publisher": "Inc. (Annabel Burba)",
+     "event_date": "2026-11-18",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "KFC Australia fake funeral for 'Ann Alibi', 19 Nov, 11 a.m.; proof of attendance via Instagram channel 'Kentucky Fried Yapping'; free nationwide delivery; 'Any resemblance to a certain launch date is purely coincidental and deeply respectful.'"
+    },
+    {
+     "url": "https://www.entrepreneur.com/business-news/14-billion-tech-company-is-giving-a-game-day-to-all-of-its-7000-employees",
+     "publisher": "Entrepreneur",
+     "event_date": "2026-11-11",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Logitech 'Logi Game Day': each of 7,000 employees, interns included, gets one paid day to game; Hanneke Faber: 'It's time to retire the stereotype that gaming is a waste of time.'"
+    }
+   ],
+   "motion_rationale": "چرخش ریل: دری نیمه‌باز با نوری از لایش = برنده‌ها از درِ خودشان وارد شدند",
+   "lines": [
+    {
+     "text": "Three brands",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "walked in through their *own* door.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "door",
+     "src": "assets/objects/2026-12-02/door.png",
+     "x": 540,
+     "y": 1290,
+     "w": 380,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise",
+     "push": 0.05
+    }
+   ],
+   "spot_y": 1290,
+   "flash": true,
+   "wipe": "iris",
+   "shake": [
+    0.05,
+    8
+   ]
+  },
+  {
+   "id": "S6",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://news.designrush.com/specsavers-gta-vi-launch-gta-transport-partnership-marketing-stunt",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Specsavers' 'Biggest Partnership of All Time' with GTA Transport Ltd, a haulage company in Leicester; free eye test for every GTA Transport driver; plays on 'Should've gone to Specsavers'; Neil Liddle: 'It might not be the GTA partnership I originally had in mind, but a deal's a deal.'"
+    },
+    {
+     "url": "https://www.creativebloq.com/news/the-specsavers-gta-6-campaign-is-hilariously-on-brand",
+     "publisher": "Creative Bloq (Joe Foley)",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-12-01 evening (stage 1); morning re-fetch blocked, corroborated by search results 2026-12-02",
+     "claim": "Specsavers x GTA Transport; 'rises above most of the GTA VI trendjacking'."
+    }
+   ],
+   "motion_rationale": "کامیون باری = GTA Transport، شرکت باربری؛ «GTA»ی اشتباهی که اسپکسیورز با آن قرارداد بست",
+   "lines": [
+    {
+     "text": "Specsavers signed a deal with GTA.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Just not *that* GTA.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "A haulage firm in Leicester.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "truck",
+     "src": "assets/objects/2026-12-02/truck.png",
+     "x": 540,
+     "y": 1330,
+     "w": 800,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "slide_r"
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://news.designrush.com/specsavers-gta-vi-launch-gta-transport-partnership-marketing-stunt",
+     "publisher": "DesignRush",
+     "event_date": "2026-11-19",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Specsavers' 'Biggest Partnership of All Time' with GTA Transport Ltd, a haulage company in Leicester; free eye test for every GTA Transport driver; plays on 'Should've gone to Specsavers'; Neil Liddle: 'It might not be the GTA partnership I originally had in mind, but a deal's a deal.'"
+    }
+   ],
+   "motion_rationale": "عینک روی کامیون = معاینه‌ی چشم رایگان برای راننده‌ها؛ شوخی همیشگی اسپکسیورز با ابزار خودش",
+   "lines": [
+    {
+     "text": "Free eye tests for every driver.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Should've gone to *Specsavers*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "truck",
+     "src": "assets/objects/2026-12-02/truck.png",
+     "x": 540,
+     "y": 1400,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade"
+    },
+    {
+     "key": "glasses",
+     "src": "assets/objects/2026-12-02/glasses.png",
+     "x": 560,
+     "y": 1220,
+     "w": 520,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "drop",
+     "delay": 0.5,
+     "rot": -4,
+     "z": 2
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S8",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.inc.com/annabel-burba/kfc-fake-funeral-gta-vi-release-marketing-stunt/91438945",
+     "publisher": "Inc. (Annabel Burba)",
+     "event_date": "2026-11-18",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "KFC Australia fake funeral for 'Ann Alibi', 19 Nov, 11 a.m.; proof of attendance via Instagram channel 'Kentucky Fried Yapping'; free nationwide delivery; 'Any resemblance to a certain launch date is purely coincidental and deeply respectful.'"
+    },
+    {
+     "url": "https://www.mediaweek.com.au/kfc-stages-funeral-gta-vi-fans-alibi",
+     "publisher": "Mediaweek",
+     "event_date": "2026-11-16",
+     "retrieved_at": "2026-12-01 evening (stage 1); morning re-fetch blocked, corroborated by search results 2026-12-02",
+     "claim": "Funeral at KFC Robina, Gold Coast, livestreamed; 'no official partnership with Rockstar Games or Grand Theft Auto VI'."
+    }
+   ],
+   "motion_rationale": "سوسن سفید روی کارت تسلیت = مراسم ختمِ ساختگیِ «اَن الیبای»",
+   "lines": [
+    {
+     "text": "KFC Australia held a launch-day funeral.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "RIP *Ann Alibi*.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "11am. Working hours.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "lily",
+     "src": "assets/objects/2026-12-02/lily.png",
+     "x": 540,
+     "y": 1320,
+     "w": 620,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "float": 3
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://www.inc.com/annabel-burba/kfc-fake-funeral-gta-vi-release-marketing-stunt/91438945",
+     "publisher": "Inc. (Annabel Burba)",
+     "event_date": "2026-11-18",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "KFC Australia fake funeral for 'Ann Alibi', 19 Nov, 11 a.m.; proof of attendance via Instagram channel 'Kentucky Fried Yapping'; free nationwide delivery; 'Any resemblance to a certain launch date is purely coincidental and deeply respectful.'"
+    },
+    {
+     "url": "https://www.mediaweek.com.au/kfc-stages-funeral-gta-vi-fans-alibi",
+     "publisher": "Mediaweek",
+     "event_date": "2026-11-16",
+     "retrieved_at": "2026-12-01 evening (stage 1); morning re-fetch blocked, corroborated by search results 2026-12-02",
+     "claim": "Funeral at KFC Robina, Gold Coast, livestreamed; 'no official partnership with Rockstar Games or Grand Theft Auto VI'."
+    }
+   ],
+   "motion_rationale": "ذره‌بین از میان کلمه‌های مراسم رد می‌شود و روی «بهانه» می‌ایستد = کی‌اف‌سی بهانه را فروخت، نه بازی را",
+   "lines": [
+    {
+     "text": "It didn't sell the game.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "It sold the *alibi*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "words",
+     "mode": "lens",
+     "words": [
+      "funeral",
+      "day off",
+      "11am",
+      "free delivery",
+      "alibi",
+      "condolences",
+      "livestream"
+     ],
+     "keep": [
+      "alibi"
+     ],
+     "keep_at": [
+      560,
+      1290
+     ],
+     "box": [
+      110,
+      1000,
+      970,
+      1500
+     ],
+     "size": 54,
+     "seed": 3,
+     "r": 150,
+     "lens": "assets/objects/2026-10-22/magnifier.png",
+     "lens_w": 520,
+     "hit_t": 2.3,
+     "path": [
+      [
+       0,
+       300,
+       1060
+      ],
+      [
+       1.2,
+       780,
+       1150
+      ],
+      [
+       2.2,
+       560,
+       1290
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "bg": "paper",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://www.entrepreneur.com/business-news/14-billion-tech-company-is-giving-a-game-day-to-all-of-its-7000-employees",
+     "publisher": "Entrepreneur",
+     "event_date": "2026-11-11",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Logitech 'Logi Game Day': each of 7,000 employees, interns included, gets one paid day to game; Hanneke Faber: 'It's time to retire the stereotype that gaming is a waste of time.'"
+    },
+    {
+     "url": "https://fortune.com/2026/11/10/logitech-gaming-day-off-ahead-of-grand-theft-auto-six-release-ceo-hanneke-faber-boost-productivity/",
+     "publisher": "Fortune (Preston Fore)",
+     "event_date": "2026-11-10",
+     "retrieved_at": "2026-12-01 evening (stage 1); morning re-fetch blocked, corroborated by search results 2026-12-02",
+     "claim": "Logitech gives 7,000 employees a day off to game; CEO plans to play on launch day."
+    }
+   ],
+   "motion_rationale": "تقویم با یک روزِ دورگرفته = روز مرخصیِ بازی لاجیتک",
+   "lines": [
+    {
+     "text": "Logitech gave every employee",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "a paid *day off* to play.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "cal",
+     "src": "assets/objects/2026-12-02/calendar.png",
+     "x": 540,
+     "y": 1310,
+     "w": 560,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://www.entrepreneur.com/business-news/14-billion-tech-company-is-giving-a-game-day-to-all-of-its-7000-employees",
+     "publisher": "Entrepreneur",
+     "event_date": "2026-11-11",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Logitech 'Logi Game Day': each of 7,000 employees, interns included, gets one paid day to game; Hanneke Faber: 'It's time to retire the stereotype that gaming is a waste of time.'"
+    }
+   ],
+   "motion_rationale": "بازگشت دسته‌ی بازی صحنه‌ی اول = محصول خود لاجیتک؛ مرخصی همان تبلیغ بود",
+   "lines": [
+    {
+     "text": "For a controller maker,",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "the day off *was* the ad.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "ctrl",
+     "src": "assets/objects/2026-12-02/controller.png",
+     "x": 540,
+     "y": 1300,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "zoom",
+     "float": 4
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S12",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://www.creativebloq.com/news/from-burger-king-to-shrek-gta-vi-trend-jacking-is-out-of-control",
+     "publisher": "Creative Bloq",
+     "event_date": "2026-10-22",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Brands from Burger King to Hyundai, JBL and Axe dressed posts in GTA VI's style; 'lazy trendjacking that's more likely to attract ridicule'."
+    }
+   ],
+   "motion_rationale": "نقاب = ترند را مثل لباس مبدل پوشیدن به‌جای حرف زدن با صدای خود",
+   "lines": [
+    {
+     "text": "My take: most brands",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "wore the trend like a *costume*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "mask",
+     "src": "assets/objects/2026-11-08/mask.png",
+     "x": 540,
+     "y": 1310,
+     "w": 600,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "drop",
+     "rot": -5
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "کلید = حرفی که فقط از خود برند برمی‌آید، کلید ورود به لحظه",
+   "lines": [
+    {
+     "text": "The winners said what",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "only *they* could say.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "key",
+     "src": "assets/objects/2026-10-24/key.png",
+     "x": 540,
+     "y": 1300,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "slide_l",
+     "rot": -8
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S14",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "بستن دایره: درِ خودت و عینکِ خودت = از دید برند خودت به ترند نگاه کن",
+   "lines": [
+    {
+     "text": "Before riding a trend, ask:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "what can only *we* say here?",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "If any logo would fit, skip it.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "door",
+     "src": "assets/objects/2026-12-02/door.png",
+     "x": 330,
+     "y": 1310,
+     "w": 330,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade"
+    },
+    {
+     "key": "glasses",
+     "src": "assets/objects/2026-12-02/glasses.png",
+     "x": 680,
+     "y": 1380,
+     "w": 400,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise",
+     "delay": 0.4,
+     "rot": -4,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "bg": "primary",
+   "claim_type": "interpretation",
+   "motion_rationale": "کارت پایانی",
+   "lines": [
+    {
+     "text": "Write to me.",
+     "kind": "b",
+     "dim": false
+    }
+   ],
+   "logo": true,
+   "txt_top": 1080
+  }
+ ],
+ "caption": "The biggest launch in entertainment history kept brands out. Three walked in through their own door.\n\nGTA VI sold an estimated $3.79 billion on day one, a record for entertainment in any medium, according to its publisher Take-Two. But Rockstar doesn't sell product placement; every brand inside the game is made up. So most brands just borrowed its look: the same neon, the same palms, the same sunset.\n\nSpecsavers signed a deal with \"GTA\": GTA Transport, a haulage firm in Leicester, with free eye tests for every driver. Its brand partnerships lead: \"It might not be the GTA partnership I originally had in mind, but a deal's a deal.\" KFC Australia held a funeral at 11am on launch day for a Ms Ann Alibi, with free delivery. Logitech gave each of its 7,000 employees a paid day to play; its CEO said it's time to retire the stereotype that gaming is a waste of time.\n\nMy take: none of them bought a ticket. Each said the one thing only it could say. Specsavers told its oldest joke. KFC sold the excuse. Logitech, which sells controllers, made the day off the ad.\n\nLimits: the sales figure is Take-Two's own estimate through 19 November. KFC and Specsavers had no official tie-up with Rockstar. None of these brands has published sales results from the stunts; \"won\" here means coverage and praise in the trade press, not revenue. Sources: Take-Two, ABC News, Creative Boom, Creative Bloq, DesignRush, Inc., Mediaweek, Entrepreneur, Fortune. Objects in the reel are AI-generated.\n\nIf the year's biggest moment walked past your brand tomorrow, what could only you say about it? Write to me.\n\n— Behnood Kavian",
+ "hashtags": [
+  "#branding",
+  "#marketing",
+  "#gta6",
+  "#trendjacking"
+ ],
+ "sources": [
+  {
+   "publisher": "Take-Two Interactive (press release, SEC Form 8-K)",
+   "title": "Grand Theft Auto VI day-one sales",
+   "date": "2026-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000946581/000162828026075217/exhibit9918k.htm"
+  },
+  {
+   "publisher": "ABC News",
+   "title": "Grand Theft Auto VI breaks 1st-day sales record",
+   "date": "2026-11-20",
+   "url": "https://abcnews.com/GMA/Culture/grand-theft-auto-vi-breaks-1st-day-sales-record/story?id=138328412"
+  },
+  {
+   "publisher": "Creative Boom",
+   "title": "Why GTA 6 is the year's biggest campaign for a brand that refuses to sell ad space",
+   "date": "2026-11-18",
+   "url": "https://www.creativeboom.com/insight/why-gta-6-is-the-years-biggest-campaign-for-a-brand-that-refuses-to-sell-ad-space/"
+  },
+  {
+   "publisher": "Creative Bloq",
+   "title": "From Burger King to Shrek, GTA VI trendjacking is going too far",
+   "date": "2026-10-22",
+   "url": "https://www.creativebloq.com/news/from-burger-king-to-shrek-gta-vi-trend-jacking-is-out-of-control"
+  },
+  {
+   "publisher": "DesignRush",
+   "title": "Specsavers hijacks GTA VI launch by sponsoring a trucking GTA",
+   "date": "2026-11-19",
+   "url": "https://news.designrush.com/specsavers-gta-vi-launch-gta-transport-partnership-marketing-stunt"
+  },
+  {
+   "publisher": "Creative Bloq",
+   "title": "The Specsavers GTA 6 campaign is hilariously on brand",
+   "date": "2026-11-19",
+   "url": "https://www.creativebloq.com/news/the-specsavers-gta-6-campaign-is-hilariously-on-brand"
+  },
+  {
+   "publisher": "Inc.",
+   "title": "KFC wants to help GTA fans skip work. All you have to do is register for a fake funeral",
+   "date": "2026-11-18",
+   "url": "https://www.inc.com/annabel-burba/kfc-fake-funeral-gta-vi-release-marketing-stunt/91438945"
+  },
+  {
+   "publisher": "Mediaweek",
+   "title": "KFC stages funeral for GTA VI fans' alibi",
+   "date": "2026-11-16",
+   "url": "https://www.mediaweek.com.au/kfc-stages-funeral-gta-vi-fans-alibi"
+  },
+  {
+   "publisher": "Entrepreneur",
+   "title": "This $14 billion tech company is giving all of its 7,000 employees a day off to play video games",
+   "date": "2026-11-11",
+   "url": "https://www.entrepreneur.com/business-news/14-billion-tech-company-is-giving-a-game-day-to-all-of-its-7000-employees"
+  },
+  {
+   "publisher": "Fortune",
+   "title": "Logitech gives employees a gaming day off ahead of GTA VI",
+   "date": "2026-11-10",
+   "url": "https://fortune.com/2026/11/10/logitech-gaming-day-off-ahead-of-grand-theft-auto-six-release-ceo-hanneke-faber-boost-productivity/"
+  }
+ ],
+ "cta": "Write to me.",
+ "status": "DRAFT"
+}
