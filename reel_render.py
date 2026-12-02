@@ -259,6 +259,8 @@ const cam=document.getElementById('cam'),wipe=document.getElementById('wipe'),wi
 if(V2){stage.classList.add('v2');grain.style.display='block';}
 const easeIn=x=>x*x*x,backOut=x=>{const c=1.4;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
 const WT=.34; // wipe half-length (s)
+const OT=.42,OTD=760; // one-take travel half-length (s) and distance (px)
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,f)=>{const A=hx(a),B=hx(b);return `rgb(${A.map((v,i)=>Math.round(v+(B[i]-v)*f)).join(',')})`;};
 function wipeStyle(k,sc){return (sc&&sc.wipe)||['h','v','iris','h','v'][k%5];}
 function setWipe(p,phase,color,style){ // phase 'cover' p:0->1 panel grows; 'reveal' p:0->1 panel leaves
   wipe.style.display=wipe2.style.display='block';wipe.style.background=color;wipe2.style.background='#356C7C';
@@ -280,14 +282,24 @@ function render(t){
     // camera: slow push + drift; extra push into the cut; settle after it; optional shake
     const cp=s.cam||{},push=cp.push??.045,dx=cp.dx??0,dy=cp.dy??-14;let sc=1+push*easeIO(clamp(u/dur)),tx=dx*u/dur,ty=dy*u/dur;
     const nx=SC[si+1],pv=SC[si-1],toEnd=s.end-t;
-    if(nx&&toEnd<WT)sc+=.07*easeIn(1-toEnd/WT);
-    if(pv&&u<WT)sc+=.06*(1-ease(u/WT));
+    if(!ONE&&nx&&toEnd<WT)sc+=.07*easeIn(1-toEnd/WT);
+    if(!ONE&&pv&&u<WT)sc+=.06*(1-ease(u/WT));
     if(s.shake){const [st,amp]=s.shake,k=u-st;if(k>0&&k<.6){const a=amp*Math.exp(-6*k);tx+=Math.sin(k*90)*a;ty+=Math.cos(k*77)*a*.7;}}
-    cam.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
     wipe.style.display=wipe2.style.display='none';wipe.style.opacity=1;wipe2.style.opacity=1;
-    if(nx&&toEnd<WT)setWipe(easeIn(1-toEnd/WT),'cover',nx.theme.bg,wipeStyle(si,s));
+    if(ONE){ // one take: no cuts. The camera keeps travelling down one continuous canvas; the colour field blends.
+      let ty2=0,bl=0,bg=s.theme.bg;
+      // colour turns over quickly at the moment of fastest travel (max blur), so no long muddy middle
+      if(nx&&toEnd<OT){const k=1-toEnd/OT;ty2=-OTD*easeIn(k);bl=7*k;bg=mix(s.theme.bg,nx.theme.bg,.5*clamp((k-.6)/.4));}
+      else if(pv&&u<OT){const k=u/OT;ty2=OTD*(1-ease(k));bl=7*(1-k);bg=mix(pv.theme.bg,s.theme.bg,.5+.5*clamp(k/.4));}
+      stage.style.background=bg;
+      cam.style.transform=`translate(${tx}px,${ty+ty2}px) scale(${sc})`;cam.style.filter=bl>.05?`blur(${bl}px)`:'';
+      const bgf=document.getElementById('bgfx');bgf.style.transform=`translateY(${-ty2}px)`;bgf.style.opacity=bg===s.theme.bg?1:.4; // background texture stays put: no travelling edge
+      const tt=`translateY(${ty2*1.15}px)`;txt.style.transform=tt;txt.style.filter=cam.style.filter;
+    } else cam.style.transform=`translate(${tx}px,${ty}px) scale(${sc})`;
+    if(ONE){}
+    else if(nx&&toEnd<WT)setWipe(easeIn(1-toEnd/WT),'cover',nx.theme.bg,wipeStyle(si,s));
     else if(pv&&u<WT)setWipe(ease(u/WT),'reveal',s.theme.bg,wipeStyle(si-1,pv));
-    const fl=s.flash?Math.max(0,1-u/.22)*.55:0;flash.style.display=fl>0?'block':'none';flash.style.opacity=fl;
+    const fl=s.flash&&!ONE?Math.max(0,1-u/.22)*.55:0;flash.style.display=fl>0?'block':'none';flash.style.opacity=fl;
     const fr=Math.floor(t*15),h=Math.sin(fr*12.9898)*43758.5453;grain.style.backgroundPosition=`${Math.floor((h-Math.floor(h))*512)}px ${Math.floor(((h*7)%1+1)%1*512)}px`;
     grain.style.opacity=s.bg==='paper'?.06:.09;
     stage.style.setProperty('--mk',s.bg==='paper'?'rgba(53,108,124,.22)':'#356C7C');
@@ -317,7 +329,7 @@ window.measure=function(){return {fit:window.__fit,words:words.map(e=>{const b=e
 VIS_JS = (ROOT / "reel_visuals.js").read_text(encoding="utf8")
 
 
-def page_html(scenes, lang="fa", v2=False):
+def page_html(scenes, lang="fa", v2=False, one=False):
     for s in scenes:
         s["theme"] = dict(s["theme"], logo_url=(ROOT / CFG["logo"]["files"][s["theme"]["logo"]]["path"]).as_uri())
         if s.get("image"):
@@ -365,7 +377,7 @@ html,body{{width:{W}px;height:{H}px;overflow:hidden;background:#000}}
 #logo{{position:absolute;left:50%;top:760px;height:420px;width:auto;transform:translate(-50%,-50%);display:none}}
 #sig{{position:absolute;left:0;right:0;top:1380px;text-align:center;font-weight:500;font-size:56px;letter-spacing:.02em;display:none;direction:{DIR}}}
 </style></head><body><div id="stage"><div id="cam"><div id="bgfx"></div><div id="imgwrap"><img id="bgimg"><div id="tint"></div></div><svg id="motif" viewBox="0 0 {W} {H}"></svg><div id="objlayer"></div><div id="fx"></div></div><div id="txt"></div><img id="logo"><div id="sig"></div><div id="wipe2"></div><div id="wipe"></div><div id="flash"></div><div id="grain"></div></div>
-<script>const V2={'true' if v2 else 'false'};const FAM='{FAM}';const SC={json.dumps(scenes, ensure_ascii=False)};const SAFE_TXT_H={txt_h};const SIG={json.dumps(CFG['signature']['text'] if lang == 'fa' else CFG['signature']['text_en'], ensure_ascii=False)};{JS}</script><script>{VIS_JS}</script></body></html>"""
+<script>const V2={'true' if v2 else 'false'};const ONE={'true' if one else 'false'};const FAM='{FAM}';const SC={json.dumps(scenes, ensure_ascii=False)};const SAFE_TXT_H={txt_h};const SIG={json.dumps(CFG['signature']['text'] if lang == 'fa' else CFG['signature']['text_en'], ensure_ascii=False)};{JS}</script><script>{VIS_JS}</script></body></html>"""
 
 
 def main(reel_path, out_dir):
@@ -377,7 +389,7 @@ def main(reel_path, out_dir):
     clips, vstatus = reel_voice.prepare(reel, pathlib.Path(out_dir).resolve())
     scenes = schedule(reel)
     total = scenes[-1]["end"]
-    html = page_html(json.loads(json.dumps(scenes)), reel.get("lang", "fa"), reel.get("motion") == "v2")
+    html = page_html(json.loads(json.dumps(scenes)), reel.get("lang", "fa"), reel.get("motion") == "v2", reel.get("take") == "one")
     (out / "reel.html").write_text(html, encoding="utf8")
     metrics = {"fps": FPS, "size": [W, H], "safe": SAFE, "duration": total, "scenes": []}
     n = int(round(total * FPS))

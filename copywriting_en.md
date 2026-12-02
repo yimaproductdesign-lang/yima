@@ -12,6 +12,13 @@ A senior brand strategist and designer: direct, warm, a little dry. Talks to a s
 2. Three hooks in English; pick one and say why. Hooks that work in Persian often need a different shape in English.
 3. One concrete image (an object, a scene, a moment).
 
+## Simple surface, dense meaning (owner, 2 Dec 2026)
+See `assets/interesting_matrix.png`. Aim for **Interesting**, on the simple side: plain on the surface, rich underneath.
+- *Bland* (simple, empty): truisms, labels, filler → replace with one concrete, surprising fact.
+- *Random* (busy, empty): decoration, effects with no meaning → cut until one image is left.
+- *Confusing* (busy, dense): two ideas in a scene, jargon, stacked numbers → split or drop one.
+Test each scene: "If this were all they saw, would they learn something new, at a glance?" Both must be yes.
+
 ## On screen
 - 90–125 words over 12–16 scenes; one idea per scene; at most two `*key words*` per scene.
 - Headline lines stand alone: a claim or an image, never a label.
