@@ -39,3 +39,26 @@ Reading taken: topic T from stage 1 (topics.json). No owner uploads in incoming/
 - One number on screen ($3.79B); 7,000 only in captions.
 - Quotes on screen: none invented; Liddle and Faber quotes only in captions, verbatim or as indirect speech.
 - Never drew GTA/Rockstar/Specsavers/KFC/Logitech marks; objects are generic and logo-free.
+
+---
+
+# Pair B (owner request, 2026-12-02 live): «لوگو دروازه‌ی برند است؛ دروازه‌ی بی‌شهر معنایی ندارد؛ اول شهرت را بساز»
+
+Owner brief: «میخوام خیلی راحت خیلی راحت توضیح داده بشه.» Reading taken: an evergreen explainer (outside the trend/controversy rotation, by owner's direct request), packaged separately (reel_03 fa / reel_04 en, out/2026-12-02_B) so the GTA pair stays intact. One fact only (Nike Swoosh, $35, 1971, Knight's reaction), verified on Nike's official site. Music: reflective (calm explainer).
+
+## FA
+**تنش مرکزی:** همه لوگو می‌خواهند؛ ولی چیزی که مشتری برایش می‌آید شهرِ پشت دروازه است، نه خود دروازه.
+**سه قلاب:** ۱) «همه لوگو می‌خواهند. / ولی لوگو فقط دروازه است.» ۲) «دروازه‌ی بی‌شهر هیچ است.» ۳) «لوگوی نایکی ۳۵ دلار بود.»
+**انتخاب:** ۱ — جمله‌ی خود مخاطب («لوگو می‌خواهم») را می‌گوید و بلافاصله استعاره را می‌کارد. ۲ روی کاور رفت؛ ۳ شاهد وسط ریل شد.
+**تصویر ملموس:** دروازه‌ی سنگی تنها روی زمین خالی؛ در پایان همان دروازه جلوی یک شهر کوچک.
+**دور ۱:** صدا ۸ · تنش ۷ · ملموس ۹ · ریتم ۷ · روانی ۷ — S8 «تیک را سال‌ها کار ساخت» مبهم بود → «کفش‌ها، ورزشکارها، سال‌ها کار / به آن تیک معنا دادند.» S11 اسم «هویت برند» را صریح نمی‌گفت → خط کوچک «جوابش هویت برند توست.»
+**دور ۲:** صدا ۸ · تنش ۸ · ملموس ۹ · ریتم ۸ · روانی ۸.
+
+## EN
+**Central tension:** Everyone orders a logo; what customers come for is the city behind the gate.
+**Hooks:** 1) "Everyone wants a logo. / But a logo is just a gate." 2) "A gate to nowhere." 3) "Nike's logo cost $35."
+**Chosen:** 1, for the same reason; 2 is the cover.
+**Round 1:** voice 8 · tension 7 · concreteness 9 · rhythm 7 · fluency 8 — S8 "Years built that tick" → "Shoes, athletes, years of work / filled that tick with meaning." S11 small line added: "That answer is your brand identity."
+**Round 2:** voice 8 · tension 8 · concreteness 9 · rhythm 8 · fluency 8.
+
+Checks: no UAE/Dubai; quote only in captions, verbatim from Nike; S7 on screen says "didn't love it" (faithful to "I don't love it"); metaphor labelled as my take in captions.

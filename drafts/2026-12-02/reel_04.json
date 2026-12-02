@@ -1,0 +1,521 @@
+{
+ "reel_id": "2026-12-02_EN2",
+ "date": "2026-12-02",
+ "lang": "en",
+ "style": "editorial",
+ "motion": "v2",
+ "topic": "A logo is the gate to your brand; a gate without a city means nothing, so build the city first",
+ "pillar": "brand_identity_basics",
+ "format": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "audio": {
+  "mode": "generative",
+  "mood": "reflective",
+  "drop_scene": "S5"
+ },
+ "cover": {
+  "bg": "graphite",
+  "kicker": "Logo or brand?",
+  "title": [
+   "A gate",
+   "to *nowhere*."
+  ],
+  "objects": [
+   {
+    "src": "assets/objects/2026-12-02/gate.png",
+    "x": 540,
+    "y": 1300,
+    "w": 560,
+    "rot": 0
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "id": "S1",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "دروازه‌ی سنگیِ تنها = لوگو؛ چیزی که همه سفارشش را می‌دهند",
+   "lines": [
+    {
+     "text": "Everyone wants a logo.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "But a logo is just a *gate*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "gate",
+     "src": "assets/objects/2026-12-02/gate.png",
+     "x": 540,
+     "y": 1290,
+     "w": 520,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    }
+   ],
+   "spot_y": 1280
+  },
+  {
+   "id": "S2",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "همان دروازه کوچک‌تر و تنها روی کاغذ خالی = دروازه وسط بیابان؛ پشتش هیچ نیست",
+   "lines": [
+    {
+     "text": "A beautiful gate in the middle of nowhere.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "You walk through. *Nothing*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "gate",
+     "src": "assets/objects/2026-12-02/gate.png",
+     "x": 540,
+     "y": 1330,
+     "w": 380,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "float": 3
+    }
+   ]
+  },
+  {
+   "id": "S3",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "رنگ و فونت و آیکون محو می‌شوند و فقط «لوگو» تنها می‌ماند = نشانه‌ای بی‌معنا وقتی چیزی پشتش نیست",
+   "lines": [
+    {
+     "text": "A gate without a city",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*means* nothing.",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "However pretty it is.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "words",
+     "mode": "fade",
+     "words": [
+      "colours",
+      "font",
+      "icon",
+      "business card",
+      "letterhead",
+      "logo"
+     ],
+     "keep": [
+      "logo"
+     ],
+     "keep_at": [
+      540,
+      1270
+     ],
+     "box": [
+      130,
+      1020,
+      950,
+      1500
+     ],
+     "size": 52
+    }
+   ]
+  },
+  {
+   "id": "S4",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "شهر کوچک شلوغ = آن‌چه آدم‌ها واقعاً برایش می‌آیند",
+   "lines": [
+    {
+     "text": "People don't travel for the gate.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "They come for the *city*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "city",
+     "src": "assets/objects/2026-12-02/city.png",
+     "x": 540,
+     "y": 1320,
+     "w": 720,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    }
+   ]
+  },
+  {
+   "id": "S5",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "چرخش: دوربین به داخل شهر می‌رود = شهرِ برند همان تجربه‌ی درون آن است",
+   "lines": [
+    {
+     "text": "Your brand's city is",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "what people *find* inside.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "city",
+     "src": "assets/objects/2026-12-02/city.png",
+     "x": 540,
+     "y": 1300,
+     "w": 820,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "zoom",
+     "push": 0.06
+    }
+   ],
+   "spot_y": 1290,
+   "flash": true,
+   "wipe": "iris"
+  },
+  {
+   "id": "S6",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "کلمه‌های هویت (حرف، لحن، قول، حس) به داخل شهر جذب می‌شوند = شهر از همین‌ها ساخته می‌شود",
+   "lines": [
+    {
+     "text": "What you say. How you sound.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "The promise you *keep*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "city",
+     "src": "assets/objects/2026-12-02/city.png",
+     "x": 540,
+     "y": 1380,
+     "w": 560,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade"
+    }
+   ],
+   "fx": [
+    {
+     "type": "words",
+     "mode": "absorb",
+     "words": [
+      "what you say",
+      "how you sound",
+      "your promise",
+      "how you act",
+      "how it feels"
+     ],
+     "target": [
+      540,
+      1330
+     ],
+     "box": [
+      120,
+      960,
+      960,
+      1220
+     ],
+     "size": 48
+    }
+   ]
+  },
+  {
+   "id": "S7",
+   "bg": "graphite",
+   "claim_type": "fact",
+   "evidence": [
+    {
+     "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history",
+     "publisher": "Nike (official site)",
+     "event_date": "2025-10-02",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Carolyn Davidson, a Portland State design student, designed the Swoosh in 1971 and invoiced Phil Knight $35. Knight: 'Well, I don't love it, but it will grow on me.'"
+    }
+   ],
+   "motion_rationale": "کفش ورزشیِ کهنه = نایکی پیش از آن‌که تیکش معنا داشته باشد",
+   "lines": [
+    {
+     "text": "Nike's logo cost $35 in 1971.",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "Its founder didn't *love* it.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "shoe",
+     "src": "assets/objects/2026-10-26/worn_shoe.png",
+     "x": 540,
+     "y": 1300,
+     "w": 600,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "slide_r"
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S8",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "evidence": [
+    {
+     "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history",
+     "publisher": "Nike (official site)",
+     "event_date": "2025-10-02",
+     "retrieved_at": "2026-12-02 morning",
+     "claim": "Carolyn Davidson, a Portland State design student, designed the Swoosh in 1971 and invoiced Phil Knight $35. Knight: 'Well, I don't love it, but it will grow on me.'"
+    }
+   ],
+   "motion_rationale": "همان کفش، این بار آرام و پررنگ = سال‌ها کار به آن تیک ۳۵ دلاری معنا داد",
+   "lines": [
+    {
+     "text": "Shoes, athletes, years of work",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "filled that tick with *meaning*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "shoe",
+     "src": "assets/objects/2026-10-26/worn_shoe.png",
+     "x": 540,
+     "y": 1320,
+     "w": 640,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "float": 3
+    }
+   ]
+  },
+  {
+   "id": "S9",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "تابلوی تنها = لوگویی که روی زمین خالی نصب شده",
+   "lines": [
+    {
+     "text": "Without a city, a logo",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "is a sign on an *empty lot*.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "sign",
+     "src": "assets/objects/2026-10-22/signpost.png",
+     "x": 540,
+     "y": 1300,
+     "w": 560,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-lite-image)",
+     "anim": "drop"
+    }
+   ],
+   "spot_y": 1300
+  },
+  {
+   "id": "S10",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "خط زمانِ دومرحله‌ای: ۱ شهر، ۲ دروازه؛ نقطه‌ی فعال روی «شهر» = ترتیب درست",
+   "lines": [
+    {
+     "text": "So the order is:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*city* first. Gate second.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "fx": [
+    {
+     "type": "timeline",
+     "y": 1290,
+     "x0": 260,
+     "x1": 820,
+     "items": [
+      {
+       "label": "1",
+       "note": "city"
+      },
+      {
+       "label": "2",
+       "note": "gate"
+      }
+     ],
+     "active": 0,
+     "t": 0.3,
+     "span": 1.6,
+     "size": 64,
+     "note_size": 48
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "bg": "graphite",
+   "claim_type": "interpretation",
+   "motion_rationale": "اولین خانه = اولین آجر شهر؛ پرسیدن «داخلش چه پیدا می‌کنند» پیش از لوگو",
+   "lines": [
+    {
+     "text": "Before you order a logo, ask:",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "what will people *find* inside?",
+     "kind": "h",
+     "dim": false
+    },
+    {
+     "text": "That answer is your brand identity.",
+     "kind": "s",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "house",
+     "src": "assets/objects/2026-10-29/mini_house.png",
+     "x": 540,
+     "y": 1300,
+     "w": 180,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise"
+    }
+   ],
+   "spot_y": 1320
+  },
+  {
+   "id": "S12",
+   "bg": "paper",
+   "claim_type": "interpretation",
+   "motion_rationale": "بستن دایره: همان دروازه‌ی صحنه‌ی اول، این بار جلوی شهر؛ از دهانه‌اش شهر دیده می‌شود",
+   "lines": [
+    {
+     "text": "Then the gate",
+     "kind": "b",
+     "dim": false
+    },
+    {
+     "text": "*means* something.",
+     "kind": "h",
+     "dim": false
+    }
+   ],
+   "objects": [
+    {
+     "key": "city",
+     "src": "assets/objects/2026-12-02/city.png",
+     "x": 540,
+     "y": 1350,
+     "w": 760,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "fade",
+     "z": 1
+    },
+    {
+     "key": "gate",
+     "src": "assets/objects/2026-12-02/gate.png",
+     "x": 540,
+     "y": 1310,
+     "w": 470,
+     "credit": "AI-generated object (Figma, gemini-3.1-flash-image)",
+     "anim": "rise",
+     "delay": 0.6,
+     "z": 2
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "bg": "primary",
+   "claim_type": "interpretation",
+   "motion_rationale": "کارت پایانی",
+   "lines": [
+    {
+     "text": "Write to me.",
+     "kind": "b",
+     "dim": false
+    }
+   ],
+   "logo": true,
+   "txt_top": 1080
+  }
+ ],
+ "caption": "Everyone wants a logo. But a logo is just a gate, and a gate without a city means nothing.\n\nPicture a beautiful stone gate in the middle of nowhere. You walk through it, and there's nothing on the other side. Nobody travels to see a gate. People come for the city.\n\nYour brand's city is what people find inside: what you say, how you sound, the promises you keep, how you act, and how it feels after they buy. That city is your brand identity. The logo is the sign over its gate.\n\nNike's Swoosh was designed in 1971 for $35. Phil Knight's first reaction: \"Well, I don't love it, but it will grow on me.\" The tick meant nothing on its own. Shoes, athletes and years of work behind it gave it meaning.\n\nSo the order is: city first, gate second.\n\nSource for the Nike story: Nike's official site. The gate-and-city picture is my take, not a law. Objects in the reel are AI-generated.\n\nIf a customer walked through your gate today, what would they find inside? Write to me.\n\n— Behnood Kavian",
+ "hashtags": [
+  "#branding",
+  "#marketing",
+  "#brandidentity",
+  "#logodesign"
+ ],
+ "sources": [
+  {
+   "publisher": "Nike",
+   "title": "The Nike Swoosh Logo: From Humble Beginnings to Global Icon",
+   "date": "2025-10-02",
+   "url": "https://about.nike.com/en/stories/nike-swoosh-logo-history"
+  }
+ ],
+ "cta": "Write to me.",
+ "status": "DRAFT"
+}
