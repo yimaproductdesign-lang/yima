@@ -1,0 +1,192 @@
+<title>Aqua Splash Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The route (all real images in camera order) is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:0;line-height:1.2;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .in{position:relative;width:1024px}.route img{display:block;width:1024px;height:384px;max-width:none}.route svg{position:absolute;inset:0}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot.dusk .bg{filter:saturate(.8) brightness(.8) sepia(.18)}
+.shot.night .bg{filter:brightness(.32) saturate(.6) hue-rotate(-10deg)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:56%;font-size:22px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.alibi{top:62%;font-size:13px;background:rgba(0,0,0,.65);border-radius:4px;padding:6px 4px}
+.shot .ov.alibi s{color:var(--amber);text-decoration-thickness:2px}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+.warn{border:1px dashed var(--amber);border-radius:6px;padding:8px 12px;font-size:13.5px;color:var(--mute);margin:10px 0 0}
+.shot .ov.card{top:58%;font-size:11px;letter-spacing:.12em;color:#bff3f0}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard · 2026-12-03 · Pantone 2027 · 47 s · one take · red team: FIX → FIX (minor), fixes applied</div>
+  <h1>رنگی که از قبل فروخته شده بود<span>Sold before it was named</span></h1>
+  <p class="log">پنتون رنگ سال ۲۰۲۷ (Aqua Splash) را تا سه‌شنبه مخفی نگه داشت؛ همان روز این رنگ شمع و صابون و مایع لباسشویی و ساعت بود. رنگ سال فقط پیش‌بینی نیست؛ یک قرار سالانه است، و حتی تمسخرش هم آدم‌ها را به حرف می‌آورد.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · یک استودیوی رنگِ تاریک، لایه‌لایه در عمق؛ بدون برش</span>
+    <span class="chip"><b>نور</b> · همه‌چیز زغالی، فقط آکوا پخش می‌شود؛ یک نور گرم: شعله‌ی شمع</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده</span>
+  </div>
+</header>
+
+<h2>صحنه و مسیر دوربین</h2>
+<div class="route"><div class="in"><img src="set_strip.jpg" alt="Schematic of the set, left to right: shelf with a lit aqua candle and aqua products, a steel cabinet with an envelope and swatches, a white corner under a spotlight, paint tins, an empty frame on the back wall."><svg viewBox="0 0 2048 768" id="path"></svg></div></div>
+<p class="warn">تصویر صحنه این بار طرح ساده‌ای است که خودم با کد کشیدم: اعتبار تولید تصویر Figma امشب تمام شده بود (تا ۰۴:۰۰ شارژ می‌شود). نگاه نهایی را نشان نمی‌دهد؛ فقط جای هر بخش و مسیر دوربین را.</p>
+<p class="cap">از چپ به راست: A قفسه با شمع روشن و صابون · B مایع لباسشویی، ساعت، دستمال · C کمد فلزی، پاکت مهرشده، تقویم · D گوشه‌ی سفید زیر نور سرد، کاغذهای مچاله · E قوطی‌های رنگ · F قاب خالی روی دیوار پشتی. در ساخت، صحنه در عمق چیده می‌شود (قفسه جلو، کمد و گوشه‌ی سفید و قوطی‌ها وسط، قاب روی دیوار پشت قوطی‌ها) تا عقب‌کشیدن آخر در قاب عمودی خوانده شود. خط آکوا مسیر دوربین است و عددها قاب‌ها.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–8 s</b>کنجکاوی: این شمع از کِی آماده بود؟</div>
+  <div><b>8–20 s</b>بدگمانی و کشف: برندها ماه‌ها زودتر می‌دانستند</div>
+  <div><b>20–30 s</b>خنده: «به اندازه‌ی سس مایونز الهام‌بخش»</div>
+  <div><b>30–40 s</b>احترام: مسخره‌اش کردند، باز همه حرفش را زدند</div>
+  <div><b>40–47 s</b>نوبت برند شما</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>R1</th><th>R2</th><th>final*</th></tr>
+      <tr><td>Hook</td><td>5</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>5</td><td>7</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Information</td><td>8</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>6</td><td>7</td><td class="up">7</td></tr>
+      <tr><td>Continuity</td><td>6</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td>7</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td>FIX (minor)</td><td class="up">—</td></tr></table>
+    <p class="cap">* ستون آخر برآورد من پس از اعمال اصلاحات دور دوم است، نه نمره‌ی ردتیم (ردتیم گفت «یک قدم تا PASS»؛ دقت «۹ پس از اصلاح ۳»).</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب از تیتر خبری به پرسش رسید: «تا سه‌شنبه راز بود؛ پس این شمع از کِی آماده بود؟» و نام پنتون در قاب اول.</li>
+      <li>خطای واقعی: «رنگ پارسال سفید بود» غلط بود؛ سفید رنگ ۲۰۲۶ است ← «رنگ سال ۲۰۲۶ سفید بود». «یک منتقد» ← «یک کاربر».</li>
+      <li>ترتیب رویداد: پلی‌دو و پست‌ایت پیش از تمسخر شریک بودند ← «از قبل شریکش بودند».</li>
+      <li>ادعای بی‌سند «تمسخر بخشی از نقشه است» حذف شد. «خودش درست می‌شود» ← «تا حدی خودبه‌خود» (منبع: «تا حدی»).</li>
+      <li>شرکت‌های رنگ «رقیب» نیستند ← «همین مراسم را دارند»؛ ۴۰۰٪ با «رنگ سال ۲۰۲۴» و به نقل از خود بنجامین مور.</li>
+      <li>صحنه در عمق بازچیده شد تا عقب‌کشیدن آخر در ۹:۱۶ کار کند؛ لوگو از داخل قاب «برند شما» بیرون آمد.</li>
+      <li>سقف خواندن: هر کارت فارسی حداکثر ۱۰ کلمه در ۲٫۵ ثانیه.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>پیشنهاد «فکر می‌کردیم خودمان انتخابش کردیم» را نگذاشتم چون سندی برایش نبود ← «فکر می‌کردیم فقط یک پیش‌بینی است».</li>
+      <li>ردتیم گفت عکس واقعی نگذاریم (حق تصویر). طبق قانون تو، عکس‌ها را از خودت می‌خواهم؛ داخل صحنه به شکل شیء و با ذکر منبع، هیچ‌وقت تمام‌قاب.</li>
+      <li>جمله‌ی پایانی ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>اعلام Aqua Splash (PANTONE 14-4812)، سه‌شنبه ۱ دسامبر ۲۰۲۶: The Daily Beast؛ WWD (Yahoo)؛ TIME؛ Domino (همه ۱ دسامبر)</li>
+      <li>محصولات شرکا در روز اعلام: شمع و صابون Bath &amp; Body Works، مایع لباسشویی Mozi، ساعت Bulova، دستمال Clorox Scentiva: WWD ۱ دسامبر؛ BeautyMatter و Fashion Times ۲ دسامبر</li>
+      <li>انتخاب حدود یک سال زودتر، «کاملاً کاملاً محرمانه»؛ فروش Blue Nova بنجامین مور +۴۰۰٪ (ادعای شرکت): The Hustle، ۱ اکتبر ۲۰۲۴</li>
+      <li>قرارداد با شرکا «ماه‌ها پیش از» اعلام؛ «تا حدی پیشگویی خودتحقق‌بخش» (Quartz): The Fashion Law</li>
+      <li>«به اندازه‌ی سس مایونز الهام‌بخش» دربارهٔ Cloud Dancer: IBTimes UK، ۸ دسامبر ۲۰۲۵؛ شرکای Cloud Dancer از جمله Play-Doh و Post-it: AOL، دسامبر ۲۰۲۵</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>بدون لوگوی پنتون و بدون کارت رنگ به شکل پنتون؛ کارت فقط «AQUA SPLASH · 2027» با فونت خودمان.</li>
+      <li>محصولات صحنه بی‌نام و عمومی‌اند؛ هیچ طرح یا لوگوی برند واقعی را هوش مصنوعی نمی‌کشد. نام برندها فقط به‌صورت متن.</li>
+      <li>عکس‌های واقعی که بفرستی (T-a، T-b) فقط داخل صحنه، قاب‌دار، با ذکر منبع.</li>
+      <li>بدون آدم و چهره. نام هیچ کشور یا شهری از منطقه‌ی ما در متن نمی‌آید.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+const IMG={s:['set_strip.jpg',2048,768]};
+const B=[
+ {t:"0–4",i:'s',cx:150,cy:400,z:2.2,ov:'<div class="ov card">AQUA SPLASH · 2027</div>',fa:"رنگ سال ۲۰۲۷ پنتون تا سه‌شنبه <em>راز</em> بود.<br>پس این شمع از کِی آماده بود؟",en:"Pantone's 2027 colour was a secret until Tuesday. So how was this candle ready?",cam:"نمای خیلی نزدیک؛ کبریت داخل قاب زده می‌شود و شمع روشن می‌شود؛ پیش‌روی آرام و سُر به راست.",snd:"کشیدن کبریت، پد موسیقی",tag:"Bath & Body Works"},
+ {t:"4–8",i:'s',cx:440,cy:410,z:1.5,fa:"صابون هم آماده بود. مایع لباسشویی هم.<br><em>ساعت</em> هم.",en:"So was the soap. The detergent. The watch.",cam:"حرکت جانبی به راست روی قفسه؛ قفسه از چپ قاب بیرون می‌رود (پارالاکس، نه پرده).",snd:"سه تیک نرم",tag:"Mozi · Bulova"},
+ {t:"8–11",i:'s',cx:870,cy:410,z:1.4,fa:"چون برندها <em>ماه‌ها قبل</em> از ما خبر داشتند.",en:"Because the brands knew months before we did.",cam:"حرکت ادامه دارد و جلوی کمد آهسته می‌شود؛ کشو خودش باز می‌شود.",snd:"لغزیدن کشو",tag:""},
+ {t:"11–15.5",i:'s',cx:880,cy:400,z:2.6,fa:"پنتون حدود <em>یک سال زودتر</em> انتخابش می‌کند.<br>و تا روز اعلام، از ما مخفی.",en:"Pantone picks it about a year ahead, and keeps it “highly, highly confidential.”",cam:"پیش‌روی به داخل کشو؛ پاکت مهرشده؛ برگ تقویم به DEC 2025 برمی‌گردد.",snd:"خش‌خش کاغذ",tag:"The Hustle"},
+ {t:"15.5–20",i:'s',cx:520,cy:400,z:1.05,fa:"بعد همه <em>یک روز</em> با هم رونمایی می‌کنند.<br>و پیش‌بینی، تا حدی، خودبه‌خود درست از آب درمی‌آید.",en:"Then everyone launches on one day, and the forecast partly fulfils itself.",cam:"عقب‌کشیدن کوتاه؛ قفسه از چپ برمی‌گردد و همه‌ی محصولات آکوا هم‌زمان روشن می‌شوند.",snd:"یک آکورد",tag:""},
+ {t:"20–25.5",i:'s',cx:1215,cy:330,z:1.9,fa:"رنگ سال ۲۰۲۶ <em>سفید</em> بود.<br>یک کاربر نوشت: «به اندازه‌ی سس مایونز الهام‌بخش.»",en:"The 2026 colour was white. One commenter: “about as inspired as mayonnaise.”",cam:"حرکت به گوشه‌ی سفید و پیش‌روی تا کارت سفید زیر نور سرد؛ یک مکث سکوت پیش از نقل‌قول.",snd:"سکوت، بعد مچاله شدن کاغذ",tag:"IBTimes UK"},
+ {t:"25.5–30.5",i:'s',cx:1330,cy:560,z:1.35,fa:"مسخره‌اش کردند. ولی پلی‌دو و پست‌ایت <em>از قبل</em> شریکش بودند.<br>و همه درباره‌اش حرف زدند.",en:"People mocked it. But Play-Doh and Post-it were already partners. And everyone talked about it.",cam:"دنبال کردن گلوله‌ی کاغذ روی کف پیوسته تا پای قوطی‌های رنگ.",snd:"یک تیک",tag:"AOL"},
+ {t:"30.5–35.5",i:'s',cx:1560,cy:410,z:1.35,fa:"شرکت‌های رنگ هم همین <em>مراسم</em> را دارند.<br>بنجامین مور: فروش رنگ سال ۲۰۲۴‌اش <em>۴۰۰٪</em> بالا رفت.",en:"Paint brands run the same ritual. Benjamin Moore says its 2024 pick's sales rose 400%.",cam:"بالا رفتن روی قوطی‌ها؛ در یک قوس پیوسته به عقب‌کشیدن بعدی وصل می‌شود.",snd:"کلیک‌های نرم",tag:"Benjamin Moore · The Hustle"},
+ {t:"35.5–40",i:'s',cx:1024,cy:384,z:0,fa:"فکر می‌کردیم <em>فقط</em> یک پیش‌بینی است.<br>رنگ سال یک <em>قرار سالانه</em> است.",en:"We thought it was just a forecast. It's an appointment.",cam:"عقب‌کشیدن بلند از میان لایه‌ها: کل استودیو؛ شمع هنوز در پیش‌زمینه‌ی چپ می‌سوزد.",snd:"پد کامل باز می‌شود",tag:""},
+ {t:"40–44",i:'s',cx:1880,cy:300,z:1.6,fa:"برند شما هر سال چه چیزی اعلام می‌کند<br>که مردم <em>منتظرش</em> بمانند؟",en:"What does your brand announce every year that people actually wait for?",cam:"پیش‌روی آرام به قاب خالی روی دیوار پشتی.",snd:"پد نازک می‌شود",tag:""},
+ {t:"44–47",i:'s',cx:1880,cy:330,z:1.25,ov:'<div class="ov logo" style="top:74%">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"مکث؛ قاب خالی و روشن می‌ماند؛ برق گرم شمع در شیشه‌اش (بوکند)؛ لوگو کوچک زیر قاب.",snd:"نت آخر",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path + pins on the set strip
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.z?b.cy:384]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="5" stroke-dasharray="14 10" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="24" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+9}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="26" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG[b.i],W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>

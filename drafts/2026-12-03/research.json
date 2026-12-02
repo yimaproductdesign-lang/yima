@@ -1,0 +1,445 @@
+{
+ "date": "2026-12-03",
+ "retrieved": "2026-12-02T20:52-21:00+04:00",
+ "stage": "1 (evening research)",
+ "method": "WebSearch (extended+standard) and WebFetch directly; 3 reasoning lenses; scoring per README owner rule 2026-11-11 (trend 25, recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5). All scores are editorial estimates.",
+ "failed_fetches": [
+  "https://www.pantone.com/articles/press-releases/pantone-announces-color-of-the-year-2027-aqua-splash",
+  "https://www.pantone.com/na/en-us/color-of-the-year/2027",
+  "https://www.washingtonpost.com/style/2026/12/01/pantone-names-aqua-splash-color-year-2027/",
+  "https://www.cbc.ca/news/world/colour-of-the-year-pantone-aqua-splash-9.7443117",
+  "https://www.licenseglobal.com/home/mozi-launches-aqua-splash-detergent-in-pantone-color-of-the-year-collaboration",
+  "https://qz.com/how-pantone-color-of-the-year-works-from-the-selection-to-the-color-matching-system",
+  "https://npr.org/2024/12/05/nx-s1-5203003/pantone-mocha-mousse-color-of-year (robots)",
+  "bestmediainfo headlines 2 Dec"
+ ],
+ "type_rotation": "last 7 days: 1,3,3,1,3,1,2 → type 3 (secret behind a familiar brand) with a breaking hook",
+ "recent_topics_checked": [
+  "11-26 Maybelline",
+  "11-27 Visa",
+  "11-28 Hershey",
+  "11-29 Gucci/Hermès",
+  "11-30 Spotify Wrapped",
+  "12-01 Coca-Cola/John Lewis",
+  "12-02 GTA VI brands"
+ ],
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "Pantone's 2027 colour Aqua Splash was a secret until 1 Dec, yet on the same day it was already a candle, soap, detergent and watch; picked a year early; last year's white was mocked and still sold",
+   "brand": "Pantone",
+   "topic_type": 3,
+   "classification": "breaking (announced 1 Dec 2026; 8+ outlets in 48h) + hidden_gem (business mechanics)",
+   "sources": [
+    {
+     "url": "https://www.thedailybeast.com/pantone-reveals-its-color-of-the-year-for-2027",
+     "publisher": "The Daily Beast",
+     "date": "2026-12-01",
+     "claim": "Pantone named Aqua Splash (PANTONE 14-4812) its 2027 Color of the Year in a 1 Dec statement; break from neutrals Peach Fuzz, Mocha Mousse, Cloud Dancer; programme began 1999 (Laurie Pressman).",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/pantone-reveals-aqua-splash-2027-110000801.html",
+     "publisher": "WWD via Yahoo (Kanika Talwar)",
+     "date": "2026-12-01",
+     "claim": "Official partners at launch: Mozi, Twopages, Bulova (watch with aqua face), Bath & Body Works (candle), Colorplan, Clorox Scentiva, Bosideng; follows controversial Cloud Dancer.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://beautymatter.com/articles/pantone-debuts-aqua-splash-as-2027-color-of-the-year",
+     "publisher": "BeautyMatter (Olivia Condell)",
+     "date": "2026-12-02",
+     "claim": "Bath & Body Works limited collection (three-wick candle, hand soap); Mozi Wash custom detergent scent; Clorox Scentiva wipes; DSM-Firmenich (25-year Pantone partner) Aqua Splash eau de parfum.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.fashiontimes.co.uk/pantone-aqua-splash-bath-body-works-products-1768937",
+     "publisher": "Fashion Times UK",
+     "date": "2026-12-02",
+     "claim": "Aqua Splash is now a Bath & Body Works three-wick candle and foaming hand soap; also Bulova Surveyor watch, Mozi Wash, Twopages curtains.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://thehustle.co/originals/who-chooses-the-worlds-color-of-the-year",
+     "publisher": "The Hustle",
+     "date": "2024-10-01",
+     "claim": "The colour is chosen about a year before it is announced; 'It's highly, highly confidential.' Benjamin Moore: sales of its chosen Blue Nova rose 400% after its 2024 announcement (company-reported).",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.thefashionlaw.com/the-business-of-being-pantone/",
+     "publisher": "The Fashion Law",
+     "date": "2019-12-05",
+     "claim": "Pantone enters licensing agreements with companies months before each reveal; Quartz (Anne Quito): the prediction is 'in part, a self-fulfilling prophecy'.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.ibtimes.co.uk/its-giving-sydney-sweeney-pantones-tone-deaf-2026-color-year-triggers-social-media-meltdown-1761322",
+     "publisher": "IBTimes UK",
+     "date": "2025-12-08",
+     "claim": "A commenter called Cloud Dancer (white, 2026) 'about as inspired as mayonnaise'.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.aol.com/news/pantone-mocked-2026-color-choice-201746981.html",
+     "publisher": "AOL",
+     "date": "2025-12",
+     "claim": "Cloud Dancer mocked on Instagram ('Is this rage bait?'); partners included Play-Doh, Post-it, Command, Pura, Mandarin Oriental, Joybird.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://time.com/article/2026/11/24/why-aqua-splash-is-pantone-s-2027-color-of-the-year/",
+     "publisher": "TIME (Rebecca Schneid)",
+     "date": "2026-12-01",
+     "claim": "Aqua Splash 14-4812; programme launched 1999; chosen by Pantone Color Institute 'color anthropologists'.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.domino.com/style-shopping/pantone-color-of-the-year-2027/",
+     "publisher": "Domino (Lydia Geisel)",
+     "date": "2026-12-01",
+     "claim": "Calls the 2027 pick 'polarizing'; Pressman links it to screen fatigue.",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 20,
+    "recognition": 17,
+    "curiosity": 14,
+    "story": 13,
+    "freshness": 10,
+    "lesson": 9,
+    "verifiability": 5
+   },
+   "total": 88,
+   "note": "Winner. Repeatedly mocked yearly ritual (2024-2026 backlash coverage) = virality evidence; fresh hook; teal fits brand palette.",
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass (secret vs candle ready same day)",
+    "interesting": "pass",
+    "bilingual": "pass",
+    "not_repeat_7d": "pass"
+   }
+  },
+  {
+   "id": "C2",
+   "title": "KFC adds a 12th spice to its 11 herbs and spices for Dune: Part Three",
+   "brand": [
+    "KFC",
+    "Warner Bros."
+   ],
+   "topic_type": 2,
+   "classification": "breaking (30 Nov-1 Dec; Creative Bloq, Marketing Dive, ANA, Yahoo, fb101)",
+   "sources": [
+    {
+     "url": "https://creativebloq.com/news/the-epic-kfc-dune-3-campaign-spices-up-tired-brand-collaborations",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-01",
+     "claim": "12th Spice Meal, sandworm on LA KFC, Colonel as Fremen",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    },
+    {
+     "url": "https://www.marketingdive.com/news/kfc-sends-the-colonel-to-arrakis-with-multichannel-dune-collaboration/875822/",
+     "publisher": "Marketing Dive",
+     "date": "2026-11-30",
+     "claim": "First domestic fast-food partner; CMO Melissa Cash quote",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 18,
+    "recognition": 19,
+    "curiosity": 13,
+    "story": 11,
+    "freshness": 10,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "total": 84,
+   "note": "Strong but KFC + pop-culture trendjacking repeats yesterday's GTA VI topic (type 2 again).",
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass",
+    "not_repeat_7d": "weak (same brand and mechanism as 12-02)"
+   }
+  },
+  {
+   "id": "C3",
+   "title": "CeraVe becomes 'The Official Moisturizer of Arrakis' (first film partnership)",
+   "brand": "CeraVe",
+   "topic_type": 2,
+   "classification": "emerging (13 Nov)",
+   "sources": [
+    {
+     "url": "https://marketingpartnerships.com/partnerships/dune-part-three-and-cerave/",
+     "publisher": "MarketingPartnerships.com",
+     "date": "2026-11-13",
+     "claim": "CeraVe x Dune 3, first film partnership, OBB Bolded",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 12,
+    "recognition": 15,
+    "curiosity": 11,
+    "story": 9,
+    "freshness": 7,
+    "lesson": 7,
+    "verifiability": 4
+   },
+   "total": 65,
+   "note": "Merge-able with C2; thin virality evidence.",
+   "gates": {
+    "interesting": "borderline"
+   }
+  },
+  {
+   "id": "C4",
+   "title": "Cursor renamed Grok Build after SpaceX deal; developers pan it",
+   "brand": "Cursor / Grok",
+   "topic_type": 1,
+   "classification": "breaking (1 Dec; aggregator of Business Insider)",
+   "sources": [
+    {
+     "url": "https://www.newsminimalist.com/articles/techies-pan-musks-cursor-rebrand-to-grok-build-5ae1dd7e",
+     "publisher": "News Minimalist (summarising Business Insider)",
+     "date": "2026-12-01",
+     "claim": "Cursor renamed Grok Build; critics question enterprise credibility",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 15,
+    "recognition": 10,
+    "curiosity": 10,
+    "story": 10,
+    "freshness": 10,
+    "lesson": 7,
+    "verifiability": 3
+   },
+   "total": 65,
+   "note": "Niche (developer tool); primary BI article not fetched; unverified details.",
+   "gates": {
+    "brand_fit": "weak for Persian general audience",
+    "verification": "partial"
+   }
+  },
+  {
+   "id": "C5",
+   "title": "Sillybandz faked its shutdown for a Black Friday sale, apologised 8 hours later",
+   "brand": "Sillybandz",
+   "topic_type": 1,
+   "classification": "emerging (27 Nov)",
+   "sources": [
+    {
+     "url": "https://www.fox5dc.com/news/sillybandz-is-shutting-down-good-after-final-black-friday-sale-ending-childhood-era",
+     "publisher": "FOX 5 DC",
+     "date": "2026-11-27",
+     "claim": "Farewell post + 50% sale, then admitted planned viral campaign",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 15,
+    "recognition": 8,
+    "curiosity": 13,
+    "story": 13,
+    "freshness": 8,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "total": 70,
+   "note": "Good story but brand weak internationally/Persian; Black Friday covered 11-25.",
+   "gates": {
+    "brand_fit": "weak recognition"
+   }
+  },
+  {
+   "id": "C6",
+   "title": "Bethesda keeps retro neon 40th-anniversary logo; fans: 'thought this was from 1986'",
+   "brand": "Bethesda",
+   "topic_type": 1,
+   "classification": "emerging (30 Nov)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/bethesdas-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-02",
+     "claim": "New logo stays, new opening animation",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 9,
+    "recognition": 10,
+    "curiosity": 8,
+    "story": 6,
+    "freshness": 9,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "total": 53,
+   "note": "No tension; gaming niche. Bland.",
+   "gates": {
+    "interesting": "fail (Bland)"
+   }
+  },
+  {
+   "id": "C7",
+   "title": "Handmade beat AI: Barbour x Wallace & Gromit tops Christmas-ad reaction ranking; Walmart's anti-greed ad last",
+   "brand": "Barbour, Walmart",
+   "topic_type": 2,
+   "classification": "evergreen-ish seasonal (24 Nov)",
+   "sources": [
+    {
+     "url": "https://medialake.ai/blog/best-christmas-ad-2026/",
+     "publisher": "Medialake (vendor study)",
+     "date": "2026-11-24",
+     "claim": "38,270 comments analysed; AI-accused ads drew 2x negatives",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 14,
+    "recognition": 14,
+    "curiosity": 11,
+    "story": 10,
+    "freshness": 7,
+    "lesson": 9,
+    "verifiability": 3
+   },
+   "total": 68,
+   "note": "Overlaps 12-01 Christmas/AI topic; vendor study as topic is against rule.",
+   "gates": {
+    "not_repeat_7d": "fail"
+   }
+  },
+  {
+   "id": "C8",
+   "title": "Spotify Wrapped behind-the-scenes to dodge 'AI slop' accusations",
+   "brand": "Spotify",
+   "topic_type": 2,
+   "classification": "emerging",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+     "publisher": "Creative Bloq",
+     "date": "2026-12",
+     "claim": "(headline only; not fetched)",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 15,
+    "recognition": 19,
+    "curiosity": 9,
+    "story": 8,
+    "freshness": 9,
+    "lesson": 7,
+    "verifiability": 2
+   },
+   "total": 69,
+   "note": "Repeats 11-30 Wrapped topic; not fetched.",
+   "gates": {
+    "not_repeat_7d": "fail",
+    "verification": "not fetched"
+   }
+  },
+  {
+   "id": "C9",
+   "title": "Kiwibank's AI sheep mascot Buck went viral for the wrong reasons; takedowns amplified it",
+   "brand": "Kiwibank",
+   "topic_type": 1,
+   "classification": "stale (19 Oct)",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/the-kiwibank-sheep-controversy-suggests-brands-should-give-up-trying-to-control-ai-mascots",
+     "publisher": "Creative Bloq",
+     "date": "2026-10-19",
+     "claim": "Sexualised fan images; takedowns called censorship",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 6,
+    "recognition": 6,
+    "curiosity": 10,
+    "story": 10,
+    "freshness": 2,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "total": 46,
+   "note": "Old; brand-safety risk (sexualised content).",
+   "gates": {
+    "brand_safety": "fail"
+   }
+  },
+  {
+   "id": "C10",
+   "title": "Mr. Clean 'retired' after 68 years (21M TikTok views) and came back two weeks later with a new Magic Eraser",
+   "brand": "Mr. Clean / P&G",
+   "topic_type": 3,
+   "classification": "evergreen (Feb-Mar 2026)",
+   "sources": [
+    {
+     "url": "https://www.inc.com/annabel-burba/brands-keep-killing-their-mascots-mr-cleans-viral-retirement-shows-why-the-tactic-works/91312374",
+     "publisher": "Inc.",
+     "date": "2026-03-05",
+     "claim": "Retirement video 21M+ views; mascot deaths at Duolingo, Vita Coco, Dr. Squatch",
+     "retrieved": "2026-12-02T20:52-21:00+04:00"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 8,
+    "recognition": 15,
+    "curiosity": 12,
+    "story": 12,
+    "freshness": 2,
+    "lesson": 9,
+    "verifiability": 5
+   },
+   "total": 63,
+   "note": "Good evergreen backup; not fresh.",
+   "gates": {
+    "freshness": "weak"
+   }
+  },
+  {
+   "id": "C11",
+   "title": "Pantone/Cloud Dancer backlash 2025 alone",
+   "brand": "Pantone",
+   "topic_type": 1,
+   "classification": "stale (Dec 2025)",
+   "sources": [],
+   "scores_estimate": {
+    "trend": 5,
+    "recognition": 17,
+    "curiosity": 8,
+    "story": 9,
+    "freshness": 1,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "total": 52,
+   "note": "Folded into C1 as a beat.",
+   "gates": {
+    "freshness": "fail alone"
+   }
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "C1 facts cross-checked across 4+ outlets for the 2027 launch and partners; 'chosen a year early' and Benjamin Moore 400% are from 2024 secondary sources (labelled); 'self-fulfilling' is Quartz via TFL, used as 'partly'. Pantone's own pages and WaPo/CBC/License Global failed to fetch. C4 only via aggregator.",
+  "audience_psychology": "C1: universal 'I've been played' curiosity + a laugh (mayonnaise) + a usable question for owners; colour is visual and language-free, works for FA and EN.",
+  "brand_fit": "C1: pure brand strategy/marketing (owning a ritual, pre-briefed partners); teal accent is literally the subject. KFC (C2) repeats yesterday."
+ },
+ "gates": {
+  "brand_fit": "C1,C2,C3,C5,C7 pass; C4 weak",
+  "story": "C1 strongest tension (secret vs already on the shelf) + most concrete image (a lit candle)",
+  "interesting": "C1 one line: 'Pantone's colour was a secret until Tuesday, but it was already a candle that day.' Payload concrete and verifiable; C6 Bland",
+  "bilingual": "C1 pass"
+ },
+ "winner": "C1",
+ "figma": "generate_image failed: insufficient Figma AI credits (resets 2026-12-03T00:00Z); storyboard uses a hand-coded schematic set strip."
+}
