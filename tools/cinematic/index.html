@@ -1,0 +1,14 @@
+<!doctype html><html dir="rtl"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Doran;src:url(fonts/DoranFaNum-ExtraBold.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}
+#wrap{position:relative;width:720px;height:1280px}
+canvas{display:block}
+#cap{position:absolute;top:150px;right:64px;left:64px;font:800 48px/1.5 Doran;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.55)}
+#cap span{display:inline-block;opacity:0;transform:translateY(18px);filter:blur(6px)}
+#cap em{font-style:normal;background:linear-gradient(transparent 62%,rgba(53,108,124,.9) 62%)}
+#tag{position:absolute;bottom:70px;left:40px;font:600 20px/1 Helvetica,Arial;color:#fff;letter-spacing:.12em;opacity:.8;direction:ltr}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><div id="wrap"><div id="cap"></div><div id="tag"></div></div>
+<script type="module" src="main.js"></script></body></html>
