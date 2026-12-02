@@ -3,7 +3,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
 <style>
-/* Layout: one dark screening room. The set strip is the spine; frames hang under it in camera order. Single dark look by choice. */
+/* Layout: a dark screening room. The route (all real images in camera order) is the spine; frames hang under it. Single dark look by choice. */
 :root{
   --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
   --teal:#4f9fb2; --amber:#e3a857;
@@ -16,26 +16,32 @@ header{display:grid;gap:6px;margin-bottom:22px}
 .kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
 h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:0;line-height:1.2;text-wrap:balance}
 h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
-.log{font-size:18px;max-width:60ch;color:var(--ink);margin:4px 0 0}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
 .meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
 .chip b{color:var(--ink);font-weight:600}
 h2{font-size:20px;margin:36px 0 12px;font-weight:800}
-.strip{position:relative;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
-.strip img{display:block;width:100%;height:auto}
-.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--amber);color:#1a1206;font:600 13px/26px var(--en);text-align:center;box-shadow:0 0 0 3px rgba(0,0,0,.45)}
-.path{position:absolute;inset:0;pointer-events:none}
-.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.route{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route img{display:block;height:200px;width:auto;max-width:none}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
 .arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
 .arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
-.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em;text-transform:uppercase}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
 .frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-.f{display:grid;gap:8px;min-width:0}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
 .shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
-.shot .bg{position:absolute;inset:0;background-image:url(set_strip.jpg);background-repeat:no-repeat}
-.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.82) 0%,rgba(5,8,10,.35) 38%,rgba(5,8,10,0) 60%)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot.dusk .bg{filter:saturate(.8) brightness(.8) sepia(.18)}
+.shot.night .bg{filter:brightness(.32) saturate(.6) hue-rotate(-10deg)}
 .shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
 .shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:56%;font-size:22px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.alibi{top:62%;font-size:13px;background:rgba(0,0,0,.65);border-radius:4px;padding:6px 4px}
+.shot .ov.alibi s{color:var(--amber);text-decoration-thickness:2px}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
 .shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
 .shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
 .d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
@@ -49,66 +55,70 @@ h2{font-size:20px;margin:36px 0 12px;font-weight:800}
 .score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
 .score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
 .score th{color:var(--mute);font-weight:600}
-.ok{color:var(--amber)}
+.score .up{color:var(--amber);font-weight:600}
 .ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
-@media (prefers-reduced-motion:no-preference){.pin{transition:transform .2s}.pin:hover{transform:translate(-50%,-50%) scale(1.15)}}
 </style>
 
 <div class="wrap" dir="rtl" lang="fa">
 <header>
-  <div class="kick">Storyboard v2 · GTA VI · 46 s · one take</div>
-  <h1>درِ بسته<span>The Velvet Rope</span></h1>
-  <p class="log">بزرگ‌ترین عرضه‌ی تاریخ سرگرمی، برندها را راه نداد. آن‌هایی که وارد ماجرا شدند، توی صف نایستادند؛ هرکدام شوخی‌ای کرد که فقط از خودش برمی‌آمد.</p>
+  <div class="kick">Storyboard v3 · GTA VI · 49 s · one take · red team: PASS</div>
+  <h1>برندی که وجود ندارد<span>The brand that doesn't exist</span></h1>
+  <p class="log">جی‌تی‌اِی ۶ برای برندهای ساختگی‌اش روی خیابان‌های واقعی تبلیغ گذاشت و برندهای واقعی را به بازی راه نداد. برندهای واقعی‌ای که بردند، از درِ پشتی آمدند؛ هرکدام با کاری که فقط از خودش برمی‌آمد.</p>
   <div class="meta">
-    <span class="chip"><b>یک برداشت</b> · بدون برش، دوربین فقط از چپ به راست روی یک دکور پیوسته حرکت می‌کند</span>
-    <span class="chip"><b>صدا</b> · بیس خفه از پشت در، باز شدنش روی «دراپ»</span>
-    <span class="chip"><b>ریل فارسی</b> بی‌صدا (فقط موسیقی) · <b>ریل انگلیسی</b> با صدای گوینده</span>
+    <span class="chip"><b>یک برداشت</b> · یک خیابان، از ظهر تا شب؛ دوربین هیچ‌وقت نمی‌ایستد و برش ندارد</span>
+    <span class="chip"><b>تصویرها</b> · همه واقعی (فرستاده‌ی تو)، به‌عنوان کیوسک، بیلبورد، بدنه‌ی کامیون و ویترین داخل خیابان</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده</span>
   </div>
 </header>
 
-<h2>دکور: یک خیابان شب، از اول تا آخر یک قاب</h2>
-<div class="strip" id="strip">
-  <img src="set_strip.jpg" alt="Diorama of one night street: club door with velvet rope and a queue of unbranded products, a loading bay with a small truck with glasses on the dashboard, a lily and condolence book under a clock, an office window with empty chairs, and an open side door with warm light.">
-  <svg class="path" viewBox="0 0 1584 672" preserveAspectRatio="none" aria-hidden="true"><path d="M185 330 L285 340 L480 380 L655 380 L650 372 L890 340 L1150 330 L1440 380" fill="none" stroke="#e3a857" stroke-width="3" stroke-dasharray="10 8" opacity=".85"/></svg>
-</div>
-<p class="cap">مسیر دوربین با خط‌چین؛ شماره‌ها همان قاب‌های پایین‌اند. این دکور یک تصویر ساخته‌شده با هوش مصنوعی است (پیش‌نویس)؛ برای ساخت نهایی با کیفیت بالاتر و در چند لایه برای عمق دوباره ساخته می‌شود.</p>
+<h2>مسیر دوربین: همه‌ی تصویرها در یک خیابان</h2>
+<div class="route"><img src="route.jpg" alt="The real images in camera order: Kowalski kiosk, Weazel News kiosk, GTA VI building wrap, the night street, the GTA Transport truck, the KFC Ann Alibi casket, Logitech Game Day."></div>
+<p class="cap">ترتیب از چپ به راست همان ترتیب دوربین است. در ساخت، هر عکس یک شیء روشن داخل خیابان می‌شود (کیوسک، بیلبورد، بدنه‌ی کامیون، لایت‌باکس ایستگاه اتوبوس، ویترین)، هیچ‌وقت بیشتر از ۷۰٪ قاب را نمی‌گیرد و جلوی دوربین همیشه چیزی در حرکت است (تیر چراغ، بازتاب آسفالت خیس). نور از ظهرِ میامی به غروبِ کی‌اف‌سی و بعد به شب می‌رسد؛ کیوسک آخر برای همین روشن می‌شود.</p>
 
 <h2>قوس حسی</h2>
 <div class="arc">
-  <div><b>0–7 s</b>شگفتی: رقم بزرگ، در بسته</div>
-  <div><b>7–20 s</b>خنده‌ی اول: GTA اشتباهی</div>
-  <div><b>20–27 s</b>خنده‌ی دوم: ختمِ «یک بهانه»</div>
-  <div><b>27–38 s</b>رهایی: در کناری باز می‌شود</div>
-  <div><b>38–46 s</b>سؤالی برای برند خودت</div>
+  <div><b>0–10 s</b>دوباره‌نگاه: این برند وجود ندارد؟</div>
+  <div><b>10–14 s</b>طعنه: برند ساختگی بیرون، برند واقعی پشت در</div>
+  <div><b>14–31 s</b>دو خنده: GTA اشتباهی، «یک بهانه»</div>
+  <div><b>31–41 s</b>گرما و الگو: یک روز بازی، همه سر زبان‌ها</div>
+  <div><b>41–49 s</b>نوبت برند شما</div>
 </div>
 
 <h2>قاب‌ها</h2>
 <div class="frames" id="frames"></div>
 
-<h2>ردتیم (بازبین مستقل)</h2>
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
 <div class="cols">
   <div class="box">
-    <h3>دور اول: «اصلاح لازم»</h3>
-    <table class="score"><tr><th></th><th>v1</th></tr>
-      <tr><td>Hook</td><td>3/10</td></tr><tr><td>Retention</td><td>4/10</td></tr><tr><td>Simplicity</td><td>6/10</td></tr>
-      <tr><td>Information</td><td>5/10</td></tr><tr><td>Soul</td><td>4/10</td></tr><tr><td>Continuity</td><td>4/10</td></tr><tr><td>Accuracy</td><td>5/10</td></tr></table>
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v3</th><th>v3.1</th></tr>
+      <tr><td>Hook</td><td>3</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>4</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Information</td><td>5</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>4</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Continuity</td><td>4</td><td>4</td><td class="up">8</td></tr>
+      <tr><td>Accuracy</td><td>5</td><td>7</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td>FIX</td><td class="up">PASS</td></tr></table>
   </div>
   <div class="box">
-    <h3>چه چیزی عوض شد</h3>
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
     <ul>
-      <li>قلاب تاریک و کلی بود؛ حالا قاب اول روشن است و با رقم ۳٫۷۹ میلیارد شروع می‌شود.</li>
-      <li>صف و تابلوهای هشتگ (بی‌خبر و فقط استعاره) حذف شد.</li>
-      <li>هر برند حالا «چرا جواب داد» دارد: عینک‌فروشی که GTA را اشتباه خواند، «اَن الیبای» یعنی «یک بهانه»، شرکت ابزار بازی که کارمندانش را به بازی فرستاد.</li>
-      <li>چرخش دوربین و ورود به اتاق دیگر حذف شد (در ساخت لایه‌ای یعنی برش پنهان)؛ حالا فقط حرکت افقی و عقب‌کشیدن در آخر.</li>
-      <li>دو ادعای نادرست اصلاح شد: «برندها در فهرست نیستند» (راک‌استار چند شریک رسمی داشت) ← «تقریباً هیچ برندی را به بازی راه نمی‌دهد»؛ «قرارداد بست» ← «اعلام کرد».</li>
+      <li>قلاب دو ضربه‌ای شد: «این برند وجود ندارد. خیابانش واقعی است.»</li>
+      <li>خیابان از ظهر تا شب پیش می‌رود تا تک‌برداشت قوس حسی داشته باشد و اسلایدشو دیده نشود؛ هر عکس شیئی واقعی در خیابان است، نه کارت.</li>
+      <li>تصویر Dix (و Beige و Itali RSX) به خاطر محتوای جنسی حذف شد.</li>
+      <li>رقم ۳٫۷۹ میلیارد روی تابلوی LED با برچسب Take-Two؛ نقل‌قول دقیق «بزرگ‌ترین همکاری تاریخ»؛ «هیچ‌کدام لازم نبود داخل بازی باشند».</li>
+      <li>یک نظر شخصی برای روح: «محبوبِ من:» پیش از کی‌اف‌سی.</li>
+      <li>اسپک‌سیورز روی نوشته‌ی کامیون قاب می‌شود، نه روی دو آدم واقعی؛ عبور کامیون از جلوی لنز، گذر پنهان به صحنه‌ی بعد است.</li>
+      <li>برچسب مکان و منبع روی هر قاب (یک خط کوچک، همیشه یک گوشه).</li>
     </ul>
   </div>
   <div class="box">
-    <h3>هنوز باز است</h3>
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
     <ul>
-      <li>ردتیم پیشنهاد داد دعوت آخر «این را برای مسئول بازاریابی‌تان بفرست» باشد؛ چون جمله‌ی پایانی ثابت برند «برای من بنویسید.» است، آن را نگه داشتم. اگر بخواهی عوضش می‌کنم.</li>
-      <li>نسخه‌ی دوم هنوز دور دوم ردتیم را نگذرانده؛ بعد از نظر تو با تغییراتت یک‌جا می‌رود.</li>
-      <li>صحنه‌ی ۶ برای ریل فارسی (بی‌صدا) پر حرف است؛ در دو خط پشت‌سرهم می‌آید.</li>
+      <li>ردتیم پیشنهاد داد یک N از پلاک تابوت حذف شود. عکس واقعی کی‌اف‌سی را دست نمی‌زنم؛ به‌جایش زیر پلاک یک برچسب ANN ALIBI ← AN ALIBI می‌آید.</li>
+      <li>«هرکدام شوخی‌ای کرد» برای لاجیتک دقیق نبود ← «هرکدام کاری کرد که فقط از برند خودش برمی‌آمد».</li>
+      <li>جمله‌ی پایانی ثابت برند «برای من بنویسید.» ماند.</li>
     </ul>
   </div>
 </div>
@@ -117,19 +127,20 @@ h2{font-size:20px;margin:36px 0 12px;font-weight:800}
   <div class="box">
     <h3>منابع</h3>
     <ul>
-      <li>۳٫۷۹ میلیارد دلار فروش روز اول، رکورد سرگرمی: بیانیه‌ی Take-Two به نقل از ABC News، ۲۰ نوامبر</li>
-      <li>برندهای داخل بازی ساختگی‌اند و همکاری رسمی بسیار محدود است: Adweek، ۱۸ نوامبر؛ Creative Bloq، ۱۹ نوامبر</li>
-      <li>اسپک‌سیورز و GTA Transport، معاینه‌ی رایگان راننده‌ها: Creative Bloq و DesignRush، ۱۹ نوامبر</li>
-      <li>ختم «Ann Alibi»، ساعت ۱۱، پخش زنده، ارسال رایگان: Mediaweek، ۱۶ نوامبر؛ Inc.، ۱۸ نوامبر</li>
-      <li>لاجیتک، ۷۰۰۰ کارمند، یک روز بازی؛ مدیرعامل قصد بازی در روز عرضه: Fortune، ۱۰ نوامبر</li>
+      <li>تبلیغ برندهای ساختگی جی‌تی‌اِی ۶ روی بیلبورد، اتوبوس و کیوسک‌های میامی: Creative Bloq، ۸ نوامبر؛ کیوسک‌های Wynwood «از طرف راک‌استار یا شرکای بازاریابی‌اش»: GTA BOOM، ۲۱ اکتبر</li>
+      <li>راک‌استار «به رد کردن حضور برندها در بازی معروف است»: Adweek، ۱۸ نوامبر (چند شریک رسمی داشت؛ برای همین «تقریباً»)</li>
+      <li>۳٫۷۹ میلیارد دلار فروش روز اول، رکورد سرگرمی: Take-Two به نقل از ABC News، ۲۰ نوامبر</li>
+      <li>اسپک‌سیورز و GTA Transport Ltd (لستر)، «بزرگ‌ترین همکاری تاریخ»، معاینه‌ی رایگان راننده‌ها: Creative Bloq و DesignRush، ۱۹ نوامبر</li>
+      <li>ختم «Ann Alibi»، ۱۱ صبح ۱۹ نوامبر، پخش زنده، ارسال رایگان: Mediaweek، ۱۶ نوامبر؛ Inc.، ۱۸ نوامبر</li>
+      <li>لاجیتک «Game Day»، ۷۰۰۰ کارمند، یک روز مرخصی برای بازی: Fortune، ۱۰ نوامبر</li>
     </ul>
   </div>
   <div class="box">
-    <h3>خطوط قرمز تصویر</h3>
+    <h3>پیش از انتشار با تو</h3>
     <ul>
-      <li>هیچ لوگوی واقعی، شخصیت یا هنر GTA، فونت یا رنگ‌های صورتی-آبی Vice City کشیده نمی‌شود.</li>
-      <li>محصولات صف بی‌نام‌اند؛ اسم برندها فقط به‌صورت متن.</li>
-      <li>چهره‌ی هیچ آدم واقعی نیست؛ تنها نشانه‌ی انسان، دستکش نگهبان است.</li>
+      <li>عکس‌های خیابانی میامی (کوالسکی، ویزل نیوز، دیوار ساختمان) را آدم‌های عادی گرفته‌اند؛ اسم عکاس را روی قاب می‌آوریم یا اجازه می‌گیری.</li>
+      <li>عکس‌های اسپک‌سیورز، کی‌اف‌سی و لاجیتک عکس‌های خبری برندها هستند؛ با ذکر منبع استفاده می‌شوند.</li>
+      <li>لوگوی تو در قاب آخر روی کیوسک می‌آید، کنار هیچ لوگوی برند دیگری نیست، تا شبیه همکاری با آن برندها دیده نشود.</li>
     </ul>
   </div>
 </div>
@@ -138,37 +149,38 @@ h2{font-size:20px;margin:36px 0 12px;font-weight:800}
 </div>
 
 <script>
-// beats: cx,cy = centre of the shot on the 1584x672 set; z = zoom (1 = full set height fills the frame)
+// src: image file; w,h: its size; cx,cy: shot centre in image px; z: zoom (1 = image height fills the frame; 0 = whole image letterboxed)
+const IMG={k:['ph_kowalski.jpg',950,1080],w:['ph_weazel.jpg',614,1080],r:['ph_wrap.jpg',620,1080],s:['set_strip.jpg',1584,672],p:['ph_spec.jpg',1200,676],b:['ph_b.jpg',1600,900],c:['ph_c.jpg',1024,532],o:['route.jpg',3657,468]};
 const B=[
- {t:"0–3",cx:190,cy:330,z:1.55,fa:"جی‌تی‌ای ۶ در روز اول <em>۳٫۷۹ میلیارد دلار</em> فروخت.",en:"GTA VI made $3.79 billion on day one.",cam:"قاب از اول روشن؛ شمارنده‌ی نئون وسط دویدن است؛ دست نگهبان طناب را روی جعبه‌ی کفش می‌بندد.",snd:"ضربه‌ی بیس"},
- {t:"3–7",cx:285,cy:345,z:2.4,fa:"یک رکورد. و راک‌استار تقریباً هیچ برند واقعی را <em>به بازی راه نمی‌دهد</em>.",en:"A record. And Rockstar almost never lets real brands into the game.",cam:"دالی آرام به جلو روی دستی که به صف «نه» می‌گوید.",snd:"کلیک طناب"},
- {t:"7–10",cx:470,cy:380,z:1.35,fa:"پس سه برند <em>راه دیگری</em> پیدا کردند.",en:"So three brands found a side door.",cam:"دوربین از صف جدا می‌شود و کنار دیوار به راست می‌رود.",snd:"بیس ادامه دارد"},
- {t:"10–16",cx:655,cy:370,z:1.5,fa:"اسپک‌سیورز «بزرگ‌ترین همکاری تاریخش» را اعلام کرد… با <em>GTA ترنسپورت</em>؛ یک شرکت باربری در انگلیس.",en:"Specsavers announced its “biggest partnership ever”… with GTA Transport. A truck company in Leicester.",cam:"به سکوی بار می‌رسد؛ چراغ‌های کامیون روشن می‌شوند.",snd:"موتور"},
- {t:"16–20",cx:648,cy:372,z:3.6,fa:"معاینه‌ی چشم رایگان برای همه‌ی راننده‌ها. برند عینک، GTA را <em>عمداً اشتباه خواند</em>.",en:"Free eye tests for every driver. An eyewear brand that “misread” GTA.",cam:"نزدیک روی عینک روی داشبورد.",snd:"بوق کامیون؛ بیس برای خنده کم می‌شود"},
- {t:"20–27",cx:885,cy:340,z:1.6,fa:"کی‌اف‌سی استرالیا برای «اَن الیبای» مراسم ختم گرفت؛ ۱۱ صبحِ روز عرضه، پخش زنده.<br>Ann Alibi = <em>«یک بهانه»</em>.",en:"KFC Australia held a funeral for “Ann Alibi.” 11 a.m., launch day, livestreamed. Say it out loud: an alibi.",cam:"ادامه‌ی حرکت به راست: سوسن، دفتر تسلیت، ساعت روی ۱۱.",snd:"ورق خوردن؛ یک لحظه سکوت قبل از «an alibi»"},
- {t:"27–32",cx:1150,cy:330,z:1.6,fa:"لاجیتک به <em>۷۰۰۰ کارمندش</em> یک روز مرخصی برای بازی داد. مدیرعاملش هم قرار بود بازی کند.",en:"Logitech gave 7,000 employees a day off to play. The CEO planned to play too.",cam:"پنجره‌ی دفتر؛ صندلی‌های خالی.",snd:"همهمه‌ی دفتر محو می‌شود"},
- {t:"32–38",cx:1440,cy:385,z:1.6,fa:"هیچ‌کدام داخل بازی نبودند. همه‌شان <em>وسط حرف‌ها</em> بودند.",en:"None of them were in the game. All of them were in the conversation.",cam:"در کناری باز می‌شود؛ نور گرم بیرون می‌ریزد.",snd:"دراپ: بیس کامل باز می‌شود"},
- {t:"38–43",cx:792,cy:336,z:0,fa:"هرکدام شوخی‌ای کرد که <em>فقط از خودش</em> برمی‌آمد. ترند بعدی: شوخیِ برند تو چیست؟",en:"Each told a joke only it could tell. Next trend: what's yours?",cam:"عقب‌کشیدن پیوسته تا کل دکور دیده شود؛ صف هنوز پشت در اصلی.",snd:"بیس می‌نشیند"},
- {t:"43–46",cx:185,cy:190,z:2.3,fa:"برای من بنویسید.",en:"Write to me.",cam:"تابلوی نئون از رقم به لوگوی بهنود کاویان سوسو می‌زند.",snd:"ضربه‌ی آخر"}
+ {t:"0–3",i:'k',cx:480,cy:620,z:1.35,fa:"این برند <em>وجود ندارد</em>.<br>خیابانش واقعی است.",en:"This brand doesn't exist. The street does.",cam:"شروع از نمای خیلی نزدیک کیوسک کوالسکی، آرام عقب و به کنار؛ متن ۰٫۳ ثانیه دیرتر می‌آید.",snd:"صدای خیابان، بیس آرام",tag:"Miami"},
+ {t:"3–7",i:'w',cx:307,cy:560,z:1.05,fa:"برندهای ساختگیِ جی‌تی‌اِی ۶،<br>روی <em>خیابان‌های میامی</em>.",en:"Fake GTA VI brands, on real Miami streets.",cam:"دوربین از لبه‌ی کیوسک رد می‌شود و از کنار کیوسک ویزل نیوز می‌گذرد.",snd:"رد شدن ماشین",tag:"Miami"},
+ {t:"7–10",i:'r',cx:310,cy:420,z:1.05,fa:"ولی داخلِ بازی،<br>برند واقعی <em>تقریباً راه ندارد</em>.",en:"But inside the game, real brands almost never get in.",cam:"بالا رفتن روی دیوار ساختمانِ پوشیده از پوستر بازی.",snd:"بیس پایین‌تر",tag:"Miami"},
+ {t:"10–12.5",i:'r',cx:300,cy:900,z:1.6,cls:'dusk',ov:'<div class="ov tick">$3.79B · DAY ONE</div>',fa:"و روز اول، <em>۳٫۷۹ میلیارد دلار</em> فروخت.",en:"And it sold $3.79 billion on day one.",cam:"تابلوی LED ساختمان کناری رقم را می‌چرخاند؛ نور رو به عصر.",snd:"کلیک تابلو",tag:"Take-Two"},
+ {t:"12.5–14.5",i:'p',cx:1130,cy:420,z:1.0,cls:'dusk',fa:"پس از <em>درِ پشتی</em> آمدند.",en:"So a few brands found a side door.",cam:"چراغ‌های یک کامیون وارد خیابان می‌شود.",snd:"موتور",tag:""},
+ {t:"14.5–20",i:'p',cx:900,cy:300,z:1.25,cls:'dusk',fa:"برند عینکِ اسپک‌سیورز: «بزرگ‌ترین همکاری تاریخ»…<br>با یک شرکت باربری به اسم <em>GTA</em>.",en:"Eyewear brand Specsavers announced its “biggest partnership of all time”… with GTA. A haulage firm.",cam:"دوربین کنار بدنه‌ی کامیون همراهش می‌رود.",snd:"موتور، بوق",tag:"Leicester, UK · Specsavers"},
+ {t:"20–24",i:'p',cx:860,cy:300,z:2.6,cls:'dusk',fa:"معاینه‌ی چشمِ رایگان برای همه‌ی راننده‌هایش.<br><em>عمداً اشتباه خواندند.</em>",en:"Free eye tests for every driver. They misread “GTA” on purpose.",cam:"نزدیک‌شدن به «Sponsored by Specsavers»؛ کامیون از جلوی لنز رد می‌شود (گذر پنهان).",snd:"بیس برای خنده پایین می‌آید",tag:"Leicester, UK · Specsavers"},
+ {t:"24–31",i:'b',cx:1000,cy:560,z:1.0,cls:'dusk',ov:'<div class="ov alibi">AN<s>N</s> ALIBI</div>',fa:"محبوبِ من: کی‌اف‌سی برای «اَن اَلیبای» ختم گرفت؛ ۱۱ صبحِ روز عرضه، پخش زنده.<br><em>یعنی: یک بهانه برای غیبت.</em>",en:"My favourite: KFC Australia held a funeral for “Ann Alibi.” 11 a.m., launch day, livestreamed. Say it out loud.",cam:"لایت‌باکس ایستگاه اتوبوس در غروب؛ برچسب AN ALIBI یک ثانیه بعد از متن می‌آید.",snd:"یک نت ارگ؛ مکث قبل از «Say it out loud»",tag:"Australia · Mediaweek"},
+ {t:"31–36",i:'c',cx:760,cy:270,z:1.0,cls:'dusk',fa:"و لاجیتک به <em>۷۰۰۰ کارمندش</em> یک روز مرخصی داد؛ برای بازی.",en:"And Logitech gave 7,000 employees a day off. To play.",cam:"از پشت ویترین گرم یک مغازه.",snd:"کلیک دسته‌ی بازی",tag:"Logitech · Fortune"},
+ {t:"36–41",i:'o',cx:1828,cy:234,z:0,fa:"هیچ‌کدام لازم نبود داخل بازی باشند.<br>همه <em>سرِ زبان‌ها</em> افتادند.",en:"None of them needed to be in the game. They got into the conversation.",cam:"عقب‌کشیدنِ بلند: کل خیابان در غروب، همه‌ی تصویرها کنار هم.",snd:"دراپ: بیس کامل باز می‌شود",tag:""},
+ {t:"41–44",i:'k',cx:480,cy:560,z:1.0,cls:'night',fa:"هرکدام کاری کرد که<br>فقط از <em>برندِ خودش</em> برمی‌آمد.",en:"Each made a move only its brand could make.",cam:"برگشت به کیوسک اول؛ حالا شب است و صفحه‌اش خاموش.",snd:"بیس می‌نشیند",tag:""},
+ {t:"44–46",i:'k',cx:480,cy:560,z:1.0,cls:'night',fa:"حرکتِ <em>برند شما</em> چیست؟",en:"What's yours?",cam:"مکث روی کیوسک خاموش.",snd:"سکوت کوتاه",tag:""},
+ {t:"46–49",i:'k',cx:480,cy:560,z:1.0,cls:'night',ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"صفحه‌ی کیوسک با لوگوی تو روشن می‌شود؛ کمی عقب‌کشیدن تا با قاب اول (نمای نزدیک) فرق کند و حلقه‌ی ریل بد خوانده نشود.",snd:"ضربه‌ی آخر",tag:""}
 ];
-const IW=1584,IH=672,box=document.getElementById('frames');
+const box=document.getElementById('frames');
 B.forEach((b,i)=>{
   const f=document.createElement('div');f.className='f';
-  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div><div class="t">${b.fa}</div><span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  f.innerHTML=`<div class="shot ${b.cls||''}"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
   <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
   box.appendChild(f);
 });
 function place(){
   document.querySelectorAll('.shot').forEach((s,i)=>{
-    const b=B[i],W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
-    const sc=b.z?H*b.z/IH:W/IW, w=IW*sc, h=IH*sc;
-    let x=W/2-b.cx*sc, y=b.z?H/2-b.cy*sc:H*0.62-h/2;
-    if(b.z){x=Math.min(0,Math.max(W-w,x));y=Math.min(0,Math.max(H-h,y));}
-    bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+    const b=B[i],[src,IW,IH]=IMG[b.i],W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W*2.6/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
   });
-  const st=document.getElementById('strip'),r=st.clientWidth/IW;
-  st.querySelectorAll('.pin').forEach(p=>p.remove());
-  B.slice(0,8).forEach((b,i)=>{const p=document.createElement('span');p.className='pin';p.textContent=i+1;p.style.left=b.cx*r+'px';p.style.top=(b.cy-60-(i%2)*40)*r+'px';st.appendChild(p);});
 }
-addEventListener('resize',place);window.addEventListener('load',place);place();
+addEventListener('resize',place);addEventListener('load',place);place();
 </script>
