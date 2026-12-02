@@ -1,0 +1,174 @@
+<title>Velvet Rope Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: one dark screening room. The set strip is the spine; frames hang under it in camera order. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:0;line-height:1.2;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:60ch;color:var(--ink);margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.strip{position:relative;border-radius:6px;overflow:hidden;border:1px solid var(--line)}
+.strip img{display:block;width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);width:26px;height:26px;border-radius:50%;background:var(--amber);color:#1a1206;font:600 13px/26px var(--en);text-align:center;box-shadow:0 0 0 3px rgba(0,0,0,.45)}
+.path{position:absolute;inset:0;pointer-events:none}
+.cap{font-size:13px;color:var(--mute);margin-top:8px}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em;text-transform:uppercase}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-image:url(set_strip.jpg);background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.82) 0%,rgba(5,8,10,.35) 38%,rgba(5,8,10,0) 60%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.ok{color:var(--amber)}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+@media (prefers-reduced-motion:no-preference){.pin{transition:transform .2s}.pin:hover{transform:translate(-50%,-50%) scale(1.15)}}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2 · GTA VI · 46 s · one take</div>
+  <h1>درِ بسته<span>The Velvet Rope</span></h1>
+  <p class="log">بزرگ‌ترین عرضه‌ی تاریخ سرگرمی، برندها را راه نداد. آن‌هایی که وارد ماجرا شدند، توی صف نایستادند؛ هرکدام شوخی‌ای کرد که فقط از خودش برمی‌آمد.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · بدون برش، دوربین فقط از چپ به راست روی یک دکور پیوسته حرکت می‌کند</span>
+    <span class="chip"><b>صدا</b> · بیس خفه از پشت در، باز شدنش روی «دراپ»</span>
+    <span class="chip"><b>ریل فارسی</b> بی‌صدا (فقط موسیقی) · <b>ریل انگلیسی</b> با صدای گوینده</span>
+  </div>
+</header>
+
+<h2>دکور: یک خیابان شب، از اول تا آخر یک قاب</h2>
+<div class="strip" id="strip">
+  <img src="set_strip.jpg" alt="Diorama of one night street: club door with velvet rope and a queue of unbranded products, a loading bay with a small truck with glasses on the dashboard, a lily and condolence book under a clock, an office window with empty chairs, and an open side door with warm light.">
+  <svg class="path" viewBox="0 0 1584 672" preserveAspectRatio="none" aria-hidden="true"><path d="M185 330 L285 340 L480 380 L655 380 L650 372 L890 340 L1150 330 L1440 380" fill="none" stroke="#e3a857" stroke-width="3" stroke-dasharray="10 8" opacity=".85"/></svg>
+</div>
+<p class="cap">مسیر دوربین با خط‌چین؛ شماره‌ها همان قاب‌های پایین‌اند. این دکور یک تصویر ساخته‌شده با هوش مصنوعی است (پیش‌نویس)؛ برای ساخت نهایی با کیفیت بالاتر و در چند لایه برای عمق دوباره ساخته می‌شود.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–7 s</b>شگفتی: رقم بزرگ، در بسته</div>
+  <div><b>7–20 s</b>خنده‌ی اول: GTA اشتباهی</div>
+  <div><b>20–27 s</b>خنده‌ی دوم: ختمِ «یک بهانه»</div>
+  <div><b>27–38 s</b>رهایی: در کناری باز می‌شود</div>
+  <div><b>38–46 s</b>سؤالی برای برند خودت</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>دور اول: «اصلاح لازم»</h3>
+    <table class="score"><tr><th></th><th>v1</th></tr>
+      <tr><td>Hook</td><td>3/10</td></tr><tr><td>Retention</td><td>4/10</td></tr><tr><td>Simplicity</td><td>6/10</td></tr>
+      <tr><td>Information</td><td>5/10</td></tr><tr><td>Soul</td><td>4/10</td></tr><tr><td>Continuity</td><td>4/10</td></tr><tr><td>Accuracy</td><td>5/10</td></tr></table>
+  </div>
+  <div class="box">
+    <h3>چه چیزی عوض شد</h3>
+    <ul>
+      <li>قلاب تاریک و کلی بود؛ حالا قاب اول روشن است و با رقم ۳٫۷۹ میلیارد شروع می‌شود.</li>
+      <li>صف و تابلوهای هشتگ (بی‌خبر و فقط استعاره) حذف شد.</li>
+      <li>هر برند حالا «چرا جواب داد» دارد: عینک‌فروشی که GTA را اشتباه خواند، «اَن الیبای» یعنی «یک بهانه»، شرکت ابزار بازی که کارمندانش را به بازی فرستاد.</li>
+      <li>چرخش دوربین و ورود به اتاق دیگر حذف شد (در ساخت لایه‌ای یعنی برش پنهان)؛ حالا فقط حرکت افقی و عقب‌کشیدن در آخر.</li>
+      <li>دو ادعای نادرست اصلاح شد: «برندها در فهرست نیستند» (راک‌استار چند شریک رسمی داشت) ← «تقریباً هیچ برندی را به بازی راه نمی‌دهد»؛ «قرارداد بست» ← «اعلام کرد».</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>هنوز باز است</h3>
+    <ul>
+      <li>ردتیم پیشنهاد داد دعوت آخر «این را برای مسئول بازاریابی‌تان بفرست» باشد؛ چون جمله‌ی پایانی ثابت برند «برای من بنویسید.» است، آن را نگه داشتم. اگر بخواهی عوضش می‌کنم.</li>
+      <li>نسخه‌ی دوم هنوز دور دوم ردتیم را نگذرانده؛ بعد از نظر تو با تغییراتت یک‌جا می‌رود.</li>
+      <li>صحنه‌ی ۶ برای ریل فارسی (بی‌صدا) پر حرف است؛ در دو خط پشت‌سرهم می‌آید.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>۳٫۷۹ میلیارد دلار فروش روز اول، رکورد سرگرمی: بیانیه‌ی Take-Two به نقل از ABC News، ۲۰ نوامبر</li>
+      <li>برندهای داخل بازی ساختگی‌اند و همکاری رسمی بسیار محدود است: Adweek، ۱۸ نوامبر؛ Creative Bloq، ۱۹ نوامبر</li>
+      <li>اسپک‌سیورز و GTA Transport، معاینه‌ی رایگان راننده‌ها: Creative Bloq و DesignRush، ۱۹ نوامبر</li>
+      <li>ختم «Ann Alibi»، ساعت ۱۱، پخش زنده، ارسال رایگان: Mediaweek، ۱۶ نوامبر؛ Inc.، ۱۸ نوامبر</li>
+      <li>لاجیتک، ۷۰۰۰ کارمند، یک روز بازی؛ مدیرعامل قصد بازی در روز عرضه: Fortune، ۱۰ نوامبر</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خطوط قرمز تصویر</h3>
+    <ul>
+      <li>هیچ لوگوی واقعی، شخصیت یا هنر GTA، فونت یا رنگ‌های صورتی-آبی Vice City کشیده نمی‌شود.</li>
+      <li>محصولات صف بی‌نام‌اند؛ اسم برندها فقط به‌صورت متن.</li>
+      <li>چهره‌ی هیچ آدم واقعی نیست؛ تنها نشانه‌ی انسان، دستکش نگهبان است.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر این مسیر درست است، بنویس «تأیید» تا با همین استوری‌بورد بسازم؛ اگر نه، شماره‌ی قاب و تغییرش را بگو.</div>
+</div>
+
+<script>
+// beats: cx,cy = centre of the shot on the 1584x672 set; z = zoom (1 = full set height fills the frame)
+const B=[
+ {t:"0–3",cx:190,cy:330,z:1.55,fa:"جی‌تی‌ای ۶ در روز اول <em>۳٫۷۹ میلیارد دلار</em> فروخت.",en:"GTA VI made $3.79 billion on day one.",cam:"قاب از اول روشن؛ شمارنده‌ی نئون وسط دویدن است؛ دست نگهبان طناب را روی جعبه‌ی کفش می‌بندد.",snd:"ضربه‌ی بیس"},
+ {t:"3–7",cx:285,cy:345,z:2.4,fa:"یک رکورد. و راک‌استار تقریباً هیچ برند واقعی را <em>به بازی راه نمی‌دهد</em>.",en:"A record. And Rockstar almost never lets real brands into the game.",cam:"دالی آرام به جلو روی دستی که به صف «نه» می‌گوید.",snd:"کلیک طناب"},
+ {t:"7–10",cx:470,cy:380,z:1.35,fa:"پس سه برند <em>راه دیگری</em> پیدا کردند.",en:"So three brands found a side door.",cam:"دوربین از صف جدا می‌شود و کنار دیوار به راست می‌رود.",snd:"بیس ادامه دارد"},
+ {t:"10–16",cx:655,cy:370,z:1.5,fa:"اسپک‌سیورز «بزرگ‌ترین همکاری تاریخش» را اعلام کرد… با <em>GTA ترنسپورت</em>؛ یک شرکت باربری در انگلیس.",en:"Specsavers announced its “biggest partnership ever”… with GTA Transport. A truck company in Leicester.",cam:"به سکوی بار می‌رسد؛ چراغ‌های کامیون روشن می‌شوند.",snd:"موتور"},
+ {t:"16–20",cx:648,cy:372,z:3.6,fa:"معاینه‌ی چشم رایگان برای همه‌ی راننده‌ها. برند عینک، GTA را <em>عمداً اشتباه خواند</em>.",en:"Free eye tests for every driver. An eyewear brand that “misread” GTA.",cam:"نزدیک روی عینک روی داشبورد.",snd:"بوق کامیون؛ بیس برای خنده کم می‌شود"},
+ {t:"20–27",cx:885,cy:340,z:1.6,fa:"کی‌اف‌سی استرالیا برای «اَن الیبای» مراسم ختم گرفت؛ ۱۱ صبحِ روز عرضه، پخش زنده.<br>Ann Alibi = <em>«یک بهانه»</em>.",en:"KFC Australia held a funeral for “Ann Alibi.” 11 a.m., launch day, livestreamed. Say it out loud: an alibi.",cam:"ادامه‌ی حرکت به راست: سوسن، دفتر تسلیت، ساعت روی ۱۱.",snd:"ورق خوردن؛ یک لحظه سکوت قبل از «an alibi»"},
+ {t:"27–32",cx:1150,cy:330,z:1.6,fa:"لاجیتک به <em>۷۰۰۰ کارمندش</em> یک روز مرخصی برای بازی داد. مدیرعاملش هم قرار بود بازی کند.",en:"Logitech gave 7,000 employees a day off to play. The CEO planned to play too.",cam:"پنجره‌ی دفتر؛ صندلی‌های خالی.",snd:"همهمه‌ی دفتر محو می‌شود"},
+ {t:"32–38",cx:1440,cy:385,z:1.6,fa:"هیچ‌کدام داخل بازی نبودند. همه‌شان <em>وسط حرف‌ها</em> بودند.",en:"None of them were in the game. All of them were in the conversation.",cam:"در کناری باز می‌شود؛ نور گرم بیرون می‌ریزد.",snd:"دراپ: بیس کامل باز می‌شود"},
+ {t:"38–43",cx:792,cy:336,z:0,fa:"هرکدام شوخی‌ای کرد که <em>فقط از خودش</em> برمی‌آمد. ترند بعدی: شوخیِ برند تو چیست؟",en:"Each told a joke only it could tell. Next trend: what's yours?",cam:"عقب‌کشیدن پیوسته تا کل دکور دیده شود؛ صف هنوز پشت در اصلی.",snd:"بیس می‌نشیند"},
+ {t:"43–46",cx:185,cy:190,z:2.3,fa:"برای من بنویسید.",en:"Write to me.",cam:"تابلوی نئون از رقم به لوگوی بهنود کاویان سوسو می‌زند.",snd:"ضربه‌ی آخر"}
+];
+const IW=1584,IH=672,box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div><div class="t">${b.fa}</div><span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW, w=IW*sc, h=IH*sc;
+    let x=W/2-b.cx*sc, y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    if(b.z){x=Math.min(0,Math.max(W-w,x));y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+  const st=document.getElementById('strip'),r=st.clientWidth/IW;
+  st.querySelectorAll('.pin').forEach(p=>p.remove());
+  B.slice(0,8).forEach((b,i)=>{const p=document.createElement('span');p.className='pin';p.textContent=i+1;p.style.left=b.cx*r+'px';p.style.top=(b.cy-60-(i%2)*40)*r+'px';st.appendChild(p);});
+}
+addEventListener('resize',place);window.addEventListener('load',place);place();
+</script>
