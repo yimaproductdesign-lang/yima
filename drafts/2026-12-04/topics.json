@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-04",
+ "T": {
+  "topic_fa": "پربازدیدترین ویدئوی تاریخ پیج helloapple@ تبلیغ نیست؛ پشت‌صحنه‌ی ساختنِ یک تبلیغ است. امسال که ساختن با هوش مصنوعی ارزان شد، لیوایز (حدود ۲۰۰۰ ساعت کار دستی برای یک دقیقه) و پرادا (مداد و کاغذ) دست‌ها را نشان دادند و تشویق شدند؛ بیننده‌ها انگشت‌های فیلم دیور را شمردند",
+  "topic_en": "The most-watched video ever on @helloapple isn't an ad. It's the making-of. In the year AI made making cheap, Levi's (about 2,000 hours of handwork for one minute) and Prada (pencils) showed the hands and got applause; viewers counted the fingers in Dior's film",
+  "topic_type": 2,
+  "pillar": "proof_of_craft_behind_the_scenes",
+  "central_tension_fa": "هوش مصنوعی ساختنِ تبلیغ را ارزان و سریع کرد؛ برای همین چیز کمیاب و تبلیغ تازه، زحمتِ دیدنیِ آدم‌هاست.",
+  "central_tension_en": "AI made ads fast and cheap, so the scarce thing, and the new ad, is human effort you can see.",
+  "working_hook_fa": "پربازدیدترین ویدئوی تاریخِ پیج helloapple@ تبلیغ نیست. پشت‌صحنه‌ی ساختنِ یک تبلیغ است.",
+  "working_hook_en": "The most-watched video ever on @helloapple isn't an ad. It's the making-of.",
+  "one_line_simple_fa": "ساختن ارزان شد. دیدنِ ساختن، نه.",
+  "one_line_simple_en": "Making got cheap. Watching it being made didn't.",
+  "key_sources": [
+   {
+    "url": "https://www.fastcompany.com/91638642/meet-the-marketers-fighting-ai-suspicion-advertisings-new-secret-weapon",
+    "publisher": "Fast Company",
+    "date": "2026-11-16",
+    "claim": "Apple BTS 197M (Instagram) vs ad 32M (YouTube), most-watched on @helloapple; Levi's 2,000 h, CMO 'central', TikTok 'AI slop' / 'No, this is stop motion'; Prada BTS 2.8M, 2,300+ comments thanking for no AI; Dior thousands of comments demanding real artists"
+   },
+   {
+    "url": "https://www.fastcompany.com/91597464/how-apple-made-its-charming-claymation-mac-mini-ad",
+    "publisher": "Fast Company",
+    "date": "2026-08-28",
+    "claim": "Ad 16M YouTube in two days; BTS 188M Instagram"
+   },
+   {
+    "url": "https://www.glossy.co/fashion/fashion-briefing-as-ai-content-takes-over-brands-embrace-hand-drawn-animation-for-holiday/",
+    "publisher": "Glossy",
+    "date": "2026-11-05",
+    "claim": "Levi's ~2,000 h, Blinkink; Linda Orr: perceived effort as a heuristic for value"
+   },
+   {
+    "url": "https://www.marketingdive.com/news/levis-claymation-holiday-campaign-celebrates-handmade-craft-amid-ai-bloat/873496/",
+    "publisher": "Marketing Dive",
+    "date": "2026-11-03",
+    "claim": "Levi's 'Let's Get Fuzzy', no AI in filming"
+   },
+   {
+    "url": "https://www.avclub.com/christian-diors-night-in-color-animated-short-alleged-ai-use",
+    "publisher": "AV Club",
+    "date": "2026-11-07",
+    "claim": "Dior short: finger claims; Chomet denies generative AI, interpolation for repetitive part"
+   },
+   {
+    "url": "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/",
+    "publisher": "TIME",
+    "date": "2026-11-19",
+    "claim": "Cambridge word of the year 2026: human"
+   },
+   {
+    "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+    "publisher": "Creative Bloq",
+    "date": "2026-12-02",
+    "claim": "Oxford word of the year 2026: slopaganda"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Flip side of the 2026-12-01 Coca-Cola post (caption: 'Earlier this week: what got booed. Today: what got applauded.'). Dior is one hedged beat: accusation first, the film director's denial of generative AI last; caption says Dior has not confirmed AI use. Apple numbers labelled by platform, as of 16 Nov. Set is digitally built: say so in the caption. No generated 'hands at work', no brand art imitated.",
+  "storyboard_url": "https://claude.ai/artifact/XhG4iM8ULfFjgKdrcJJ3M7",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "عکس رسمی تبلیغ لیوایز «Let's Get Fuzzy» (یتیِ گِلی با ژاکت قرمز در کلبه؛ «Courtesy of Levi's»)",
+    "page_url": "https://www.marketingdive.com/news/levis-claymation-holiday-campaign-celebrates-handmade-craft-amid-ai-bloat/873496/",
+    "image_url": "https://imgproxy.divecdn.com/8wYhFInUaL6r2aXhIHrOUXbLLXd95todSwoqowcwmo0/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8yNl9IMl9CQi1Ib2wtRDNfT0ZfMTA0WWV0aVN0aWxsc18wMV9YMV8wMDA4X1JHQi5qcGc=.webp",
+    "frame": 6,
+    "note": "1200x675 is below 1080 on the short side; if a larger official still is available (Glossy's header image of the same campaign series, 6720px, probably Levi's — please check), use it"
+   },
+   {
+    "id": "T-b",
+    "description": "فریم تبلیغ گِلیِ مک‌مینیِ اپل «The Mighty Mac mini» (تصویر داخل مقاله)",
+    "page_url": "https://9to5mac.com/2026/08/25/apple-shares-behind-the-scenes-video-for-its-fun-new-mac-mini-ad/",
+    "image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/mac-mini-ad.jpg?quality=82&strip=all&w=1600",
+    "frame": 1
+   }
+  ]
+ }
+}

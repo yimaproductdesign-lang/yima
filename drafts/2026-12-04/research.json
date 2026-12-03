@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-04",
+ "scoring_rule": "README Topic selection (2026-11-11): trend 25, recognition 20, surprise 15, story 15, freshness 10, lesson 10, verifiability 5. All subjective scores are estimates.",
+ "note": "retrieved_at is approximate (evening run, 2026-12-03 Asia/Dubai).",
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "Handmade holiday ads + the making-of beats the ad (Apple, Levi's, Prada vs Dior)",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.fastcompany.com/91638642/meet-the-marketers-fighting-ai-suspicion-advertisings-new-secret-weapon",
+     "publisher": "Fast Company",
+     "date": "2026-11-16",
+     "claim": "BTS videos as anti-AI 'secret weapon'; Apple BTS 197M vs ad 32M YouTube; Levi's 2,000 h, CMO 'central', TikTok 'AI slop'/'No, this is stop motion'; Prada BTS 2.8M, 2,300+ comments; Dior criticism, thousands demand real artists"
+    },
+    {
+     "url": "https://www.fastcompany.com/91597464/how-apple-made-its-charming-claymation-mac-mini-ad",
+     "publisher": "Fast Company",
+     "date": "2026-08-28",
+     "claim": "Ad 16M YouTube in 2 days; BTS 188M Instagram; nine weeks"
+    },
+    {
+     "url": "https://www.glossy.co/fashion/fashion-briefing-as-ai-content-takes-over-brands-embrace-hand-drawn-animation-for-holiday/",
+     "publisher": "Glossy",
+     "date": "2026-11-05",
+     "claim": "Levi's ~2,000 h, Blinkink; Orr: perceived effort as heuristic for value"
+    },
+    {
+     "url": "https://www.marketingdive.com/news/levis-claymation-holiday-campaign-celebrates-handmade-craft-amid-ai-bloat/873496/",
+     "publisher": "Marketing Dive",
+     "date": "2026-11-03",
+     "claim": "Levi's 60 s claymation, 4 h filming per second, no AI in filming"
+    },
+    {
+     "url": "https://www.avclub.com/christian-diors-night-in-color-animated-short-alleged-ai-use",
+     "publisher": "AV Club",
+     "date": "2026-11-07",
+     "claim": "Dior short: six-finger claims; Chomet denies generative AI, interpolation for repetitive part; ~20 creatives, 7 months"
+    },
+    {
+     "url": "https://t2online.in/goodlife/fashion-beauty/dior-s-rihanna-led-christmas-animation-faces-ai-backlash--while-prada-s-hand-drawn-festive-campaign-wins-praise/2009088",
+     "publisher": "t2 Online",
+     "date": "2026-11-06",
+     "claim": "'five-and-a-half fingers'; Dior has not confirmed AI; speculation"
+    }
+   ],
+   "virality_evidence": "Covered by Fast Company, Glossy, Marketing Dive, AV Club, t2, Creative Bloq; Apple BTS 197M views (most-watched on @helloapple); thousands of Dior comments (FC)",
+   "scores": {
+    "trend": 21,
+    "recognition": 19,
+    "surprise": 14,
+    "story": 13,
+    "freshness": 7,
+    "lesson": 9,
+    "verifiability": 5
+   },
+   "lenses": {
+    "redteam": "Numbers single-sourced to Fast Company but consistent with Aug figures; platforms differ — must label; Dior hedge required",
+    "psychology": "Strong 'proof of human' truth; laugh in TikTok reply; making-of beating the ad is a share line",
+    "brand_fit": "Core marketing lesson for any business owner: show the making"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass: tension AI cheap vs visible effort; image: clay + hands",
+    "interesting": "pass: 'the making-of beat the ad' + 197M vs 32M",
+    "repeat": "caution: adjacent to 2026-12-01 Coca-Cola AI trucks; framed as flip side"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 88
+  },
+  {
+   "id": "C2",
+   "title": "Oxford word of the year 2026: 'slopaganda'",
+   "type": "breaking",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-02",
+     "claim": "Oxford WOTY slopaganda; usage +1300%; Gallup 49% negative on AI ads"
+    }
+   ],
+   "virality_evidence": "Dictionary WOTY widely covered (estimate)",
+   "scores": {
+    "trend": 20,
+    "recognition": 12,
+    "surprise": 10,
+    "story": 7,
+    "freshness": 10,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "gates": {
+    "brand_fit": "weak alone (not a brand)",
+    "story": "weak: no single brand",
+    "interesting": "Bland as topic; used as a layer in C1"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 70
+  },
+  {
+   "id": "C3",
+   "title": "Cambridge word of the year 'human' + Trader Joe's no app/self-checkout",
+   "type": "emerging",
+   "topic_type": 3,
+   "sources": [
+    {
+     "url": "https://www.inc.com/amy-zwagerman/cambridge-word-of-the-year-human-brand-strategy/91443746",
+     "publisher": "Inc.",
+     "date": "2026-11-30",
+     "claim": "Cambridge 'human'; Trader Joe's no app, self-checkout, loyalty; sales/sq ft ~2x"
+    },
+    {
+     "url": "https://time.com/article/2026/11/19/2026-words-of-the-year-dictionary-collins-cambridge-oxford-merriam/",
+     "publisher": "TIME",
+     "date": "2026-11-19",
+     "claim": "Cambridge announced 18 Nov"
+    }
+   ],
+   "virality_evidence": "WOTY coverage; Trader Joe's claim single-sourced",
+   "scores": {
+    "trend": 14,
+    "recognition": 15,
+    "surprise": 12,
+    "story": 10,
+    "freshness": 8,
+    "lesson": 9,
+    "verifiability": 3
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "medium",
+    "interesting": "Trader Joe's ratio unverified -> reject as main"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 71
+  },
+  {
+   "id": "C4",
+   "title": "ZeniMax renamed Bethesda Softworks; new retro logo animation kept",
+   "type": "breaking",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.purexbox.com/news/2026/12/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
+     "publisher": "Pure Xbox",
+     "date": "2026-12-01",
+     "claim": "Rename for 40th anniversary; fans divided"
+    }
+   ],
+   "virality_evidence": "Gaming press only (estimate: low)",
+   "scores": {
+    "trend": 12,
+    "recognition": 12,
+    "surprise": 8,
+    "story": 8,
+    "freshness": 10,
+    "lesson": 7,
+    "verifiability": 4
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "weak (mild reaction)",
+    "interesting": "Bland for non-gamers"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 61
+  },
+  {
+   "id": "C5",
+   "title": "Dior 'Night in Color' AI accusations",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.avclub.com/christian-diors-night-in-color-animated-short-alleged-ai-use",
+     "publisher": "AV Club",
+     "date": "2026-11-07",
+     "claim": "see C1"
+    }
+   ],
+   "virality_evidence": "AV Club, Fast Company, FashionUnited, Puck",
+   "scores": {
+    "trend": 18,
+    "recognition": 18,
+    "surprise": 11,
+    "story": 12,
+    "freshness": 6,
+    "lesson": 6,
+    "verifiability": 4
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass but legal risk; repeats AI-backlash angle of 12-01 -> merged into C1 as one hedged beat"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 75
+  },
+  {
+   "id": "C6",
+   "title": "Parker #SellMeThisPen anti-AI spec ads on a Times Square billboard",
+   "type": "evergreen",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/design/advertising/parker-only-went-and-made-those-viral-anti-ai-pen-billboards-real",
+     "publisher": "Creative Bloq",
+     "date": "2026-09-04",
+     "claim": "~350 submissions, 10 shortlisted shown in Times Square"
+    }
+   ],
+   "virality_evidence": "LinkedIn post thousands of likes; multiple outlets",
+   "scores": {
+    "trend": 12,
+    "recognition": 12,
+    "surprise": 12,
+    "story": 12,
+    "freshness": 3,
+    "lesson": 9,
+    "verifiability": 5
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass but three months old"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 65
+  },
+  {
+   "id": "C7",
+   "title": "Polaroid 'pro-human' anti-AI billboards",
+   "type": "evergreen",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/design/advertising/polaroids-new-anti-ai-billboard-is-an-important-reminder-to-touch-grass",
+     "publisher": "Creative Bloq",
+     "date": "2026-07-02",
+     "claim": "Coney Island etc. lines"
+    }
+   ],
+   "virality_evidence": "multiple outlets (summer)",
+   "scores": {
+    "trend": 10,
+    "recognition": 15,
+    "surprise": 9,
+    "story": 8,
+    "freshness": 2,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "gates": {
+    "interesting": "old"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 57
+  },
+  {
+   "id": "C8",
+   "title": "Converse pulls Karina ad after KKK/lynching imagery criticism",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.outlookindia.com/international/converse-pulls-karina-ad-after-backlash-over-kkk-lynching-imagery-in-sneaker-campaign",
+     "publisher": "Outlook India / AP",
+     "date": "2026-09-21",
+     "claim": "Converse apologised, removed image"
+    }
+   ],
+   "virality_evidence": "AP, CBC",
+   "scores": {
+    "trend": 14,
+    "recognition": 18,
+    "surprise": 8,
+    "story": 12,
+    "freshness": 2,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "sensitive imagery; reject"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 66
+  },
+  {
+   "id": "C9",
+   "title": "Quality Street: John Lewis ends Pick & Mix; Nestlé pauses paper tub",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.foodbible.com/news/uk-food/fans-devastated-quality-street-changes-john-lewis-169359-20261109",
+     "publisher": "FOODbible",
+     "date": "2026-11-09",
+     "claim": "8-year Pick & Mix ends; paper tub paused"
+    }
+   ],
+   "virality_evidence": "UK-only, low",
+   "scores": {
+    "trend": 8,
+    "recognition": 12,
+    "surprise": 6,
+    "story": 8,
+    "freshness": 5,
+    "lesson": 6,
+    "verifiability": 4
+   },
+   "gates": {
+    "interesting": "Bland internationally"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 49
+  },
+  {
+   "id": "C10",
+   "title": "Instagram new wordmark ('wedding invite')",
+   "type": "evergreen",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.buzzfeed.com/kelley_greene/instagram-new-logo-reactions",
+     "publisher": "BuzzFeed",
+     "date": "2026-08-13",
+     "claim": "New sans/cursive wordmark; mocked"
+    }
+   ],
+   "virality_evidence": "BuzzFeed compilation of reactions",
+   "scores": {
+    "trend": 10,
+    "recognition": 20,
+    "surprise": 8,
+    "story": 10,
+    "freshness": 1,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "gates": {
+    "interesting": "old"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 61
+  },
+  {
+   "id": "C11",
+   "title": "Sprout Social 2026 social media word of the year: 'lore'",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://sproutsocial.com/insights/press/lore-crowned-the-2026-social-media-word-of-the-year-according-to-sprout-social/",
+     "publisher": "Sprout Social (press release)",
+     "date": "2026 (not verified)",
+     "claim": "'Lore' social word of the year"
+    }
+   ],
+   "virality_evidence": "press release; not verified",
+   "scores": {
+    "trend": 8,
+    "recognition": 8,
+    "surprise": 8,
+    "story": 5,
+    "freshness": 6,
+    "lesson": 7,
+    "verifiability": 2
+   },
+   "gates": {
+    "interesting": "Bland; commercial source"
+   },
+   "retrieved_at": "2026-12-03T17:00:00Z",
+   "total": 44
+  }
+ ],
+ "rotation": "last 3 types: 1 (12-01), 2 (12-02), 3 (12-03); type 2 allowed",
+ "chosen": "C1",
+ "why": "Highest total; one-line idea ('the making-of beat the ad') with a concrete verifiable payload (197M vs 32M, 2,000 h); global brands; a human laugh; clear lesson. Repeat risk with 12-01 handled by framing as the flip side and cutting Dior to one hedged beat."
+}

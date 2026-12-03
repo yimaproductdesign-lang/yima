@@ -1,0 +1,192 @@
+<title>Show the Hands Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set strip with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:0;line-height:1.2;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .in{position:relative;width:1056px}.route img{display:block;width:1056px;height:448px;max-width:none}.route svg{position:absolute;inset:0}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot.dusk .bg{filter:saturate(.8) brightness(.8) sepia(.18)}
+.shot.night .bg{filter:brightness(.32) saturate(.6) hue-rotate(-10deg)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:56%;font-size:22px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.alibi{top:62%;font-size:13px;background:rgba(0,0,0,.65);border-radius:4px;padding:6px 4px}
+.shot .ov.alibi s{color:var(--amber);text-decoration-thickness:2px}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+.warn{border:1px dashed var(--amber);border-radius:6px;padding:8px 12px;font-size:13.5px;color:var(--mute);margin:10px 0 0}
+.shot .ov.card{top:58%;font-size:11px;letter-spacing:.12em;color:#bff3f0}
+.shot .sub{position:absolute;top:34%;inset-inline:7%;font:600 11px/1.5 var(--fa);color:#bfe3ea}
+.shot .cred{position:absolute;top:33%;inset-inline:7%;font:600 10.5px/1.4 var(--fa);color:#bfe3ea}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard · 2026-12-04 · the making-of beats the ad · 47 s · one take · red team: FIX → FIX (light), fixes applied</div>
+  <h1>دست‌ها را نشان بده<span>Show the hands</span></h1>
+  <p class="log">پربازدیدترین ویدئوی تاریخِ پیج helloapple@ تبلیغ نیست؛ پشت‌صحنه‌ی ساختنِ یک تبلیغ است. امسال که ساختنِ هر تصویر با هوش مصنوعی ارزان شد، برندهایی دیده شدند که دست‌ها را نشان دادند: لیوایز، اپل، پرادا. و دیور یک فصل جواب انگشت‌ها را داد.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · یک میز کار طولانیِ کارگاه انیمیشن دستی؛ بدون برش</span>
+    <span class="chip"><b>نور</b> · اتاق زغالی، نور لبه‌ی آبی‌سبز روی میز، یک نور گرم: چراغ مطالعه‌ی برنجی</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده (حدود ۱۰۵ کلمه)</span>
+  </div>
+</header>
+
+<h2>صحنه و مسیر دوربین</h2>
+<div class="route"><div class="in"><img src="set_strip.jpg" alt="One long handmade animation workbench, left to right: tripod camera and lit mini stage with a clay figure, open dictionary, small red knitted sweater and stopwatch under a cork pinboard, magnifier over a pencil hand sketch, light box with pencil sketches, empty bench under a warm brass lamp."><svg viewBox="0 0 1584 672" id="path"></svg></div></div>
+<p class="cap">از چپ به راست: A دوربین سه‌پایه و صحنه‌ی کوچکِ روشن با آدمک گِلی · B دیکشنریِ باز · C ژاکت قرمزِ بافتنیِ کوچک و کرنومتر · D تابلوی چوب‌پنبه با یادداشت‌ها (بالای C) · E ذره‌بین روی طرح مدادیِ یک دست · F لایت‌باکس با طرح‌های مدادی · G تکه‌ی خالیِ میز زیر چراغ گرم. خط آبی مسیر دوربین است و عددها قاب‌ها. حرکت‌ها: سُر به راست، بالا رفتن (tilt) روی همین تصویر، پیش‌روی و عقب‌کشیدن؛ بدون چرخش و بدون اتاق تازه.</p>
+<p class="warn">برای ساخت (مرحله‌ی ۲): بالا و پایین صحنه گسترش داده می‌شود (دیوار و کف) تا عقب‌کشیدنِ کامل در قاب عمودی پر شود؛ لایه‌های جدا با کیفیت بالا برای هر شیء؛ چهره‌ی آدمک گِلی پاک می‌شود؛ نیم‌انگشتِ اضافه را خودمان روی طرح دست می‌کشیم. هیچ عکس ساختگی از «دست‌هایی در حال کار» استفاده نمی‌شود.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–8 s</b>غافلگیری: پشت‌صحنه از خود تبلیغ بیشتر دیده شد</div>
+  <div><b>8–15 s</b>شناخت: ما ارزش را از زحمتِ دیدنی می‌سنجیم</div>
+  <div><b>15–24 s</b>خنده و گرما: «نه، این استاپ‌موشن است.»</div>
+  <div><b>24–35 s</b>بدگمانی و آسودگی: انگشت‌های دیور، مدادهای پرادا</div>
+  <div><b>35–47 s</b>نوبت برند شما</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>R1</th><th>R2</th><th>after fixes</th></tr>
+      <tr><td>Hook</td><td>6</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>5</td><td>7</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>5</td><td>7</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>8</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>6</td><td>7</td><td class="up">7</td></tr>
+      <tr><td>Continuity</td><td>5</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Accuracy</td><td>5</td><td>7</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td>FIX (light)</td><td class="up">—</td></tr></table>
+    <p class="cap">ردتیم در دور دوم گفت «با این اصلاح‌ها پاس است» و دقت را «۹ پس از اصلاح‌های ۱ تا ۴» داد. اصلاح‌ها اعمال شد. دور سوم بازبینی نشد.</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب: به‌جای مقایسه‌ی بی‌برچسبِ ۳۲ و ۱۹۷ میلیون (یوتیوب در برابر اینستاگرام)، «پربازدیدترین ویدئوی تاریخ پیج helloapple@» و زیرش عددها با نام پلتفرم.</li>
+      <li>قاب ۲ «چرا»ی واقعی گرفت: ارزش را از زحمتِ دیدنی می‌سنجیم (لیندا اور، Glossy)، با ذکر منبع روی قاب.</li>
+      <li>دیور (ریسک حقوقی): یک قاب، اول ادعای بیننده‌ها و آخر انکارِ کارگردانِ فیلم با واژه‌ی دقیق «هوش مصنوعیِ مولد». در کپشن: دیور استفاده از هوش مصنوعی را تأیید نکرده.</li>
+      <li>عکس ساختگیِ «دست‌های در حال کار» حذف شد (ویدئو درباره‌ی کار دستی نباید خودش «بنجل هوش مصنوعی» باشد)؛ کپشن می‌گوید صحنه دیجیتال ساخته شده.</li>
+      <li>لیوایز «حدودِ» ۲۰۰۰ ساعت؛ واژه‌ی «کریسمس» که در منبع نبود حذف شد. پرادا: «از روز اول» بی‌منبع بود، حذف شد.</li>
+      <li>حرکت‌ها با جای واقعی اشیا جور شد: از کتاب به ژاکت بالا می‌رویم، از ذره‌بین «رد» نمی‌شویم، عقب‌کشیدن کامل فقط با گسترش عمودی صحنه.</li>
+      <li>خطر تکرار با پست کوکاکولا (۱ دسامبر): این ریل روی دیگرِ همان سکه است و کپشن می‌گوید «اوایل همین هفته: چیزی که هو شد. امروز: چیزی که تشویق شد.»</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>پیشنهاد عکسِ دستِ خودت در قاب آخر را نگذاشتم؛ درخواست تصویر فقط از صفحه‌ی مقاله یا برند است. اگر خواستی، بگو.</li>
+      <li>جمله‌ی پایانی ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>اپل، «The Mighty Mac mini»: پشت‌صحنه ۱۹۷ میلیون بازدید در اینستاگرام، تبلیغ ۳۲ میلیون در یوتیوب، پربازدیدترین ویدئوی helloapple@؛ لیوایز ۲۰۰۰ ساعت، «محوری»، کامنت تیک‌تاک؛ پرادا ۲٫۸ میلیون و بیش از ۲۳۰۰ کامنت؛ دیور و هزاران کامنت: Fast Company، ۱۶ نوامبر</li>
+      <li>اپل: ۱۶ میلیون در دو روز، پشت‌صحنه ۱۸۸ میلیون: Fast Company، ۲۸ اوت</li>
+      <li>لیوایز حدود ۲۰۰۰ ساعت، Blinkink؛ لیندا اور دربارهٔ زحمتِ دیدنی: Glossy، ۵ نوامبر. «بدون هوش مصنوعی در فیلم‌برداری»: Marketing Dive، ۳ نوامبر</li>
+      <li>دیور، سیلون شومه: ادعای شش انگشت، انکار هوش مصنوعی مولد، درون‌یابی خودکار: AV Club، ۷ نوامبر؛ «پنج‌ونیم انگشت»، تأییدنشده: t2 Online، ۶ نوامبر</li>
+      <li>واژه‌ی سال کمبریج «human» (۱۸ نوامبر): TIME، ۱۹ نوامبر. واژه‌ی سال آکسفورد «slopaganda»: Creative Bloq، ۲ دسامبر</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>بدون لوگو، محصول، شخصیت یا فریمِ اپل، لیوایز، دیور و پرادا ساخته‌ی هوش مصنوعی؛ یتیِ لیوایز و شخصیت مک‌مینی هرگز تقلید نمی‌شوند. نام برندها فقط به‌صورت متن.</li>
+      <li>عکس‌های واقعی که بفرستی (T-a، T-b) فقط کوچک و قاب‌دار داخل صحنه، با ذکر منبع.</li>
+      <li>کامنت‌ها بی‌نام، بدون آیدی و عکس پروفایل. بدون آدم و چهره.</li>
+      <li>نام هیچ کشور یا شهری از منطقه‌ی ما در متن نمی‌آید.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–4",cx:300,cy:350,z:1.7,sub:'<div class="sub">پشت‌صحنه: ۱۹۷ میلیون (اینستاگرام) · تبلیغ: ۳۲ میلیون (یوتیوب)</div>',fa:"پربازدیدترین ویدئوی تاریخِ پیج helloapple@ <em>تبلیغ نیست</em>.<br>پشت‌صحنه‌ی ساختنِ یک تبلیغ است.",en:"The most-watched video ever on @helloapple isn't an ad. It's the making-of. (sub: Making-of: 197M (Instagram) · Ad: 32M (YouTube), held to 6 s)",cam:"نمای متوسط روی صحنه‌ی کوچک؛ دست آدمک گِلی یک فریم تکان می‌خورد؛ عقب‌کشیدن آرام از همان اول.",snd:"کلیک شاتر، صدای اتاق",tag:"Apple · Fast Company, 16 Nov"},
+ {t:"4–8",cx:250,cy:360,z:1.0,sub:'<div class="cred">— لیندا اور، به نقل از Glossy</div>',fa:"چرا؟ ما ارزشِ هر چیز را<br>از <em>زحمتی که می‌بینیم</em> می‌سنجیم.",en:"Why? We judge value by the effort we can see. — Linda Orr, via Glossy",cam:"عقب‌کشیدن از کنار دوربین سه‌پایه و سُر به راست؛ سیم اسکلت از لای گِل پیداست.",snd:"پد موسیقی وارد می‌شود",tag:""},
+ {t:"8–12",cx:610,cy:470,z:1.5,fa:"واژه‌ی سالِ کمبریج: <em>«انسان»</em>.<br>آکسفورد: «اسلاپاگاندا»؛ پروپاگاندای بنجلِ هوش مصنوعی.",en:"Cambridge's word of the year: human. Oxford's: slopaganda.",cam:"سُر به راست و پایین روی کتاب باز؛ «انسان» روی صفحه‌ی چپ، «اسلاپاگاندا» روی صفحه‌ی راست (تایپ خودمان).",snd:"ورق، کلیک",tag:"Cambridge · Oxford"},
+ {t:"12–15.5",cx:620,cy:370,z:1.6,fa:"یک دقیقه تبلیغِ لیوایز:<br>حدودِ <em>۲۰۰۰ ساعت</em> کارِ دستی.",en:"Levi's: one minute of film. About 2,000 hours by hand.",cam:"بالا رفتن از صفحه‌ی کتاب تا ژاکت روی چوب‌لباسی؛ عقربه‌ی کرنومتر پله‌پله می‌چرخد.",snd:"تیک‌تاک تند می‌شود",tag:"Levi's · Glossy"},
+ {t:"15.5–20.5",cx:650,cy:190,z:2.0,fa:"یکی در تیک‌تاک نوشت: «آشغالِ هوش مصنوعی.»<br>یکی جواب داد: <em>«نه، این استاپ‌موشن است.»</em>",en:"On TikTok, someone wrote: “AI slop.” Someone replied: “No, this is stop motion.”",cam:"بالا رفتن تا تابلوی چوب‌پنبه و پیش‌روی روی دو یادداشت دست‌نویس.",snd:"موسیقی برای خنده پایین می‌آید، صدای سنجاق",tag:"Fast Company"},
+ {t:"20.5–24.5",cx:650,cy:190,z:1.3,fa:"لیوایز پشت‌صحنه را هم منتشر کرد.<br>مدیر ارشد بازاریابی‌اش این بخش را <em>«محوری»</em> می‌داند.",en:"Levi's posted the making-of too. Its CMO calls it “central.”",cam:"عقب‌کشیدن روی همان تابلو؛ روی یادداشت‌ها نوشته می‌شود «۱ دقیقه»، «≈۲۰۰۰ ساعت»، «پشت‌صحنه»؛ عکس T-a (اگر برسد) کوچک و قاب‌دار.",snd:"کلیک",tag:"Levi's · Fast Company"},
+ {t:"24.5–30",cx:890,cy:360,z:1.9,fa:"بیننده‌ها <em>انگشت‌ها را شمردند</em>.<br>کارگردانِ فیلمِ دیور می‌گوید هوش مصنوعیِ مولد طرح‌ها را نکشیده.",en:"Viewers counted the fingers. The film's director says generative AI didn't draw it.",cam:"پایین آمدن و سُر به راست تا ذره‌بین؛ مکث روی طرح دستی که زیر شیشه انگار نیم‌انگشت اضافه دارد (طرح خودمان).",snd:"یک نت بم",tag:"Dior · AV Club, t2"},
+ {t:"30–34.5",cx:1125,cy:340,z:1.6,fa:"پرادا مداد و کاغذش را نشان داد. بیش از ۲۳۰۰ کامنت؛<br>خیلی‌ها <em>تشکر کردند</em> که سراغ هوش مصنوعی نرفته.",en:"Prada showed its pencils. 2,300+ comments. Many thanked it for skipping AI.",cam:"سُر به راست روی لبه‌ی میز تا لایت‌باکس؛ طرح‌ها مثل فلیپ‌بوک ورق می‌خورند.",snd:"خش‌خش مداد",tag:"Prada · Fast Company"},
+ {t:"34.5–38.5",cx:792,cy:336,z:0,fa:"ساختن <em>ارزان</em> شد.<br>دیدنِ ساختن، نه.",en:"Making got cheap. Watching it being made didn't.",cam:"عقب‌کشیدن بلند: کل میز در قاب عمودی (صحنه‌ی گسترش‌یافته)؛ صحنه‌ی کوچک چپ هنوز روشن، چراغ راست.",snd:"پد کامل باز می‌شود",tag:""},
+ {t:"38.5–43.5",cx:1400,cy:450,z:1.5,fa:"مشتری‌هایتان کدام بخش از ساختنِ <em>برندتان</em> را<br>هنوز ندیده‌اند؟",en:"What part of how your brand gets made have your customers never seen?",cam:"پیش‌روی آرام به میز خالی زیر چراغ گرم؛ یک تکه گِلِ خام (همان گِلِ قاب اول) پله‌پله روی میز می‌نشیند.",snd:"پد نازک می‌شود",tag:""},
+ {t:"43.5–47",cx:1400,cy:440,z:1.25,ov:'<div class="ov logo" style="top:74%">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"مکث؛ گِل خام زیر نور گرم (جوابِ دست گِلیِ قاب اول)؛ لوگو کوچک پایین.",snd:"نت گرم آخر، آخرین کلیک",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.sub||''}${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.z?b.cy:336]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="12 9" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]+(i===5?18:0)+(i===10?22:0)}" cy="${p[1]+(i===10?14:0)}" r="17" fill="#e3a857"/><text x="${p[0]+(i===5?18:0)+(i===10?22:0)}" y="${p[1]+(i===10?14:0)+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="18" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>
