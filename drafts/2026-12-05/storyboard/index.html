@@ -1,0 +1,194 @@
+<title>Blood Not Money</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The route (all real images in camera order) is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(30px,5vw,48px);font-weight:800;margin:0;line-height:1.2;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;height:240px;aspect-ratio:1584/672}
+.route img{display:block;height:100%;width:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.shot .t .s2{display:block;margin-top:6px}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot.dusk .bg{filter:saturate(.8) brightness(.8) sepia(.18)}
+.shot.night .bg{filter:brightness(.32) saturate(.6) hue-rotate(-10deg)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:56%;font-size:22px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.alibi{top:62%;font-size:13px;background:rgba(0,0,0,.65);border-radius:4px;padding:6px 4px}
+.shot .ov.alibi s{color:var(--amber);text-decoration-thickness:2px}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · The Ordinary + REI · 48 s · one take · red team: FIX → FIX (light), fixes applied</div>
+  <h1>خون، نه پول<span>Blood, not money</span></h1>
+  <p class="log">پرفروش‌ترین روز سال، دی‌اوردینری فروشگاه آنلاینش را بست، مغازه‌های خودش هیچ نفروختند و دو تا از آن‌ها محل اهدای خون شدند. آر‌ای‌آی همه‌ی فروشگاه‌هایش را بست و به ۱۲ هزار کارمندش مرخصی با حقوق داد. بستن، خودش پیام بود.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · یک خیابان مینیاتوری شب جمعه‌ی سیاه، از چپ به راست؛ بی‌برش</span>
+    <span class="chip"><b>تنش</b> · روزی که همه داد می‌زنند «حراج»، بلندترین صدا مال برندی بود که چیزی نفروخت</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده · حال‌وهوا: reflective</span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: loud sale windows with red tags and bags, a calm white skincare shop with a donation chair and a blood bag under a warm lamp, an outdoor shop with its shutter down and boot prints into an alley with a dawn mountain, an empty window with one teal light."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکز هر قاب. شروع روی کیسه‌ی خون (۱)، یک پرش کوتاه به چپ سمت ویترین‌های شلوغ (۲)، بعد فقط به راست: مغازه‌ی آرام، کوچه‌ی کوه، پنجره‌ی خالی، و در آخر عقب‌کشیدن روی کل خیابان. ضلع کوچک تصویر ۶۷۲ پیکسل است؛ در ساخت، قاب ۱ و ۹ لایه‌ی جدا با وضوح بالا می‌گیرند و بالا و پایین صحنه برای قاب آخر گسترش داده می‌شود.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–5 s</b>شوک: برند زیبایی خون می‌خواهد؟ و همه‌ی دیگران: حراج</div>
+  <div><b>5–20 s</b>غافلگیری: هیچ فروشی، سال هفتم؛ مغازه شد محل اهدای خون</div>
+  <div><b>20–29 s</b>حقیقت آدمی و لبخند: کمبود خون در تعطیلات؛ تخفیف فقط رفت به آوریل</div>
+  <div><b>29–39 s</b>الگو: فروشگاه کوه، آدم‌ها را می‌فرستد بیرون</div>
+  <div><b>39–48 s</b>چرخش به شما: برندتان چه چیزی را نمی‌فروشد؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Information</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>5</td><td class="up">5 → 8*</td></tr>
+      <tr><td>Accuracy</td><td>5</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">FIX (light)</td></tr></table>
+    <p class="cap">* پیوستگی در دور دوم فقط به خاطر وضوح تصویر صحنه ۵ ماند؛ ردتیم گفت با لایه‌های نزدیک و گسترش صحنه به ۸ می‌رسد. هر دو اصلاح در یادداشت ساخت ثبت شد.</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب: «پول نخواست؛ خون خواست» زیاده‌گویی بود (هنوز می‌فروشد و خون را سازمان‌های انتقال خون گرفتند) ← «به‌جای پول، خون خواست».</li>
+      <li>«سایتش را بست» ← «فروشگاه آنلاینش را بست»؛ «مغازه‌هایش» ← «مغازه‌های خودش».</li>
+      <li>«چرا جواب داد» حذف شد: هیچ‌کدام عدد فروش منتشر نکردند. به‌جایش «چرا خون؟ در تعطیلات اهدا کم می‌شود؛ نیاز، نه.»</li>
+      <li>«سال هفتم پیاپی» اضافه شد تا جواب «فقط یک شوی تبلیغاتی است» را بدهد.</li>
+      <li>آر‌ای‌آی: «پول می‌دهد که بروند بیرون» ← «مرخصی با حقوق»؛ «نفروختن» ← «بستن» (سفارش آنلاین را می‌گرفت).</li>
+      <li>دوربین: خروج از پنجره‌ی بغل (برش پنهان) ← عقب‌آمدن از در مغازه؛ کوه فقط ته کوچه دیده می‌شود، وارد نمی‌شویم.</li>
+      <li>کیسه‌ی خون بسته و پر؛ بی‌سوزن، بی‌دست، بی‌چهره؛ بی‌دعوت به اهدا.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>ردتیم برای قاب ۹ «#OptOutside» را پیشنهاد داد؛ جمله‌ی «فروشگاه کوه، آدم‌ها را می‌فرستد بیرون» را نگه داشتم چون روح دارد و همان واقعیت است.</li>
+      <li>«بستن، خودش پیام بود» برداشت من است، نه ادعای موفقیت فروش.</li>
+      <li>جمله‌ی پایانی ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>بسته‌شدن فروشگاه آنلاین و بدون‌تراکنش بودن مغازه‌ها در ۲۷ نوامبر؛ نیویورک و تورنتو با New York Blood Center و Canadian Blood Services؛ لندن و کپنهاگ تست گروه خون: Ouispeakfashion، ۲۱ نوامبر</li>
+      <li>سال هفتم پیاپی، تخفیف ۲۳٪ «Slowvember» منتقل‌شده به آوریل: Inc.، ۲۶ نوامبر؛ nss g-club</li>
+      <li>شعار «Not Everything We Need Is For Sale»، کاهش اهدای خون در تعطیلات (به گفته‌ی برند)، تعهد ۱۲۵ هزار دلاری: Beautyhub؛ nss g-club</li>
+      <li>آر‌ای‌آی، #OptOutside از ۲۰۱۵، تعطیلی همه‌ی فروشگاه‌ها، ۱۲ هزار کارمند با مرخصی با حقوق، سفارش آنلاین فردا پردازش می‌شود: بیانیه‌ی REI، PR Newswire، ۲ نوامبر</li>
+      <li>عدد فروش منتشر نشده: Forbes، ۲۷ نوامبر</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ لوگوی واقعی؛ بطری‌ها ساده و بی‌برچسب؛ نام برندها فقط به‌صورت متن.</li>
+      <li>کیسه‌ی خون بسته و پر؛ بدون سوزن، بازو، پرستار یا چهره؛ بدون دعوت به اهدا.</li>
+      <li>لوگوی آخر فقط لوگوی تو، هیچ‌وقت کنار نشان دی‌اوردینری یا آر‌ای‌آی.</li>
+      <li>صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image)؛ در کپشن گفته می‌شود.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–3",i:'s',cx:878,cy:398,z:2.4,fa:"جمعه‌ی سیاه. یک برند زیبایی<br>به‌جای پول، <em>خون</em> خواست.",en:"Black Friday. A beauty brand asked for blood, not money.",cam:"نمای خیلی نزدیک کیسه‌ی خونِ بسته زیر چراغ گرم، از فریم اول آرام عقب می‌آید؛ «خون» بزرگ از فریم اول.",snd:"چکه + نبض آرام",tag:""},
+ {t:"3–5.5",i:'s',cx:300,cy:330,z:1.0,fa:"همه‌ی ویترین‌های دیگر یک کلمه داد می‌زنند: <em>حراج</em>.",en:"Every other window shouts one word: sale.",cam:"عقب‌آمدن تا خط خیابان و حرکت سریع به چپ؛ یک برچسب قرمز در ۴٫۵ ثانیه می‌افتد.",snd:"شلوغی، بوق صندوق",tag:""},
+ {t:"5.5–11",i:'s',cx:720,cy:395,z:1.35,fa:"هفتمین سالِ پیاپی: دی‌اوردینری فروشگاهِ آنلاینش را بست.<span class=\"s2\">مغازه‌های خودش کل روز <em>هیچ</em> نفروختند.</span>",en:"Seventh year running, The Ordinary closed its online store. Its own shops took no payments.",cam:"دوربین برچسب افتاده را به راست دنبال می‌کند تا جلوی مغازه‌ی سفید؛ صندوق خاموش.",snd:"شلوغی پشت شیشه خفه می‌شود",tag:"Inc. · Ouispeakfashion"},
+ {t:"11–16",i:'s',cx:830,cy:425,z:1.7,fa:"در نیویورک و تورنتو، مغازه‌هایش شدند <em>محل اهدای خون</em>.",en:"In New York and Toronto, its stores became blood donation sites.",cam:"نزدیک‌شدن به صندلی و کیسه‌ی پر؛ بی‌سوزن، بی‌آدم.",snd:"نبض",tag:"New York · Toronto"},
+ {t:"16–20",i:'s',cx:870,cy:280,z:1.9,fa:"شعارِ کمپین:<br>«هر چیزی که لازم داریم، <em>فروشی نیست</em>.»",en:"The campaign line: “Not everything we need is for sale.”",cam:"مکث و لغزش کوچک به راست روی دیوار سفید بالای چراغ؛ متن از ۱۶٫۳ ثانیه.",snd:"نبض",tag:"The Ordinary"},
+ {t:"20–25",i:'s',cx:700,cy:290,z:1.8,fa:"چرا خون؟ به گفته‌ی خودِ برند، در تعطیلات اهدای خون <em>کم می‌شود</em>؛ نیاز، نه.",en:"Why blood? The brand says donations drop over the holidays. The need doesn't.",cam:"حرکت جانبی به راست روی قفسه‌ی بالا، به‌سوی کارت خالی ته قفسه.",snd:"نبض، تیک نرم",tag:"brand-cited"},
+ {t:"25–29",i:'s',cx:888,cy:318,z:2.6,ov:'<div class="ov tick">NOV → APR</div>',fa:"تخفیفِ ۲۳ درصدی‌اش هم حذف نشد.<br>فقط رفت به <em>آوریل</em>.",en:"Even its 23% discount survived. It just moved to April.",cam:"کارت تقویم از نوامبر به آوریل ورق می‌خورد؛ بعد عقب‌آمدن مستقیم از جلوی مغازه تا خط خیابان.",snd:"ورق، مکث خنده",tag:"Inc."},
+ {t:"29–35",i:'s',cx:1060,cy:400,z:1.05,fa:"آر‌ای‌آی، فروشگاهِ کوهنوردی: از ۲۰۱۵ هر جمعه‌ی سیاه تعطیل.<span class=\"s2\">۱۲ هزار کارمند: <em>مرخصی با حقوق</em>.</span>",en:"REI, the outdoor chain, has shut its stores every Black Friday since 2015. 12,000 staff get a paid day off.",cam:"حرکت به راست تا کرکره‌ی پایین؛ ردپاها از پیاده‌رو به کوچه می‌روند.",snd:"باد، شن",tag:"REI · PR Newswire"},
+ {t:"35–39",i:'s',cx:1140,cy:330,z:1.9,fa:"فروشگاهِ کوهنوردی، روزِ خرید،<br>آدم‌ها را <em>می‌فرستد بیرون</em>.",en:"An outdoor store, sending people outdoors.",cam:"هل ملایم (حداکثر ۲ برابر) تا دهانه‌ی کوچه و کوهِ سپیده‌دم؛ وارد نمی‌شویم؛ عقب تا خط خیابان.",snd:"باد آرام می‌شود",tag:""},
+ {t:"39–45",i:'s',cx:1360,cy:380,z:1.05,fa:"بستن، خودش پیام بود.<span class=\"s2\">روزِ حراج، برندِ شما چه چیزی را <em>نمی‌فروشد</em>؟</span>",en:"Closing was the message. On sale day, what would your brand refuse to sell?",cam:"حرکت به راست و نزدیک‌شدن آرام به پنجره‌ی خالی با نور teal.",snd:"فقط نبض",tag:""},
+ {t:"45–48",i:'s',cx:900,cy:336,z:0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن بلند با کمی بالا رفتن؛ تنها نور گرم خیابان همان مغازه است.",snd:"ضربه‌ی نرم، سکوت",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot ${b.cls||''}"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG[b.i],W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W*2.6/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>

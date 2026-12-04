@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-05",
+ "T": {
+  "topic_fa": "جمعه‌ی سیاه، دی‌اوردینری برای هفتمین سال پیاپی فروشگاه آنلاینش را بست، مغازه‌های خودش هیچ نفروختند و دو مغازه‌اش در نیویورک و تورنتو محل اهدای خون شدند؛ آر‌ای‌آی هم همه‌ی فروشگاه‌هایش را بست و به ۱۲ هزار کارمندش مرخصی با حقوق داد",
+  "topic_en": "On Black Friday The Ordinary closed its online store for the seventh year running, its own shops took no payments, and its New York and Toronto stores became blood donation sites; REI shut every store and gave 12,000 staff a paid day off",
+  "topic_type": 2,
+  "pillar": "positioning_by_refusal",
+  "central_tension_fa": "روزی که همه داد می‌زنند «حراج»، بلندترین پیام مال برندهایی بود که چیزی نفروختند.",
+  "central_tension_en": "On the day everyone shouts 'sale', the clearest message came from the brands that refused to sell.",
+  "working_hook_fa": "جمعه‌ی سیاه. یک برند زیبایی به‌جای پول، خون خواست.",
+  "working_hook_en": "Black Friday. A beauty brand asked for blood, not money.",
+  "one_line_simple_fa": "بستن، خودش پیام بود.",
+  "one_line_simple_en": "Closing was the message.",
+  "key_sources": [
+   {
+    "url": "https://ouispeakfashion.com/the-ordinary-black-friday-blood-drive-2026/",
+    "publisher": "Ouispeakfashion",
+    "date": "2026-11-21",
+    "claim": "Online store closed 27 Nov; own stores transaction-free; NY/Toronto blood drives with NYBC and Canadian Blood Services; London/Copenhagen blood-type tests; official images 'Courtesy of The Ordinary'"
+   },
+   {
+    "url": "https://www.inc.com/liyana-illyas/ordinary-closing-stores-black-friday-what-it-wants-is-not-money/91443237",
+    "publisher": "Inc.",
+    "date": "2026-11-26",
+    "claim": "7th consecutive year; Slowvember 23% moved to April; $125,000"
+   },
+   {
+    "url": "https://www.nssgclub.com/en/beauty/47862/this-black-friday-the-ordinary-doesn-t-want-your-money-it-wants-your-blood",
+    "publisher": "nss g-club",
+    "date": "2026-11-27",
+    "claim": "'Not Everything We Need Is For Sale'; holiday donation drop (brand-cited); Amy Bi quote"
+   },
+   {
+    "url": "https://www.beautyhubmagazine.com/the-ordinary-blood-drive-turns-black-friday-into-a-gift-of-life/",
+    "publisher": "Beautyhub",
+    "date": "2026-11",
+    "claim": "Amy Bi: blood essential 'in a way nothing on our shelves will ever be'"
+   },
+   {
+    "url": "https://www.morningstar.com/news/pr-newswire/20261102sf87104/rei-co-op-continues-to-opt-outside-on-black-friday",
+    "publisher": "REI via PR Newswire",
+    "date": "2026-11-02",
+    "claim": "#OptOutside since 2015; all stores, DCs, HQ closed; 12,000 employees paid day off; online orders processed next day"
+   },
+   {
+    "url": "https://www.forbes.com/sites/eshachhabra/2026/11/27/why-some-businesses-are-saying-no-to-black-friday-and-its-working/",
+    "publisher": "Forbes",
+    "date": "2026-11-27",
+    "claim": "Opt-out brands; no sales figures disclosed"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Never say it 'worked': no sales figures were disclosed (Forbes). 'Closing was the message' is labelled as my reading. The Ordinary closed its ONLINE STORE; only its OWN shops took no payments; blood was collected by partner blood services (NYBC, Canadian Blood Services); REI = paid day off, online orders still accepted. Sealed blood bag only, no needle/arm/face, no call to donate. Set is AI-generated: say so in the caption. Owner's logo never beside The Ordinary/REI marks.",
+  "storyboard_url": "https://claude.ai/artifact/DVJMhJuBZvz5Sw9sEvkpLq",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "تصویر رسمی کمپین «The Ordinary Blood Drive» (عکس اصلی مقاله، «Courtesy of The Ordinary»)",
+    "page_url": "https://ouispeakfashion.com/the-ordinary-black-friday-blood-drive-2026/",
+    "image_url": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/the-ordinary-blood-drive.jpg?resize=1920%2C1080&ssl=1",
+    "frame": 4
+   },
+   {
+    "id": "T-b",
+    "description": "تصویر کلیدی رسمی همان کمپین (عکس دوم مقاله، «Courtesy of The Ordinary»)",
+    "page_url": "https://ouispeakfashion.com/the-ordinary-black-friday-blood-drive-2026/",
+    "image_url": "https://i0.wp.com/ouispeakfashion.com/wp-content/uploads/2026/11/the-ordinary-blood-drive-2.jpg?resize=1800%2C1440&ssl=1",
+    "frame": 5
+   }
+  ]
+ }
+}

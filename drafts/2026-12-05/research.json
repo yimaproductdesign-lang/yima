@@ -1,0 +1,421 @@
+{
+ "date": "2026-12-05",
+ "scoring_rule": "README Topic selection (2026-11-11): trend 25, recognition 20, surprise 15, story 15, freshness 10, lesson 10, verifiability 5. All subjective scores are estimates.",
+ "note": "retrieved_at approximate. 'Viral' is never claimed without evidence; C1 virality = breadth of coverage, social metrics not found.",
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "The Ordinary closes on Black Friday (7th year) and turns NY/Toronto stores into blood donation sites; REI shuts all stores, 12,000 staff paid day off",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://ouispeakfashion.com/the-ordinary-black-friday-blood-drive-2026/",
+     "publisher": "Ouispeakfashion",
+     "date": "2026-11-21",
+     "claim": "Online store closed 27 Nov; own stores transaction-free; NY/Toronto blood drives with NYBC and Canadian Blood Services; London/Copenhagen blood-type tests; official images 'Courtesy of The Ordinary'",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.inc.com/liyana-illyas/ordinary-closing-stores-black-friday-what-it-wants-is-not-money/91443237",
+     "publisher": "Inc.",
+     "date": "2026-11-26",
+     "claim": "7th consecutive year; Slowvember 23% moved to April; $125,000",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.nssgclub.com/en/beauty/47862/this-black-friday-the-ordinary-doesn-t-want-your-money-it-wants-your-blood",
+     "publisher": "nss g-club",
+     "date": "2026-11-27",
+     "claim": "'Not Everything We Need Is For Sale'; holiday donation drop (brand-cited); Amy Bi quote",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.beautyhubmagazine.com/the-ordinary-blood-drive-turns-black-friday-into-a-gift-of-life/",
+     "publisher": "Beautyhub",
+     "date": "2026-11",
+     "claim": "Amy Bi: blood essential 'in a way nothing on our shelves will ever be'",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.morningstar.com/news/pr-newswire/20261102sf87104/rei-co-op-continues-to-opt-outside-on-black-friday",
+     "publisher": "REI via PR Newswire",
+     "date": "2026-11-02",
+     "claim": "#OptOutside since 2015; all stores, DCs, HQ closed; 12,000 employees paid day off; online orders processed next day",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.forbes.com/sites/eshachhabra/2026/11/27/why-some-businesses-are-saying-no-to-black-friday-and-its-working/",
+     "publisher": "Forbes",
+     "date": "2026-11-27",
+     "claim": "Opt-out brands; no sales figures disclosed",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Covered by 8+ outlets (Inc., Forbes, nss g-club, Ouispeakfashion, Beautyhub, Wisevoter, Ads With Benefits, Famous Campaigns). Social metrics not found: virality is 'covered widely', not 'viral' (unverified).",
+   "scores": {
+    "trend": 18,
+    "recognition": 17,
+    "surprise": 14,
+    "story": 14,
+    "freshness": 8,
+    "lesson": 10,
+    "verifiability": 5
+   },
+   "total": 86,
+   "lenses": {
+    "red_team": "All core claims in 3+ sources; 'seventh year' rests on press count (start year not independently checked); no sales data so never claim it worked.",
+    "audience": "Paradox (beauty brand + blood) is instantly legible in FA and EN; Black Friday known in both markets; The Ordinary widely known to Persian-speaking skincare buyers.",
+    "brand_fit": "Pure brand strategy: refusing the category's biggest ritual as proof of positioning; direct question for any owner."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass: tension sale-day vs refuse-to-sell; image = blood bag in a shop with dark tills",
+    "interesting": "pass: 'On Black Friday a beauty brand asked for blood, not money' (simple) + 7th year, April discount, holiday blood drop (payload)",
+    "repeat_7d": "pass (no Black Friday / The Ordinary / REI in last 7 days)"
+   },
+   "decision": "CHOSEN"
+  },
+  {
+   "id": "C2",
+   "title": "Woolworths 'free' Fissler container promo: shortages, ex-ACCC chair says could verge on bait advertising",
+   "type": "breaking",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://abc.net.au/news/2026-12-04/bait-advertising-concerns-woolworths-container-giveaway/107450752",
+     "publisher": "ABC News (Australia)",
+     "date": "2026-12-04",
+     "claim": "Shortages; Fels 'bait advertising'; 1.5M redeemed",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One national outlet; customer complaints quoted",
+   "scores": {
+    "trend": 12,
+    "recognition": 8,
+    "surprise": 8,
+    "story": 11,
+    "freshness": 10,
+    "lesson": 9,
+    "verifiability": 5
+   },
+   "total": 63,
+   "lenses": {
+    "audience": "Regional brand, unknown to Persian audience"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "weak for international audience"
+   },
+   "decision": "rejected: recognition"
+  },
+  {
+   "id": "C3",
+   "title": "Bethesda keeps nostalgic new logo animation ('we're keeping the new logo')",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://purexbox.com/news/2026/12/were-keeping-the-new-logo-bethesda-confirms-nostalgic-logo-animation-is-here-to-stay",
+     "publisher": "Pure Xbox",
+     "date": "2026-12-01",
+     "claim": "Confirmed 30 Nov; Daggerfall-era look",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.creativebloq.com/news/bethesdas-drool-worthy-logo-animation-wins-the-heart-of-retro-gamers",
+     "publisher": "Creative Bloq",
+     "date": "2026-11/12",
+     "claim": "Retro gamers like it",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Gaming press only; mixed comments",
+   "scores": {
+    "trend": 12,
+    "recognition": 12,
+    "surprise": 8,
+    "story": 7,
+    "freshness": 10,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "total": 60,
+   "lenses": {
+    "audience": "Niche (gamers); thin tension"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "fail: no conflict",
+    "interesting": "bland"
+   },
+   "decision": "rejected: story gate"
+  },
+  {
+   "id": "C4",
+   "title": "Royal Mail festive campaign built on its 1970s logo typography",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/royal-mail-pays-homage-to-70s-logo-in-cheeky-festive-campaign",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-03",
+     "claim": "Uncommon; 'We Deliver'; Colin Banks logo",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One outlet; no reaction reported",
+   "scores": {
+    "trend": 8,
+    "recognition": 10,
+    "surprise": 7,
+    "story": 6,
+    "freshness": 10,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "total": 53,
+   "lenses": {},
+   "gates": {
+    "brand_fit": "pass",
+    "story": "weak",
+    "interesting": "bland"
+   },
+   "decision": "rejected: no virality evidence, UK-only"
+  },
+  {
+   "id": "C5",
+   "title": "Spotify posts behind-the-scenes of Wrapped 2026 teaser amid 'AI slop' fears",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/is-spotifys-wrapped-bts-a-sign-that-brands-are-terrified-of-ai-slop-allegations",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-02",
+     "claim": "Hand-cut melons, in-person photography",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One outlet",
+   "scores": {
+    "trend": 14,
+    "recognition": 19,
+    "surprise": 8,
+    "story": 8,
+    "freshness": 10,
+    "lesson": 8,
+    "verifiability": 4
+   },
+   "total": 71,
+   "lenses": {},
+   "gates": {
+    "repeat_7d": "fail: Wrapped on 11-30, making-of on 12-04"
+   },
+   "decision": "rejected: repeat"
+  },
+  {
+   "id": "C6",
+   "title": "Sugar-paired visual cues gain motivational pull (Cell Metabolism)",
+   "type": "hidden_gem",
+   "topic_type": 3,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/sugar-can-make-logo-designs-more-effective-researchers-find",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-01",
+     "claim": "160 adults, 3 weeks; no real brands tested",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One outlet",
+   "scores": {
+    "trend": 6,
+    "recognition": 10,
+    "surprise": 12,
+    "story": 5,
+    "freshness": 10,
+    "lesson": 7,
+    "verifiability": 4
+   },
+   "total": 54,
+   "lenses": {},
+   "gates": {
+    "brand_fit": "fail: research as topic (README rule)"
+   },
+   "decision": "rejected: research cannot be the topic"
+  },
+  {
+   "id": "C7",
+   "title": "Liberty Mutual 'Liberty Biberty' mascot draws a protest at its Boston HQ",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.bostonglobe.com/2026/10/22/arts/liberty-biberty-protest/",
+     "publisher": "Boston Globe",
+     "date": "2026-10-22",
+     "claim": "Protest at HQ",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://newsweek.com/liberty-biberty-mutual-mascot-hate-protest-insurance-12643361",
+     "publisher": "Newsweek",
+     "date": "2026-10",
+     "claim": "Protest coverage",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Boston Globe, Newsweek, Insurance Journal, CinemaBlend",
+   "scores": {
+    "trend": 14,
+    "recognition": 12,
+    "surprise": 13,
+    "story": 12,
+    "freshness": 2,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "total": 66,
+   "lenses": {
+    "audience": "US-only brand, hard pun to translate"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "Confusing in FA"
+   },
+   "decision": "rejected: stale (6 weeks), US-only"
+  },
+  {
+   "id": "C8",
+   "title": "KitKat's stolen truck of 413,793 bars and the Stolen KitKat Tracker",
+   "type": "evergreen",
+   "topic_type": 3,
+   "sources": [
+    {
+     "url": "https://earlyandright.substack.com/p/2026-marketing-recap-the-machines",
+     "publisher": "Early and Right (Substack)",
+     "date": "2026-12",
+     "claim": "Recap citing Pulse Advertising; Cannes winner",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Cannes win; secondary source only here",
+   "scores": {
+    "trend": 10,
+    "recognition": 19,
+    "surprise": 13,
+    "story": 14,
+    "freshness": 3,
+    "lesson": 9,
+    "verifiability": 3
+   },
+   "total": 71,
+   "lenses": {},
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass"
+   },
+   "decision": "reserve: needs primary sources; good for a quiet news day"
+  },
+  {
+   "id": "C9",
+   "title": "'huss huss huss' meme (36M views in six days)",
+   "type": "emerging",
+   "topic_type": 2,
+   "sources": [
+    {
+     "url": "https://napoleoncat.com/blog/trending-memes/",
+     "publisher": "NapoleonCat",
+     "date": "2026-12",
+     "claim": "Origin and spread; no brands named",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "36M views original (per article)",
+   "scores": {
+    "trend": 20,
+    "recognition": 4,
+    "surprise": 6,
+    "story": 4,
+    "freshness": 9,
+    "lesson": 3,
+    "verifiability": 3
+   },
+   "total": 49,
+   "lenses": {},
+   "gates": {
+    "brand_fit": "fail: no brand used it (verified)"
+   },
+   "decision": "rejected: no brand case"
+  },
+  {
+   "id": "C10",
+   "title": "Converse pulls Chuck 70 X ad over KKK imagery, apologises",
+   "type": "commercial",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://abcnews.com/Business/converse-pulls-controversial-ad-apologizes-backlash-alleged-kkk/story?id=136621195",
+     "publisher": "ABC News",
+     "date": "2026-09-21",
+     "claim": "Ad pulled, apology",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Wide coverage",
+   "scores": {
+    "trend": 10,
+    "recognition": 18,
+    "surprise": 8,
+    "story": 10,
+    "freshness": 0,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "total": 59,
+   "lenses": {},
+   "gates": {
+    "brand_safety": "sensitive imagery; stale"
+   },
+   "decision": "rejected: stale"
+  },
+  {
+   "id": "C11",
+   "title": "McLaren's new wordmark looks like a luxury fashion brand",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/design/logos-icons/mclarens-new-logo-looks-like-a-luxury-fashion-brand",
+     "publisher": "Creative Bloq",
+     "date": "2026-09-22",
+     "claim": "1920s sign inspiration",
+     "retrieved_at": "2026-12-04T16:30:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "No reaction data",
+   "scores": {
+    "trend": 6,
+    "recognition": 14,
+    "surprise": 8,
+    "story": 6,
+    "freshness": 0,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "total": 46,
+   "lenses": {},
+   "gates": {},
+   "decision": "rejected: stale, no reaction"
+  }
+ ],
+ "rotation": "Last types: 12-01 type1, 12-02 type2, 12-03 type3, 12-04 type2 -> type2 allowed (max twice in a row).",
+ "chosen": "C1",
+ "why": "Strongest paradox with one concrete image (a blood bag in a shop with dark tills on the biggest sales day), two globally known brands, three surprising verifiable payloads (7th year, discount moved to April, holiday blood shortage), and a direct question for any business owner. Works in FA and EN."
+}
