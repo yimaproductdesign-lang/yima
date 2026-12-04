@@ -1,0 +1,500 @@
+{
+ "date": "2026-12-04",
+ "topic": "Show the hands: the making-of beats the ad",
+ "storyboard": "drafts/2026-12-04/storyboard_v2.md (final lines) — approved by the owner 2026-12-04",
+ "plate": {
+  "src": "assets/sets/2026-12-04/plate_x4.jpg",
+  "scale": 4,
+  "w": 1584,
+  "h": 672,
+  "top": "#141e1f",
+  "bottom": "#010909",
+  "credit": "Set: AI-generated still (Figma, gemini-3.1-flash-image), upscaled; no brand art"
+ },
+ "music": {
+  "mood": "reflective",
+  "drop_at": 34.5
+ },
+ "duration": 47.0,
+ "camera": [
+  [
+   0.0,
+   300,
+   345,
+   2.35
+  ],
+  [
+   4.0,
+   302,
+   352,
+   2.05
+  ],
+  [
+   6.2,
+   330,
+   365,
+   1.4
+  ],
+  [
+   8.0,
+   450,
+   410,
+   1.3
+  ],
+  [
+   9.2,
+   612,
+   450,
+   1.75
+  ],
+  [
+   12.0,
+   626,
+   446,
+   1.85
+  ],
+  [
+   13.2,
+   625,
+   372,
+   1.75
+  ],
+  [
+   15.5,
+   640,
+   372,
+   1.9
+  ],
+  [
+   16.9,
+   641,
+   212,
+   2.05
+  ],
+  [
+   20.5,
+   640,
+   210,
+   2.2
+  ],
+  [
+   21.8,
+   648,
+   196,
+   1.35
+  ],
+  [
+   24.5,
+   650,
+   192,
+   1.3
+  ],
+  [
+   25.8,
+   888,
+   365,
+   1.85
+  ],
+  [
+   30.0,
+   892,
+   362,
+   2.05
+  ],
+  [
+   31.3,
+   1124,
+   356,
+   1.65
+  ],
+  [
+   34.5,
+   1128,
+   352,
+   1.8
+  ],
+  [
+   36.4,
+   790,
+   340,
+   0.27
+  ],
+  [
+   38.5,
+   800,
+   340,
+   0.29
+  ],
+  [
+   40.6,
+   1390,
+   445,
+   1.3
+  ],
+  [
+   43.5,
+   1398,
+   462,
+   1.6
+  ],
+  [
+   47.0,
+   1398,
+   458,
+   1.5
+  ]
+ ],
+ "beats": [
+  {
+   "t": [
+    0,
+    4
+   ],
+   "sub_until": 6,
+   "tag": "Apple · Fast Company, 16 Nov",
+   "fa": [
+    "پربازدیدترین ویدئوی تاریخِ پیج <bdi dir=\"ltr\">@helloapple</bdi>",
+    "*تبلیغ نیست.*",
+    "پشت‌صحنه‌ی ساختنِ یک تبلیغ است."
+   ],
+   "en": [
+    "The most-watched video ever",
+    "on @helloapple *isn't an ad.*",
+    "It's the making-of."
+   ],
+   "sub_fa": "پشت‌صحنه: ۱۹۷ میلیون (اینستاگرام) · تبلیغ: ۳۲ میلیون (یوتیوب)",
+   "sub_en": "Making-of: 197M (Instagram) · Ad: 32M (YouTube)"
+  },
+  {
+   "t": [
+    4,
+    8
+   ],
+   "tag": "",
+   "credit_fa": "— لیندا اور، به نقل از Glossy",
+   "credit_en": "— Linda Orr, via Glossy",
+   "fa": [
+    "چرا؟",
+    "ما ارزشِ هر چیز را از",
+    "*زحمتی که می‌بینیم* می‌سنجیم."
+   ],
+   "en": [
+    "Why?",
+    "We judge value by",
+    "*the effort we can see.*"
+   ],
+   "big": false
+  },
+  {
+   "t": [
+    8,
+    12
+   ],
+   "tag": "Cambridge · Oxford",
+   "fa": [
+    "واژه‌ی سالِ کمبریج: *«انسان».*",
+    "آکسفورد: «اسلاپاگاندا»؛",
+    "پروپاگاندای بنجلِ هوش مصنوعی."
+   ],
+   "en": [
+    "Cambridge's word of the year:",
+    "*human.*",
+    "Oxford's: slopaganda."
+   ]
+  },
+  {
+   "t": [
+    12,
+    15.5
+   ],
+   "tag": "Levi's · Glossy",
+   "fa": [
+    "یک دقیقه تبلیغِ لیوایز:",
+    "حدودِ *۲۰۰۰ ساعت*",
+    "کارِ دستی."
+   ],
+   "en": [
+    "Levi's: one minute of film.",
+    "About *2,000 hours*",
+    "by hand."
+   ]
+  },
+  {
+   "t": [
+    15.5,
+    20.5
+   ],
+   "tag": "TikTok · via Fast Company",
+   "fa": [
+    "یکی در تیک‌تاک نوشت: «آشغالِ هوش مصنوعی.»",
+    "یکی جواب داد:",
+    "*«نه، این استاپ‌موشن است.»*"
+   ],
+   "en": [
+    "On TikTok, someone wrote: “AI slop.”",
+    "Someone replied:",
+    "*“No, this is stop motion.”*"
+   ]
+  },
+  {
+   "t": [
+    20.5,
+    24.5
+   ],
+   "tag": "Image: Levi's · Fast Company",
+   "fa": [
+    "لیوایز پشت‌صحنه را هم منتشر کرد.",
+    "مدیر ارشد بازاریابی‌اش",
+    "این بخش را *«محوری»* می‌داند."
+   ],
+   "en": [
+    "Levi's posted the making-of too.",
+    "Its CMO calls that part",
+    "*“central.”*"
+   ]
+  },
+  {
+   "t": [
+    24.5,
+    30
+   ],
+   "tag": "Dior · AV Club, t2 Online",
+   "fa": [
+    "بیننده‌ها *انگشت‌ها را شمردند.*",
+    "کارگردانِ فیلمِ دیور می‌گوید",
+    "هوش مصنوعیِ مولد طرح‌ها را نکشیده."
+   ],
+   "en": [
+    "Viewers *counted the fingers.*",
+    "The film's director says",
+    "generative AI didn't draw it."
+   ]
+  },
+  {
+   "t": [
+    30,
+    34.5
+   ],
+   "tag": "Prada · Fast Company",
+   "fa": [
+    "پرادا مداد و کاغذش را نشان داد.",
+    "بیش از ۲۳۰۰ کامنت؛ خیلی‌ها *تشکر کردند*",
+    "که سراغ هوش مصنوعی نرفته."
+   ],
+   "en": [
+    "Prada showed its pencils.",
+    "2,300+ comments. Many",
+    "*thanked it for skipping AI.*"
+   ]
+  },
+  {
+   "t": [
+    34.5,
+    38.5
+   ],
+   "tag": "",
+   "fa": [
+    "ساختن *ارزان* شد.",
+    "دیدنِ ساختن، نه."
+   ],
+   "en": [
+    "Making got *cheap.*",
+    "Watching it being made didn't."
+   ],
+   "big": true
+  },
+  {
+   "t": [
+    38.5,
+    43.5
+   ],
+   "tag": "",
+   "fa": [
+    "مشتری‌هایتان کدام بخش از",
+    "ساختنِ *برندتان* را",
+    "هنوز ندیده‌اند؟"
+   ],
+   "en": [
+    "What part of how",
+    "*your brand* gets made",
+    "have your customers never seen?"
+   ]
+  },
+  {
+   "t": [
+    43.5,
+    47
+   ],
+   "tag": "",
+   "end": true,
+   "fa": [
+    "برای من بنویسید."
+   ],
+   "en": [
+    "Write to me."
+   ]
+  }
+ ],
+ "overlays": {
+  "book": {
+   "t0": 8.4,
+   "left": [
+    553,
+    462,
+    -5
+   ],
+   "right": [
+    690,
+    458,
+    3
+   ],
+   "fa": [
+    "انسان",
+    "اسلاپاگاندا"
+   ],
+   "en": [
+    "human",
+    "slopaganda"
+   ],
+   "size": 13
+  },
+  "notes": [
+   {
+    "t0": 16.0,
+    "x": 642,
+    "y": 178,
+    "fa": [
+     "AI slop"
+    ],
+    "en": [
+     "AI slop"
+    ],
+    "rot": -2
+   },
+   {
+    "t0": 17.2,
+    "x": 636,
+    "y": 246,
+    "fa": [
+     "No, this is",
+     "stop motion."
+    ],
+    "en": [
+     "No, this is",
+     "stop motion."
+    ],
+    "rot": 2
+   },
+   {
+    "t0": 21.0,
+    "x": 705,
+    "y": 130,
+    "fa": [
+     "۱ دقیقه"
+    ],
+    "en": [
+     "1 min"
+    ],
+    "rot": -1
+   },
+   {
+    "t0": 21.4,
+    "x": 752,
+    "y": 137,
+    "fa": [
+     "۲۰۰۰≈",
+     "ساعت"
+    ],
+    "en": [
+     "≈2,000",
+     "hours"
+    ],
+    "rot": 2
+   },
+   {
+    "t0": 21.8,
+    "x": 692,
+    "y": 253,
+    "fa": [
+     "پشت‌صحنه"
+    ],
+    "en": [
+     "making-of"
+    ],
+    "rot": -2
+   }
+  ],
+  "print": {
+   "t0": 20.8,
+   "src": "incoming/2026-12-04/T-a2.png",
+   "x": 568,
+   "y": 205,
+   "w": 86,
+   "rot": -3,
+   "credit": "Image: Levi's (owner upload)"
+  },
+  "clay": {
+   "t0": 39.6,
+   "src": "assets/sets/2026-12-04/clay.png",
+   "x": 1396,
+   "y": 478,
+   "w": 64
+  },
+  "logo": {
+   "t0": 43.6,
+   "src": "assets/logo/logo_paper_400x877.png"
+  }
+ },
+ "cover": {
+  "fa": {
+   "kicker": "اپل · لیوایز · پرادا · دیور",
+   "title": [
+    "پشت‌صحنه",
+    "از *تبلیغ*",
+    "جلو زد."
+   ]
+  },
+  "en": {
+   "kicker": "Apple · Levi's · Prada · Dior",
+   "title": [
+    "The making-of",
+    "*beat*",
+    "the ad."
+   ]
+  },
+  "camera": [
+   300,
+   380,
+   1.25
+  ]
+ },
+ "sfx": {
+  "clicks": [
+   4,
+   8,
+   12,
+   15.5,
+   20.5,
+   24.5,
+   30,
+   34.5,
+   38.5,
+   43.5,
+   46.6
+  ],
+  "ticks": [
+   12.0,
+   15.5
+  ],
+  "dip": [
+   17.4,
+   19.4
+  ],
+  "low_note": 24.6,
+  "pencil": [
+   30.2,
+   34.2
+  ],
+  "end_note": 43.6
+ }
+}
