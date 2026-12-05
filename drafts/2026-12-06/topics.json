@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-06",
+ "T": {
+  "topic_fa": "رودولفِ دماغ‌قرمز، ستاره‌های میشلن و کتابِ رکوردهای گینس، هر سه با تبلیغِ شرکتی شروع شدند که چیز دیگری می‌فروخت: یک فروشگاه، یک لاستیک‌سازی و یک آبجوسازی",
+  "topic_en": "Rudolph the Red-Nosed Reindeer, Michelin stars and the Guinness book of records all began as promotions by companies that sold something else: a department store, a tyre maker and a brewery",
+  "topic_type": 3,
+  "pillar": "content_marketing_useful_gifts",
+  "central_tension_fa": "مشهورترین تبلیغ‌های تاریخ همان‌هایی‌اند که هیچ‌کس تبلیغ یادشان نمی‌آورد.",
+  "central_tension_en": "The most famous ads in history are the ones nobody remembers as ads.",
+  "working_hook_fa": "رودولفِ دماغ‌قرمز، یک تبلیغ بود. ستاره‌ی میشلن هم. کتابِ رکوردهای گینس هم.",
+  "working_hook_en": "Rudolph the Red-Nosed Reindeer was an ad. So were Michelin stars. And the Guinness book.",
+  "one_line_simple_fa": "بهترین تبلیغ‌ها شبیهِ تبلیغ نیستند.",
+  "one_line_simple_en": "The best ads don't feel like ads.",
+  "key_sources": [
+   {
+    "url": "https://si.edu/stories/where-did-rudolph-get-his-shiny-nose",
+    "publisher": "Smithsonian NMAH",
+    "date": "n.d.",
+    "claim": "1939 Montgomery Ward promotional booklet, free to children who visited the store (bringing parents); 2.4M copies first year"
+   },
+   {
+    "url": "https://www.npr.org/2013/12/25/256579598/writing-rudolph-the-original-red-nosed-manuscript",
+    "publisher": "NPR",
+    "date": "2013-12-25",
+    "claim": "Robert May, Ward copywriter; wife died of cancer months into the project; kept going; given the rights after WWII"
+   },
+   {
+    "url": "https://guide.michelin.com/vn/en/article/features/about-michelin-guide",
+    "publisher": "MICHELIN Guide (official)",
+    "date": "n.d.",
+    "claim": "Free guide for two decades to boost travel, cars and tyres; guides reportedly propping up a workbench; 1920 seven francs; 'man only truly respects what he pays for'; stars from 1926"
+   },
+   {
+    "url": "https://www.michelin.co.uk/blog/articles/history-of-the-michelin-guide",
+    "publisher": "Michelin UK (official)",
+    "date": "n.d.",
+    "claim": "First guide 1900, free; paid from 1920"
+   },
+   {
+    "url": "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607",
+    "publisher": "Guinness World Records (official)",
+    "date": "2022-09",
+    "claim": "1951 shooting party, Sir Hugh Beaver, fastest game bird; 81,400 pubs of Britain and Ireland; given free in pubs, copies stolen, retail book commissioned; 3 Oct 1955"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+    "publisher": "Wikipedia",
+    "date": "n.d.",
+    "claim": "More than 150 million copies, 100 countries, 40 languages"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Never say Michelin stars were free (the guide was free 1900-1920; stars from 1926). Workbench story = 'the story goes' (sources: reportedly). Rudolph 'why it worked' = handed out in the store, kids bring parents (not 'sold nothing', not 'only in store'). Game bird = «پرنده‌ی شکار». 81,400 = pubs of Britain and Ireland, 'arguments like that'. 'More than 150 million' with no timing claim. No 'Chicago' on screen. Never draw Rudolph/reindeer/antlers, the Michelin Man or rosette, the Guinness harp; no Rudolph melody; brewery mentioned once, no beer as hero, never 'beer' in the hook. Set is AI-generated: say so in the caption. Owner's logo never beside Michelin/Guinness marks.",
+  "storyboard_url": "https://claude.ai/artifact/QT6TomUkqLbkUNoZVPbdrC",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "جلدِ اولین راهنمای میشلن (۱۹۰۰)، تصویر اصلیِ صفحه‌ی تاریخچه در سایت رسمی MICHELIN Guide",
+    "page_url": "https://guide.michelin.com/th/en/history-of-the-michelin-guide-th",
+    "image_url": "https://d3h1lg3ksw6i6b.cloudfront.net/media/image/2019/09/26/1a01245498304734b8376bcfec9b9403_d3900fa93a8e4bb79e0a6c0b4ed4c3d2_1900-Premier-Guide-rouge-MICHELIN-1900_photos_gallery.jpg",
+    "frame": "5 and 7 (the guide on the workbench)"
+   },
+   {
+    "id": "T-b",
+    "description": "عکسِ اصلیِ مقاله‌ی رسمی گینس: برادران مک‌ویرتر با نسخه‌ی اولِ کتاب (۱۹۵۵)",
+    "page_url": "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607",
+    "image_url": "https://www.guinnessworldrecords.com/news/2022/9/images/shutterstock-cover-black-and-white-714697.jpg",
+    "frame": "9 (the book in the pub)"
+   }
+  ]
+ }
+}

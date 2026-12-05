@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-06",
+ "scoring_rule": "README Topic selection (2026-11-11): trend 25, recognition 20, surprise 15, story 15, freshness 10, lesson 10, verifiability 5. All subjective scores are estimates.",
+ "note": "Searched for type-1 controversies in the last 14 days (rebrands, pulled ads, boycotts, lawsuits, Christmas ads); nothing fresh was strong, recognisable and safe. Rotation required type 1 or 3 (12-04 and 12-05 were type 2). retrieved_at approximate. Nothing is called viral.",
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "Rudolph, Michelin stars and the Guinness book of records all began as promotions from companies that sold something else",
+   "type": "evergreen",
+   "topic_type": 3,
+   "sources": [
+    {
+     "url": "https://si.edu/stories/where-did-rudolph-get-his-shiny-nose",
+     "publisher": "Smithsonian NMAH",
+     "date": "n.d.",
+     "claim": "1939 Montgomery Ward promotional booklet; free to children who visited the store, bringing parents; 2.4M copies first year",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.npr.org/2013/12/25/256579598/writing-rudolph-the-original-red-nosed-manuscript",
+     "publisher": "NPR",
+     "date": "2013-12-25",
+     "claim": "May was a Ward copywriter; wife died of cancer months into the project; kept going; given the rights after WWII; Autry recording 25M+",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Rudolph_the_Red-Nosed_Reindeer",
+     "publisher": "Wikipedia",
+     "date": "n.d.",
+     "claim": "Ward had bought booklets to give away; own book to save money; 1947 edition copyright to 2034",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://guide.michelin.com/vn/en/article/features/about-michelin-guide",
+     "publisher": "MICHELIN Guide (official)",
+     "date": "n.d.",
+     "claim": "Free for two decades to help motorists travel (cars, tyres); guides propping up a workbench (reportedly); 1920 seven francs; 'man only truly respects what he pays for'; stars 1926, 0-3 in 1931",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://www.michelin.co.uk/blog/articles/history-of-the-michelin-guide",
+     "publisher": "Michelin UK (official)",
+     "date": "n.d.",
+     "claim": "First guide 1900, distributed free; paid from 1920",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://guinnessworldrecords.com/news/2022/9/why-was-the-guinness-world-records-book-first-published-714607",
+     "publisher": "Guinness World Records (official)",
+     "date": "2022-09",
+     "claim": "Nov 1951 shoot, Sir Hugh Beaver (Guinness MD), fastest game bird; 81,400 pubs of Britain and Ireland; given free in pubs, copies stolen, retail book commissioned; published 3 Oct 1955",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Guinness_World_Records",
+     "publisher": "Wikipedia",
+     "date": "n.d.",
+     "claim": "150M+ copies, 100 countries, 40 languages; sold by Guinness/Diageo 2001; Jim Pattison Group since 2008",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Evergreen (type 3): no virality claimed. Seasonal pull: Rudolph in December. Recognition evidence: Guinness records and Michelin stars are household names in Persian and English (estimate).",
+   "scores": {
+    "trend": 14,
+    "recognition": 19,
+    "surprise": 14,
+    "story": 14,
+    "freshness": 6,
+    "lesson": 10,
+    "verifiability": 5
+   },
+   "total": 82,
+   "lenses": {
+    "red_team": "All three facts sourced from official/museum pages; workbench anecdote is 'reportedly' → say 'the story goes'. Don't say Michelin stars were free.",
+    "audience": "Hook 'Rudolph was an ad' is December trivia; Persian viewers anchor on «رکورد گینس» → name it in the first 2 s. Grief story + two gags give soul.",
+    "brand_fit": "Core content-marketing lesson for business owners; strategist voice; ends on a question for their own brand."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass (tension: best ads don't feel like ads; concrete images: booklet, guides under a workbench leg, a stolen book)",
+    "interesting": "pass (one line simple; three surprising verifiable payloads)",
+    "repeat_7d": "pass (no overlap; 11-30 Spotify Wrapped is user-made ad, different idea)",
+    "rotation": "pass (12-04, 12-05 were type 2; type 1 or 3 required)"
+   },
+   "decision": "CHOSEN"
+  },
+  {
+   "id": "C2",
+   "title": "Coachella sues Walmart as a 'serial infringer' over 28 merch listings",
+   "type": "breaking",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.inc.com/moses-jeanfrancois/coachella-suing-walmart-28-listings-claims-retailers-warned-years-ago/91446403",
+     "publisher": "Inc.",
+     "date": "2026-12-03",
+     "claim": "28 listings; warned in 2017; jury trial sought",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Covered by Inc., EDM Identity, local TV (3+ outlets). No social metrics found.",
+   "scores": {
+    "trend": 12,
+    "recognition": 16,
+    "surprise": 8,
+    "story": 9,
+    "freshness": 10,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "total": 66,
+   "lenses": {
+    "red_team": "Allegations only; legal drama, thin visual.",
+    "audience": "Coachella less known in Iran.",
+    "brand_fit": "Trademark, moderate."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "weak (no human truth)",
+    "interesting": "Bland",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected: story gate"
+  },
+  {
+   "id": "C3",
+   "title": "Starbucks Korea back to record monthly spending after a May boycott",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://en.sedaily.com/business/2026/12/05/starbucks-korea-hits-highest-monthly-spending-of-2026-as",
+     "publisher": "Seoul Economic Daily",
+     "date": "2026-12-05",
+     "claim": "June trough -28% YoY; Nov 138.56bn won, above April",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One outlet found; controversy cause not described in source.",
+   "scores": {
+    "trend": 10,
+    "recognition": 18,
+    "surprise": 9,
+    "story": 8,
+    "freshness": 9,
+    "lesson": 8,
+    "verifiability": 3
+   },
+   "total": 65,
+   "lenses": {
+    "red_team": "Cause of controversy unknown from source; can't tell the story honestly.",
+    "audience": "Starbucks known; Korea angle distant.",
+    "brand_fit": "Recovery lesson, ok."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "fail (missing central event)",
+    "interesting": "Confusing",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected: verification"
+  },
+  {
+   "id": "C4",
+   "title": "Bethesda keeps its retro 40th-anniversary logo for all future games",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.nintendolife.com/news/2026/12/bethesdas-new-retro-style-logo-will-appear-in-its-future-game-releases",
+     "publisher": "Nintendo Life",
+     "date": "2026-12-01",
+     "claim": "Logo kept from 30 Nov; commenters mixed (Skynet comparisons)",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "One gaming outlet; comment reactions only. Not viral.",
+   "scores": {
+    "trend": 8,
+    "recognition": 12,
+    "surprise": 6,
+    "story": 6,
+    "freshness": 10,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "total": 53,
+   "lenses": {
+    "red_team": "No real controversy.",
+    "audience": "Niche gamers.",
+    "brand_fit": "Rebrand nostalgia, weak."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "fail",
+    "interesting": "Bland",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected"
+  },
+  {
+   "id": "C5",
+   "title": "Converse pulls Chuck 70 x Karina ad over KKK/lynching imagery",
+   "type": "breaking (stale)",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://abcnews.com/Business/converse-pulls-controversial-ad-apologizes-backlash-alleged-kkk/story?id=136621195",
+     "publisher": "ABC News",
+     "date": "2026-09-21",
+     "claim": "Ad removed; apology",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Wide syndication in Sept; outside the 14-day window.",
+   "scores": {
+    "trend": 6,
+    "recognition": 18,
+    "surprise": 8,
+    "story": 10,
+    "freshness": 2,
+    "lesson": 8,
+    "verifiability": 5
+   },
+   "total": 57,
+   "lenses": {
+    "red_team": "Racial-violence imagery; high brand-safety risk to recreate.",
+    "audience": "Known brand.",
+    "brand_fit": "Risky."
+   },
+   "gates": {
+    "brand_fit": "fail (sensitivity)",
+    "story": "pass",
+    "interesting": "n/a",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected: stale + safety"
+  },
+  {
+   "id": "C6",
+   "title": "Atlanta Falcons throwback logo draws Nazi comparisons",
+   "type": "stale",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.breitbart.com/sports/2026/10/22/atlanta-falcons-new-logo-leaves-fans-stunned-i-did-nazi-this-coming/",
+     "publisher": "Breitbart",
+     "date": "2026-10-22",
+     "claim": "Fans compare throwback logo to Nazi symbolism",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Several sports outlets in Oct; stale.",
+   "scores": {
+    "trend": 5,
+    "recognition": 8,
+    "surprise": 8,
+    "story": 8,
+    "freshness": 2,
+    "lesson": 6,
+    "verifiability": 4
+   },
+   "total": 41,
+   "lenses": {
+    "red_team": "Partisan source; sensitive.",
+    "audience": "NFL unknown to Persian audience.",
+    "brand_fit": "weak"
+   },
+   "gates": {
+    "brand_fit": "fail",
+    "story": "pass",
+    "interesting": "n/a",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected"
+  },
+  {
+   "id": "C7",
+   "title": "Instagram's new wordmark read as 'Instagzam'",
+   "type": "stale",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://radar.zurb.com/article/instagram-changed-its-wordmark-and-the-internet-read-it-as-instagzam",
+     "publisher": "Zurb Radar",
+     "date": "2026-08-14",
+     "claim": "First wordmark change in 10 years; legibility jokes (The Verge, Mashable)",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Covered by TechCrunch, The Verge, Mashable in August.",
+   "scores": {
+    "trend": 6,
+    "recognition": 20,
+    "surprise": 10,
+    "story": 8,
+    "freshness": 1,
+    "lesson": 7,
+    "verifiability": 5
+   },
+   "total": 57,
+   "lenses": {
+    "red_team": "Four months old.",
+    "audience": "Universally known.",
+    "brand_fit": "Good but stale."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected: freshness"
+  },
+  {
+   "id": "C8",
+   "title": "CD Projekt Red's sharper firebird logo read as political",
+   "type": "stale",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/design/logos-icons/the-new-cd-projekt-red-logo-has-sparked-the-weirdest-backlash-graphic-design-has-seen",
+     "publisher": "Creative Bloq",
+     "date": "2026-08-29",
+     "claim": "Raróg redesign; 'woke' accusations on X",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "X reactions cited; August.",
+   "scores": {
+    "trend": 5,
+    "recognition": 12,
+    "surprise": 9,
+    "story": 7,
+    "freshness": 1,
+    "lesson": 6,
+    "verifiability": 5
+   },
+   "total": 45,
+   "lenses": {
+    "red_team": "Culture-war framing.",
+    "audience": "Gamers.",
+    "brand_fit": "ok"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "Random",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected"
+  },
+  {
+   "id": "C9",
+   "title": "Tropicana's two packaging fights: 2009 redesign (-20% units, reversed) and 2024 52→46 oz shrink",
+   "type": "evergreen",
+   "topic_type": 3,
+   "sources": [
+    {
+     "url": "https://finance.yahoo.com/news/tropicana-reignited-15-feud-customers-010900726.html",
+     "publisher": "Fortune via Yahoo Finance",
+     "date": "2024-11-20",
+     "claim": "2009: ~$35M, unit sales -20%; 2024: 52→46 oz, sales -10.9% Aug, -19% Oct (Circana)",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Classic case; 2024 coverage CNN/Fortune.",
+   "scores": {
+    "trend": 6,
+    "recognition": 14,
+    "surprise": 9,
+    "story": 10,
+    "freshness": 3,
+    "lesson": 10,
+    "verifiability": 5
+   },
+   "total": 57,
+   "lenses": {
+    "red_team": "Well-known case among marketers.",
+    "audience": "Tropicana weaker in Iran.",
+    "brand_fit": "Strong packaging lesson."
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "pass",
+    "interesting": "pass (but familiar)",
+    "repeat_7d": "pass (11-29 was price/size cut; similar theme)",
+    "rotation": "pass"
+   },
+   "decision": "backup"
+  },
+  {
+   "id": "C10",
+   "title": "Jaguar's controversial rebrand meets its $130,500 EV (Type 01)",
+   "type": "emerging",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://www.inc.com/connor-jewiss/jaguar-needs-new-buyers-for-its-130500-ev-is-its-controversial-rebrand-on-track-to-pay-off/91444676",
+     "publisher": "Inc.",
+     "date": "2026-11",
+     "claim": "Type 01 price; rebrand payoff question",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Ongoing coverage; no new reaction metrics found.",
+   "scores": {
+    "trend": 9,
+    "recognition": 16,
+    "surprise": 7,
+    "story": 8,
+    "freshness": 6,
+    "lesson": 8,
+    "verifiability": 4
+   },
+   "total": 58,
+   "lenses": {
+    "red_team": "No sales data yet; would be speculation.",
+    "audience": "Known brand.",
+    "brand_fit": "ok"
+   },
+   "gates": {
+    "brand_fit": "pass",
+    "story": "weak (no resolution)",
+    "interesting": "Bland",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected"
+  },
+  {
+   "id": "C11",
+   "title": "Taylor Swift 'Showgirl' trademark suit: plaintiff asks to depose Swift",
+   "type": "breaking",
+   "topic_type": 1,
+   "sources": [
+    {
+     "url": "https://wisevoter.com/world/us/2026/12/04/maren-wade-taylor-swift-deposition-trademark-suit",
+     "publisher": "Wisevoter",
+     "date": "2026-12-04",
+     "claim": "Vegas performer seeks Swift deposition",
+     "retrieved_at": "2026-12-05T16:50:00Z (approx., evening run)"
+    }
+   ],
+   "virality_evidence": "Celebrity coverage; private-ish plaintiff.",
+   "scores": {
+    "trend": 12,
+    "recognition": 18,
+    "surprise": 7,
+    "story": 8,
+    "freshness": 10,
+    "lesson": 5,
+    "verifiability": 3
+   },
+   "total": 63,
+   "lenses": {
+    "red_team": "Involves a private individual as plaintiff; legal allegations.",
+    "audience": "Swift famous.",
+    "brand_fit": "Trademark, but celebrity gossip."
+   },
+   "gates": {
+    "brand_fit": "weak",
+    "story": "pass",
+    "interesting": "Random",
+    "repeat_7d": "pass",
+    "rotation": "pass"
+   },
+   "decision": "rejected: private individual"
+  }
+ ],
+ "rotation": {
+  "last_types": {
+   "2026-12-03": 3,
+   "2026-12-04": 2,
+   "2026-12-05": 2
+  },
+  "allowed": [
+   1,
+   3
+  ],
+  "chosen_type": 3
+ },
+ "chosen": "C1",
+ "why": "Highest total among fresh/safe options once freshness is weighted honestly; strongest one-line hook ('Rudolph was an ad'), three concrete images, a human truth (May's grief) and two retellable gags (guides under a workbench, the stolen free book); all facts from official or museum sources."
+}

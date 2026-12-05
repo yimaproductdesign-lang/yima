@@ -1,0 +1,19 @@
+# Red team — storyboard 2026-12-06 «تبلیغ‌هایی که هیچ‌کس تبلیغ حسابشان نکرد» / "The best ads don't feel like ads"
+Reviewer: independent agent (fresh context, not a fork), acting as creative director + retention editor + fact checker. Given storyboard_v1.md and the verified source facts only (round 2: storyboard_v2.md + set_strip.jpg).
+
+## Round 1 (storyboard_v1.md) — verdict FIX
+Scores: hook 6 · retention 5 · simplicity 4 · information 8 · soul 6 · continuity 5 · accuracy 6
+Main findings:
+- Hook promised only Rudolph (drop-off at ~8 s); Persian viewers know «رکورد گینس» better than Rudolph → add an open loop at 1.5 s naming Michelin and Guinness.
+- Too dense: beats 2, 4, 7, 8 Confusing (5 facts in 5 s; EN beat 8 ~6 words/s); beat 9 Random (page flip ≠ "doesn't own it").
+- Accuracy: "Chicago" not in today's verified facts; "It sold nothing" contradicted (Smithsonian: meant to boost holiday profits); «پرنده‌ی شکاری» = bird of prey (game bird = «پرنده‌ی شکار»); «تعمیرگاه» → tyre shop «لاستیک‌فروشی»; workbench story is "reportedly"; "he started charging" not sourced; paraphrase in quotation marks (misquote); "the same fight" → similar debates; "150 million copies later" implies an unverified order; "didn't look like ads" shaky (the guide carried the name) → "don't feel like ads".
+- Soul: grief card crushed and followed by a laugh sound effect (cut it); Guinness had no "why it worked"; the ownership twist reads as failure. Best unused fact: the free books were stolen, so they started selling them.
+- One-take: A→B bridge led into depth; B→C dead bridge and a jump in country and year (add place/date stamps); pub didn't read as a pub (feather reads as a quill); 9:16 pull-back can't hold a 5-zone horizontal strip.
+Changes applied: open-loop subline; no "Chicago"; new "why" for Rudolph; grief on one card with silence, no laugh SFX; "the story goes", «لاستیک‌فروشی», exact quote, «پرنده‌ی شکار», "arguments like that", "more than 150 million"; ownership twist replaced by the stolen-books payoff; "The best ads don't feel like ads" (central tension now on screen); place/date stamps; pub props (stools, dartboard, chalkboard, bird under glass dome, chained book); generic sparkle, never the rosette; set generated with these props.
+Not accepted: S-curve set in depth (the plate is a horizontal strip) → used the reviewer's cheaper option: end on the teal window with A's red glow reflected in its glass.
+
+## Round 2 (storyboard_v2.md + set_strip.jpg) — verdict FIX (copy close to PASS; mostly plate work)
+Scores: hook 7 · retention 6 (7 after VO trim) · simplicity 7 · information 8 · soul 7 · continuity 6 (plate and bridges) · accuracy 8
+Findings: all beats Interesting except beat 11 (CTA, Bland by design); beat 3 "you had to come to the store" still an overclaim (Ward also sold by catalogue); «همین بحث» → similar debates; awkward FA quote order; EN VO ~180 words, too fast at beats 2, 3, 8; grief card too short to read. Plate: two red lights; bare-foot footprints along the pavement; B's side window faces A (lamp-light bridge impossible); car points into the shed; red guides beside the bench, not under it; bird looks raptor-like; a mug that could read as a tankard; plate only 672 px high (needs ≥4× upscale and hi-res close layers); beat 11 can only hold x≈1160–1540.
+Changes applied (all accepted) → storyboard v2.1: beat 3 "They handed it out in the store"; FA beat 8 «بحث‌هایی مثلِ همین»; FA quote reordered; card timings for beats 4 and 7; retime 5/6/7; EN VO cut to ~155 words (81,400 on screen only); "People stole it"; beat 10 EN "What would people keep from yours?"; B→C bridge = lamp glow past the brick corner; car creeps, its headlights sweep right; beat 11 holds x≈1160–1540; full plate-fix checklist recorded as Stage 2 build notes.
+No third round (rule: re-review once).

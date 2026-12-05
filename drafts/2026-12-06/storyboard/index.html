@@ -1,0 +1,191 @@
+<title>Ads Not Ads</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;height:260px;aspect-ratio:1584/672}
+.route img{display:block;height:100%;width:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · Rudolph + Michelin + Guinness · 49.5 s · one take · red team: FIX → FIX (copy near PASS), fixes applied</div>
+  <h1>تبلیغ‌هایی که هیچ‌کس تبلیغ حسابشان نکرد<span>The best ads don't feel like ads</span></h1>
+  <p class="log">رودولفِ دماغ‌قرمز هدیه‌ی مجانیِ یک فروشگاه بود، راهنمای میشلن (و بعد ستاره‌هایش) ابتکارِ یک شرکتِ لاستیک‌سازی، و کتابِ رکوردهای گینس هدیه‌ی یک آبجوسازی به میخانه‌ها. ماندند، چون مردم می‌خواستند نگهشان دارند، نه چون شبیهِ تبلیغ بودند.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · یک خیابان مینیاتوری در شبِ برفی، از چپ به راست؛ بی‌برش</span>
+    <span class="chip"><b>تنش</b> · مشهورترین تبلیغ‌های تاریخ همان‌هایی‌اند که هیچ‌کس تبلیغ یادشان نمی‌آورد</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده · حال‌وهوا: reflective</span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a snowy department-store window with a red light and stacks of plain booklets, a back office with a typewriter and a warm lamp, a snowy road with a vintage car, a roadside tyre shop with a workbench and red books, a pub corner with a dartboard, a bird under a glass dome and a chained book, and an empty window lit by one teal light."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکز هر قاب. شروع روی چراغ قرمز ویترین (۱)، پایین تا ردِ پاها (۳)، بعد فقط به راست: میزِ تحریر، جاده و ماشین، میزِ کارِ لاستیک‌فروشی، میخانه و در آخر پنجره‌ی خالیِ teal که نور قرمزِ اول در شیشه‌اش افتاده. تصویر با هوش مصنوعی ساخته شده و فقط ۶۷۲ پیکسل ارتفاع دارد؛ در ساخت، کل صحنه حداقل ۴ برابر بزرگ می‌شود و قاب‌های نزدیک لایه‌ی جدا می‌گیرند (فهرست کامل در یادداشت ساخت).</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–8 s</b>غافلگیری: رودولف تبلیغ بود؟ ستاره‌ی میشلن و گینس هم؟</div>
+  <div><b>8–18.5 s</b>گرما و اندوه: بچه‌ها پدر و مادر را می‌آورند؛ نویسنده‌ای که در سوگ هم نوشت</div>
+  <div><b>18.5–33 s</b>لبخند و «آها»: راهنما زیر پایه‌ی میز؛ آدم به چیزی که پولش را داده احترام می‌گذارد</div>
+  <div><b>33–42.5 s</b>آشنایی و لبخند: بحثِ میخانه؛ کتابِ مجانی را می‌دزدیدند</div>
+  <div><b>42.5–49.5 s</b>چرخش به شما: مردم چه چیزی از برندتان نگه می‌دارند؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Retention</td><td>5</td><td class="up">6 → 7*</td></tr>
+      <tr><td>Simplicity</td><td>4</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Continuity</td><td>5</td><td class="up">6</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">FIX (copy near PASS)</td></tr></table>
+    <p class="cap">* با کوتاه‌کردن متن گوینده‌ی انگلیسی به حدود ۱۵۵ کلمه (انجام شد). پیوستگی در دور دوم به خاطر خودِ تصویر صحنه ۶ ماند؛ همه‌ی اصلاح‌های تصویر (یک چراغ قرمز، ردِ پوتین، پرنده‌ی سلیم، کتاب‌ها زیر پایه، بزرگ‌نمایی ۴ برابر) در یادداشت ساخت ثبت شد. همه‌ی اصلاح‌های متنی دور دوم اعمال شده (v2.1).</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب فقط رودولف را وعده می‌داد ← در ۱٫۵ ثانیه: «ستاره‌ی میشلن هم. کتابِ رکوردهای گینس هم.» (برای مخاطب فارسی، گینس آشناتر است.)</li>
+      <li>«هیچ جنسی نمی‌فروخت» غلط بود (برای سودِ فصلِ تعطیلات بود) ← «آن را در خودِ فروشگاه می‌دادند… و بچه‌ها پدر و مادرشان را هم می‌آورند.»</li>
+      <li>«پرنده‌ی شکاری» یعنی پرنده‌ی شکارگر ← «پرنده‌ی شکار»؛ «تعمیرگاه» ← «لاستیک‌فروشی»؛ «می‌گویند» برای ماجرای میزِ کار؛ نقل‌قولِ دقیقِ میشلن.</li>
+      <li>چرخشِ «گینس دیگر صاحبش نیست» (حس شکست می‌داد) ← «مردم می‌دزدیدندش. پس شروع کردند به فروختنش.»</li>
+      <li>جمله‌ی مرکزی روی صفحه آمد: «بهترین تبلیغ‌ها شبیهِ تبلیغ نیستند.»</li>
+      <li>کارتِ سوگ تنها و در سکوتِ ماشین تحریر؛ صدای خنده حذف شد.</li>
+      <li>مهرِ مکان و سال: «فرانسه، ۱۹۰۰» و «ایرلند، ۱۹۵۱»؛ پل‌ها: نورِ چراغ از گوشه‌ی دیوار روی برف، نورِ چراغ‌های ماشین روی لاستیک‌ها.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>ردتیم صحنه‌ی مارپیچ در عمق را پیشنهاد داد؛ تصویر افقی است، پس گزینه‌ی دومش را برداشتم: پایان روی پنجره‌ی teal با بازتابِ همان نور قرمزِ اول.</li>
+      <li>«شیکاگو» حذف شد چون امروز از منبع تأییدش نکردم.</li>
+      <li>تصویر رودولف را نه می‌کشیم و نه از تو می‌خواهم (حق نشرِ شخصیت هنوز برقرار است)؛ فقط نامش به‌صورت متن.</li>
+      <li>جمله‌ی پایانی ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>۱۹۳۹، کتابچه‌ی تبلیغاتی مونتگومری وارد، مجانی برای بچه‌هایی که به فروشگاه می‌آمدند «همراه پدر و مادرشان»، ۲٫۴ میلیون نسخه در سال اول: Smithsonian NMAH؛ Wikipedia</li>
+      <li>رابرت می، کپی‌رایترِ فروشگاه؛ درگذشتِ همسرش از سرطان چند ماه پس از شروع؛ ادامه داد؛ پس از جنگ، مدیرعامل حق قصه را به او داد: NPR</li>
+      <li>راهنمای میشلن از ۱۹۰۰ مجانی، برای سفرِ بیشتر و فروشِ لاستیک؛ راهنماها زیر پایه‌ی میزِ کار (به روایت)؛ ۱۹۲۰ هفت فرانک، «man only truly respects what he pays for»؛ ستاره از ۱۹۲۶: سایت رسمی MICHELIN Guide؛ Michelin UK</li>
+      <li>۱۹۵۱، سر هیو بیوِر، بحثِ سریع‌ترین پرنده‌ی شکار؛ ۸۱٬۴۰۰ میخانه در بریتانیا و ایرلند؛ کتاب مجانی در میخانه‌ها، دزدیده شد، نسخه‌ی فروشی سفارش داده شد؛ ۳ اکتبر ۱۹۵۵: سایت رسمی Guinness World Records</li>
+      <li>بیش از ۱۵۰ میلیون نسخه، ۱۰۰ کشور: Wikipedia</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ رودولف، گوزن، شاخ یا سایه‌ی گوزن؛ ملودی ترانه‌ی رودولف استفاده نمی‌شود.</li>
+      <li>نه آدمک میشلن، نه نشانِ ستاره‌ی میشلن (فقط یک برقِ ساده)؛ نه چنگِ گینس؛ لیوان و شیر آبجو قهرمانِ قاب نیست.</li>
+      <li>کتاب‌ها و کتابچه‌ها ساده و بی‌نوشته؛ نام‌ها فقط به‌صورت متن؛ هیچ آدم و چهره‌ای.</li>
+      <li>نوشته‌ی «DEPARTMENT STORE» روی سردرِ تصویر پاک می‌شود؛ صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image) و در کپشن گفته می‌شود.</li>
+      <li>لوگوی آخر فقط لوگوی تو، کنار هیچ نشانِ میشلن یا گینس.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–4",cx:188,cy:250,z:2.4,fa:"رودولفِ دماغ‌قرمز، یک <em>تبلیغ</em> بود.<span class=\"s2\">ستاره‌ی میشلن هم. کتابِ رکوردهای <em>گینس</em> هم.</span>",en:"Rudolph the Red-Nosed Reindeer was an ad. So were Michelin stars. And the Guinness book.",cam:"نمای نزدیکِ چراغ قرمزِ ویترین که دو بار می‌تپد؛ از فریم اول آرام عقب می‌آید؛ کتابچه‌ها از فریم اول پیدا. زیرنویس دوم در ۱٫۵ ثانیه.",snd:"یک نتِ جعبه‌موسیقی، سکوتِ برف",tag:""},
+ {t:"4–8",cx:220,cy:330,z:1.25,fa:"۱۹۳۹. فروشگاهِ «مونتگومری وارد» آن را مجانی به بچه‌ها داد.<span class=\"s2\">سالِ اول: <em>۲٫۴ میلیون</em> نسخه.</span>",en:"1939. Montgomery Ward gave it free to kids. 2.4 million copies in year one.",cam:"عقب‌آمدن تا کل ویترین و لغزش پایین روی دسته‌های کتابچه.",snd:"خش‌خشِ کاغذ",tag:"Smithsonian"},
+ {t:"8–12",cx:330,cy:505,z:1.9,fa:"چرا جواب داد؟ آن را در خودِ فروشگاه می‌دادند…<span class=\"s2\">…و بچه‌ها <em>پدر و مادرشان</em> را هم می‌آورند.</span>",en:"Why did it work? They handed it out in the store. And kids bring their parents.",cam:"پایین آمدن تا برفِ جلوی در: ردِ پوتینِ کوچک و بزرگ کنار هم، رو به در.",snd:"قدم روی برف",tag:"Smithsonian"},
+ {t:"12–18.5",cx:545,cy:345,z:1.45,fa:"نویسنده‌اش کپی‌رایترِ همان فروشگاه بود.<span class=\"s2\">همسرش وسطِ کار از سرطان درگذشت. او ادامه داد.</span><span class=\"s2\">سال‌ها بعد، شرکت <em>حقِ رودولف</em> را به خودش داد.</span>",en:"The writer was the store's own copywriter. His wife died of cancer months in. He kept writing. Later, they gave him the rights.",cam:"بالا تا ارتفاع ویترین، حرکت به راست کنار کتابچه‌ها به دفترِ نیم‌بُرش، نزدیک‌شدن آرام به ماشین تحریر. سه کارت: ۲ / ۲٫۵ / ۲ ثانیه.",snd:"ماشین تحریر؛ زیر کارت دوم ۱٫۵ ثانیه سکوت",tag:"NPR"},
+ {t:"18.5–23",cx:760,cy:345,z:1.2,fa:"میشلن لاستیک می‌فروخت. به راننده‌ها یک راهنمای سفرِ <em>مجانی</em> داد.<span class=\"s2\">رانندگیِ بیشتر، لاستیکِ بیشتر.</span>",en:"Michelin sold tyres. So it gave drivers a free travel guide. More driving, more tyres.",cam:"نورِ چراغ از گوشه‌ی دیوار آجری روی برف می‌ریزد و دوربین با آن به راست می‌رود؛ ماشین آرام جلو می‌آید و نورِ چراغ‌هایش به راست روی لاستیک‌ها می‌چرخد.",snd:"موتورِ قدیمی",tag:"France, 1900"},
+ {t:"23–27",cx:1040,cy:470,z:2.4,fa:"می‌گویند آندره میشلن یک روز راهنماهایش را <em>زیرِ پایه‌ی میزِ</em> یک لاستیک‌فروشی دید.",en:"The story goes, André Michelin found them propping up a workbench in a tyre shop.",cam:"نزدیک‌شدن به پایه‌ی کوتاهِ میزِ کار که روی چند راهنمای قرمز ایستاده (لایه‌ی جدا).",snd:"تقِ چوب",tag:"MICHELIN Guide"},
+ {t:"27–33",cx:1030,cy:395,z:2.0,ov:'<div class="ov tick">7 F ✦</div>',fa:"۱۹۲۰: هفت فرانک.<span class=\"s2\">«آدم فقط به چیزی که برایش پول داده واقعاً احترام می‌گذارد.»</span><span class=\"s2\">بعد، <em>ستاره‌ها</em> آمدند.</span>",en:"From 1920, it cost seven francs. “Man only truly respects what he pays for.” Then came the stars.",cam:"بالا رفتن تا روی میز: یک راهنمای تمیز، برچسبِ 7 F، بعد یک برقِ ساده (نه نشانِ ستاره‌ی میشلن).",snd:"سکه، یک زنگِ ریز",tag:"MICHELIN Guide"},
+ {t:"33–38",cx:1325,cy:265,z:2.0,fa:"یک مهمانیِ شکار. بحث: سریع‌ترین پرنده‌ی شکارِ اروپا؟<span class=\"s2\">مدیرِ آبجوسازیِ گینس حساب کرد: هر شب، در <em>۸۱٬۴۰۰ میخانه</em>، بحث‌هایی مثلِ همین.</span>",en:"A hunting party, an argument: Europe's fastest game bird? Guinness's boss figured pubs had arguments like that every night. (On screen: 81,400 pubs of Britain and Ireland.)",cam:"حرکت به راست به میخانه‌ی نیم‌بُرش و نزدیک‌شدن آرام به پرنده‌ی سلیم زیر گنبد شیشه‌ای.",snd:"همهمه‌ی میخانه",tag:"Ireland, 1951"},
+ {t:"38–42.5",cx:1265,cy:390,z:2.0,ov:'<div class="ov tick">150M+</div>',fa:"گینس کتابِ جواب‌ها را مجانی به میخانه‌ها داد.<span class=\"s2\">مردم <em>می‌دزدیدندش</em>. پس شروع کردند به فروختنش.</span>",en:"So Guinness gave pubs a free book of answers. People stole it. So they started selling it.",cam:"پایین آمدن تا کتابِ زنجیرشده به میز و یک زنجیرِ پاره کنارش؛ یک ورق روی صفحه‌ی سفید.",snd:"جرینگِ زنجیر، ورق",tag:"Guinness World Records"},
+ {t:"42.5–46.5",cx:1462,cy:360,z:1.3,fa:"بهترین تبلیغ‌ها شبیهِ تبلیغ نیستند.<span class=\"s2\">برندِ شما چه چیزی می‌دهد که مردم <em>نگهش دارند</em>؟</span>",en:"The best ads don't feel like ads. What would people keep from yours?",cam:"حرکت به راست و نزدیک‌شدن آرام به پنجره‌ی خالیِ teal؛ نور قرمزِ اول در شیشه‌اش افتاده.",snd:"فقط پدِ گرم",tag:""},
+ {t:"46.5–49.5",cx:1350,cy:336,z:1.0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن با کمی بالا رفتن تا نیمه‌ی راستِ میخانه و پنجره‌ی teal (x≈1160–1540)؛ بازتابِ قرمز در شیشه می‌ماند؛ فقط لوگوی تو.",snd:"ضربه‌ی نرم، سکوت",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W*2.6/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>
