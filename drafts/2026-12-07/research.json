@@ -1,0 +1,353 @@
+{
+ "date": "2026-12-07",
+ "run": "stage 1 evening",
+ "retrieved": "2026-12-06T17:00Z/21:00Z (Asia/Dubai evening run; WebFetch stored-copy timestamps noted where given)",
+ "scoring_rule": "README 2026-11-11: trend 25, recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5 (estimates)",
+ "candidates": [
+  {
+   "id": "C1",
+   "title": "Warren Buffett dies at 96; his 'dream business' was See's Candies ($25M in 1972 → $1.35B pre-tax by 2007), 'See's Candies means getting kissed'",
+   "topic_type": 3,
+   "class": "breaking + hidden_gem",
+   "sources": [
+    {
+     "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+     "publisher": "Fox Business",
+     "date": "2026-12-01",
+     "claim": "Buffett died 1 Dec 2026 aged 96; Berkshire announced it",
+     "retrieved": "2026-12-06 (stored copy 03:50 UTC)"
+    },
+    {
+     "url": "https://www.coca-colacompany.com/media-center/Warren-Buffett-1930-2026",
+     "publisher": "The Coca-Cola Company",
+     "date": "2026-12-01",
+     "claim": "23M shares bought 1988-89; never sold a share; ~400M shares; five cans a day",
+     "retrieved": "2026-12-06"
+    },
+    {
+     "url": "https://swap.stanford.edu/was/20151211033644mp_/http://www.berkshirehathaway.com/letters/2014ltr.pdf",
+     "publisher": "Berkshire Hathaway 2014 letter (Stanford web archive)",
+     "date": "2015-02-28",
+     "claim": "family wanted $30M; Buffett didn't want to pay more than $25M; 'misguided caution could have scuttled'; 'wonderful businesses at fair prices'",
+     "retrieved": "2026-12-06"
+    },
+    {
+     "url": "https://theinvestmentsblog.blogspot.com/2009/09/sees-candy.html",
+     "publisher": "verbatim quote of Berkshire 2007 letter",
+     "date": "2008-02 (letter)",
+     "claim": "bought for $25M; pre-tax earnings since $1.35B; used to buy other businesses",
+     "retrieved": "2026-12-06 (stored copy 2026-12-05 21:39 UTC)"
+    },
+    {
+     "url": "https://www.thewealthadvisor.com/article/warren-buffett-loves-using-valentines-day-explain-why-sees-candies-his-dream-business",
+     "publisher": "The Wealth Advisor (Business Insider)",
+     "date": "undated republication",
+     "claim": "'dream business'; 'See's Candies means getting kissed' (1998); 'I took the low bid' (2017); 'raise the price of the boxes tomorrow' (HBO); <$2/lb in 1972",
+     "retrieved": "2026-12-06"
+    },
+    {
+     "url": "https://www.entrepreneur.com/business-news/on-valentines-day-warren-buffet-explains-why-sees-candy-is/346391",
+     "publisher": "Entrepreneur (Business Insider)",
+     "date": "2020-02-14",
+     "claim": "same quotes and sources",
+     "retrieved": "2026-12-06"
+    },
+    {
+     "url": "https://www.sees.com/boxed-chocolates/200339.html",
+     "publisher": "See's Candies (official)",
+     "date": "2026-12-06",
+     "claim": "Assorted Chocolates 1 lb box $34.00",
+     "retrieved": "2026-12-06"
+    },
+    {
+     "url": "https://www.merca20.com/?p=12623016",
+     "publisher": "Merca2.0",
+     "date": "2026-12-01/02",
+     "claim": "marketing press framed Buffett's death through the See's brand-value lesson (virality/coverage evidence)",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "Global coverage of the death (Fox Business, NPR, Benzinga, Particle lists 7 outlets, The Coca-Cola Company tribute); Virlo TikTok/IG trending 5 Dec: 'Warren Buffett dies at 96' 56K views/hour rising (estimate source: virlo.ai). Marketing press already uses the See's angle (Merca2.0).",
+   "scores": {
+    "trend": 21,
+    "recognition": 18,
+    "curiosity": 13,
+    "story": 14,
+    "freshness": 8,
+    "lesson": 10,
+    "verifiability": 5,
+    "total": 89
+   },
+   "note": "scores are estimates"
+  },
+  {
+   "id": "C2",
+   "title": "Specsavers 'human glasses rack' at Westfield for Black Friday",
+   "topic_type": 2,
+   "class": "emerging",
+   "sources": [
+    {
+     "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-172",
+     "publisher": "Famous Campaigns",
+     "date": "2026-12-03",
+     "claim": "25 people as a glasses rack; shoppers lift frames off them",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "single trade newsletter, no reach numbers",
+   "scores": {
+    "trend": 10,
+    "recognition": 12,
+    "curiosity": 12,
+    "story": 11,
+    "freshness": 9,
+    "lesson": 7,
+    "verifiability": 4,
+    "total": 65
+   }
+  },
+  {
+   "id": "C3",
+   "title": "Decathlon turns gear smashed in Milan riots into kintsugi art ('The Restored Collection')",
+   "topic_type": 2,
+   "class": "emerging",
+   "sources": [
+    {
+     "url": "https://www.sgieurope.com/retail/gold-in-the-cracks-broken-decathlon-gear-becomes-art/124556.article",
+     "publisher": "SGI Europe",
+     "date": "2026-12 (show 1-9 Dec)",
+     "claim": "ten damaged items repaired with gold seams, auctioned for a local club gym; Decathlon adds €50,000",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "trade press only (SGI Europe, Famous Campaigns, Reason Why, Ads of the World)",
+   "scores": {
+    "trend": 11,
+    "recognition": 14,
+    "curiosity": 13,
+    "story": 13,
+    "freshness": 10,
+    "lesson": 8,
+    "verifiability": 5,
+    "total": 74
+   },
+   "gate_note": "strong image and soul; weaker virality evidence; riots context risky"
+  },
+  {
+   "id": "C4",
+   "title": "Aldi 'PIB & MIX' pigs-in-blankets pick-and-mix counter, London 2 Dec",
+   "topic_type": 2,
+   "class": "emerging",
+   "sources": [
+    {
+     "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-172",
+     "publisher": "Famous Campaigns",
+     "date": "2026-12-03",
+     "claim": "free pick-and-mix of eight pigs-in-blankets varieties",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "none found",
+   "scores": {
+    "trend": 8,
+    "recognition": 13,
+    "curiosity": 9,
+    "story": 7,
+    "freshness": 10,
+    "lesson": 5,
+    "verifiability": 4,
+    "total": 56
+   },
+   "gate_note": "pork product: poor fit for much of the Persian audience"
+  },
+  {
+   "id": "C5",
+   "title": "Royal Mail 'We Deliver' — posties write what a postie delivers",
+   "topic_type": 2,
+   "class": "emerging",
+   "sources": [
+    {
+     "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-172",
+     "publisher": "Famous Campaigns",
+     "date": "2026-12-03",
+     "claim": "staff-written lines on billboards and lorries",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "none",
+   "scores": {
+    "trend": 6,
+    "recognition": 8,
+    "curiosity": 8,
+    "story": 10,
+    "freshness": 9,
+    "lesson": 8,
+    "verifiability": 4,
+    "total": 53
+   },
+   "gate_note": "UK-only recognition"
+  },
+  {
+   "id": "C6",
+   "title": "John Lewis 2026 Christmas ad backlash ('who approved this', 20x dislikes)",
+   "topic_type": 1,
+   "class": "breaking (Nov)",
+   "sources": [
+    {
+     "url": "https://www.primetimer.com/features/john-lewis-christmas-advert-2026-garners-whopping-20x-more-dislikes-than-likes-as-concept-sparks-online-backlash",
+     "publisher": "Primetimer",
+     "date": "2026-11",
+     "claim": "20x more dislikes than likes",
+     "retrieved": "2026-12-06 (search result only, not fetched)"
+    }
+   ],
+   "virality_evidence": "multiple UK outlets",
+   "scores": {
+    "trend": 20,
+    "recognition": 12,
+    "curiosity": 10,
+    "story": 12,
+    "freshness": 6,
+    "lesson": 8,
+    "verifiability": 3,
+    "total": 71
+   },
+   "gate_note": "REJECTED: already covered on 2026-12-01 (repeat)"
+  },
+  {
+   "id": "C7",
+   "title": "Coca-Cola's AI Christmas ad, third year",
+   "topic_type": 1,
+   "class": "breaking (Nov)",
+   "sources": [
+    {
+     "url": "https://korfdigital.com/blog/coca-cola-ai-christmas-ad-backlash-2026/",
+     "publisher": "Korf Digital",
+     "date": "2026-11",
+     "claim": "backlash returns",
+     "retrieved": "search result only"
+    }
+   ],
+   "scores": {
+    "total": 70
+   },
+   "gate_note": "REJECTED: repeat of 2026-12-01"
+  },
+  {
+   "id": "C8",
+   "title": "Spotify Wrapped 2026 and brand trendjacking",
+   "topic_type": 2,
+   "class": "breaking",
+   "sources": [
+    {
+     "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune",
+     "publisher": "Marketing-Interactive",
+     "date": "2026-12",
+     "claim": "brands riff on Wrapped",
+     "retrieved": "search result only"
+    }
+   ],
+   "scores": {
+    "total": 72
+   },
+   "gate_note": "REJECTED: repeat of 2026-11-30"
+  },
+  {
+   "id": "C9",
+   "title": "KitKat's stolen truck of 413,793 bars and the 'Stolen KitKat Tracker'",
+   "topic_type": 3,
+   "class": "evergreen (Mar 2026, Cannes winner)",
+   "sources": [
+    {
+     "url": "https://earlyandright.substack.com/p/2026-marketing-recap-the-machines",
+     "publisher": "Early and Right",
+     "date": "2026-12 (year recap)",
+     "claim": "413,793 bars vanished between Italy and Poland; tracker launched April 1; won at Cannes",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "virality_evidence": "year-end recaps name it the best marketing moment of 2026",
+   "scores": {
+    "trend": 12,
+    "recognition": 19,
+    "curiosity": 14,
+    "story": 14,
+    "freshness": 4,
+    "lesson": 9,
+    "verifiability": 4,
+    "total": 76
+   },
+   "gate_note": "strong runner-up; better saved for a year-in-review slot"
+  },
+  {
+   "id": "C10",
+   "title": "Converse pulls ad over racist-imagery claims",
+   "topic_type": 1,
+   "class": "stale (Sept 2026)",
+   "sources": [
+    {
+     "url": "https://www.wbur.org/news/2026/09/21/converse-apologizes-racist-image-ad-removed",
+     "publisher": "WBUR/AP",
+     "date": "2026-09-21",
+     "claim": "Converse apologised and pulled the ad",
+     "retrieved": "search result only"
+    }
+   ],
+   "scores": {
+    "total": 50
+   },
+   "gate_note": "REJECTED: outside 14-day window; brand-safety risk"
+  },
+  {
+   "id": "C11",
+   "title": "Pantone 2027 Aqua Splash",
+   "topic_type": 2,
+   "class": "breaking",
+   "sources": [
+    {
+     "url": "https://famouscampaigns.substack.com/p/the-best-campaigns-this-week-172",
+     "publisher": "Famous Campaigns",
+     "date": "2026-12-03",
+     "claim": "Pantone named Aqua Splash",
+     "retrieved": "2026-12-06"
+    }
+   ],
+   "scores": {
+    "total": 70
+   },
+   "gate_note": "REJECTED: repeat of 2026-12-03"
+  },
+  {
+   "id": "C12",
+   "title": "Jaguar rebrand two years on (Type 01 reveal)",
+   "topic_type": 1,
+   "class": "evergreen controversy",
+   "sources": [
+    {
+     "url": "https://www.inc.com/connor-jewiss/jaguar-needs-new-buyers-for-its-130500-ev-is-its-controversial-rebrand-on-track-to-pay-off/91444676",
+     "publisher": "Inc.",
+     "date": "2026",
+     "claim": "Jaguar needs buyers for $130,500 EV",
+     "retrieved": "search result only"
+    }
+   ],
+   "scores": {
+    "total": 62
+   },
+   "gate_note": "over-covered, no fresh twist"
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "C1 is the only candidate where every on-screen number and quote traces to a primary source (Berkshire letters, sees.com, Coca-Cola's own page) or to one consistent secondary quoting chain (Business Insider). Unverified: whether the See's lesson caused the Coke purchase — kept off screen.",
+  "audience_psychology": "Buffett is a household name for Persian finance/business Instagram and internationally; the death is a shared moment; 'a box of chocolates means getting kissed' and his 'low bid' joke give warmth and humour; the $5M near miss gives tension.",
+  "brand_fit": "Pure brand strategy: brand = feeling = pricing power; directly usable by small-business owners ('what would your brand say as a gift?')."
+ },
+ "gates": {
+  "brand_fit": "C1 pass (branding/brand value); C4 fail (pork product for Persian audience); C10 fail (brand safety, stale)",
+  "story": "C1: strongest tension (most rational investor built his favourite business on an emotion) + most concrete image (a white gift box with a ribbon)",
+  "interesting": "C1 one line: 'Warren Buffett's dream business was a box of chocolates.' Payload: $25M → $1.35B pre-tax; 'See's Candies means getting kissed'. Not Bland (surprising), not Random (one object), not Confusing (one idea).",
+  "repeat_check": "last 7 days: Wrapped, Coca-Cola/John Lewis Christmas, GTA VI, Pantone, showing the hands, The Ordinary/REI, Rudolph/Michelin/Guinness — C1 is new",
+  "rotation": "types: 12-04 2, 12-05 2, 12-06 3 → 12-07 type 3 is allowed (max two in a row). No fresh type-1 controversy passed the brand/recognition gates tonight."
+ },
+ "pick": "C1"
+}

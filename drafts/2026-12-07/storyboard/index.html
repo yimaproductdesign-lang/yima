@@ -1,0 +1,189 @@
+<title>Buffett Chocolate Box</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;height:260px;aspect-ratio:1584/672}
+.route img{display:block;height:100%;width:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · Buffett + See's Candies + Coca-Cola · 49 s · one take · red team: FIX → FIX (mechanical), all fixes applied</div>
+  <h1>کسب‌وکارِ رؤیاییِ وارن بافت: یک جعبه شکلات<span>Buffett's dream business was a box of chocolates</span></h1>
+  <p class="log">وارن بافت، که اول دسامبر در ۹۶ سالگی درگذشت، «سیز کندیز» را «کسب‌وکارِ رؤیایی‌اش» می‌دانست؛ ولی نزدیک بود سرِ ۵ میلیون دلار از دستش بدهد. سیز به او نشان داد مردم شکلات نمی‌خرند، بوسه می‌خرند؛ و حسی که برند می‌سازد اجازه‌ی بالا بردنِ قیمت را می‌دهد. ۲۵ میلیون دلار تا ۲۰۰۷ شد ۱٫۳۵ میلیارد دلار سودِ پیش از مالیات.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · یک ردیف اتاقِ مینیاتوری در شب، از چپ به راست؛ بی‌برش</span>
+    <span class="chip"><b>تنش</b> · منطقی‌ترین سرمایه‌گذارِ دنیا، کسب‌وکارِ محبوبش را روی یک حس ساخت</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده (≈۱۲۸ کلمه) · حال‌وهوا: reflective</span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a candy-shop counter with a white gift box and a red ribbon under a warm lamp, a 1970s office with a green desk lamp and a folded card, a hallway with a door ajar and a gift box with a red rose, a candy-shop wall with a blank chalkboard, glass jars and white boxes, an old steel safe with coins under a copper pipe, crates of clear unlabelled bottles, and an empty window with one teal bulb over a white cube."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکز هر قاب. شروع روی جعبه‌ی سفیدِ پیشخوان (۱)، بعد فقط به راست: میزِ ۱۹۷۲، درِ نیمه‌باز با جعبه و گلِ سرخ، تخته‌سیاهِ قیمت، گاوصندوق، جعبه‌های بطری و در آخر ویترینِ خالیِ teal که روبانِ قرمز رویش می‌افتد. تصویر با هوش مصنوعی ساخته شده و فقط ۶۷۲ پیکسل ارتفاع دارد؛ در ساخت هر اتاق جدا با کیفیت بالا ساخته می‌شود، لوله‌ی مسی و ناودانِ سکه‌ها نقاشی می‌شود و بالا و پایینِ صحنه برای عقب‌کشیدنِ آخر گسترش پیدا می‌کند.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–9 s</b>غافلگیری و گره: کسب‌وکارِ رؤیایی‌اش شکلات بود؛ نزدیک بود سرِ ۵ میلیون از دستش برود</div>
+  <div><b>9–14 s</b>تعلیق و آسودگی: «احتیاطِ بی‌جا»؛ فروشنده‌ها ۲۵ را قبول کردند</div>
+  <div><b>14–23.5 s</b>گرما و خنده: «سیز یعنی بوسه گرفتن»؛ شوخیِ ولنتاینِ خودش</div>
+  <div><b>23.5–40 s</b>«آها» و حیرت: قیمت بالا می‌رود و مردم باز می‌خرند؛ ۲۵ میلیون، ۱٫۳۵ میلیارد؛ کوکاکولا</div>
+  <div><b>40–49 s</b>چرخش به شما: اگر برندتان را هدیه بدهند، چه می‌گوید؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Retention</td><td>5</td><td class="up">6 → 8*</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>5</td><td class="up">7 → 8*</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td class="up">8 → 9*</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">FIX (mechanical)</td></tr></table>
+    <p class="cap">* امتیازی که ردتیم پس از اصلاح‌های دور دوم پیش‌بینی کرد؛ همه‌ی آن اصلاح‌ها انجام شده (v2.1): متنِ گوینده‌ی انگلیسی ≈۱۲۸ کلمه، سکه‌ها سرازیری، صاحبِ فروشنده «خانواده» و نه شرکت.</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب خودش را در ۴ ثانیه می‌بست ← حلقه‌ی باز: «…یک جعبه شکلات. و ممکن بود سرِ ۵ میلیون دلار از دستش برود.» تاریخِ ۱۹۳۰–۲۰۲۶ یک خطِ ساده، نه برچسبِ هدیه.</li>
+      <li>نقل‌قول‌ها دقیق شدند: «احتیاطِ بی‌جا می‌توانست خرابش کند»، شوخیِ «ارزان‌ترین پیشنهاد» به اسمِ خودِ بافت، «قیمتِ جعبه‌ها».</li>
+      <li>منطقِ پایان غلط بود (بافت حس نمی‌خرید، مشتری‌ها می‌خریدند) ← «مردم سیز را برای شکلاتش نمی‌خریدند؛ برای بوسه می‌خریدند.»</li>
+      <li>«سودِ پیش از مالیات» به فارسی اضافه شد؛ «برکشایر» هیچ‌وقت سهم کوکا را نفروخت؛ هیچ ادعایی که پولِ سیز کوکا را خرید.</li>
+      <li>پل‌ها: فیشِ صندوق، خودکاری که می‌غلتد، گلبرگی در باد، سکه‌ها در ناودان، روشن‌شدنِ لامپِ teal.</li>
+      <li>متنِ گوینده‌ی انگلیسی از ≈۱۶۸ به ≈۱۲۸ کلمه؛ تخته‌سیاه و مهرِ سال‌ها برای ریل انگلیسی جدا به انگلیسی.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>همه‌ی اصلاح‌ها را پذیرفتم؛ هیچ‌کدام با قانون‌های تو تضاد نداشت. جمله‌ی پایانی ثابت «برای من بنویسید.» ماند.</li>
+      <li>اینکه «قاعده‌ی کسب‌وکارِ عالی با قیمتِ منصفانه» را چارلی مانگر به او یاد داد، و تورم (مقایسه‌ی ۱۹۷۲ و امروز اسمی است) در کپشن می‌آید.</li>
+      <li>درگذشتِ بافت فقط یک بار و ساده گفته می‌شود؛ شوخی‌ها مالِ خودِ اوست.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>درگذشت، ۱ دسامبر ۲۰۲۶، ۹۶ سالگی: Fox Business؛ صفحه‌ی بزرگداشتِ The Coca-Cola Company</li>
+      <li>۳۰ میلیون خواستند، بافت «نمی‌خواست بیشتر از ۲۵ میلیون بدهد»؛ «احتیاطِ بی‌جای من می‌توانست…»؛ «کسب‌وکارِ عالی با قیمتِ منصفانه»: نامه‌ی ۲۰۱۴ برکشایر به سهام‌داران</li>
+      <li>۲۵ میلیون دلار در ۱۹۷۲؛ ۱٫۳۵ میلیارد دلار سودِ پیش از مالیات تا ۲۰۰۷؛ صرفِ خریدِ کسب‌وکارهای دیگر: نامه‌ی ۲۰۰۷ برکشایر</li>
+      <li>«کسب‌وکارِ رؤیایی»، «سیز کندیز یعنی بوسه گرفتن» (۱۹۹۸)، «ارزان‌ترین پیشنهاد» (۲۰۱۷)، «قیمتِ جعبه‌ها را فردا…» (مستندِ HBO)، زیرِ ۲ دلار برای هر پوند در ۱۹۷۲: Business Insider (بازنشر در The Wealth Advisor و Entrepreneur)</li>
+      <li>جعبه‌ی یک‌پوندیِ Assorted Chocolates، ۳۴ دلار: sees.com (۶ دسامبر ۲۰۲۶)</li>
+      <li>خریدِ کوکاکولا ۱۹۸۸–۸۹، هرگز فروخته نشد، حدود ۴۰۰ میلیون سهم: The Coca-Cola Company</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ چهره یا شبیه‌سازیِ بافت و مانگر؛ هیچ آدمی در صحنه.</li>
+      <li>نه لوگو و نه طراحیِ جعبه‌ی سیز: جعبه‌ی سفیدِ ساده با روبانِ قرمزِ ساده.</li>
+      <li>نه لوگو، نه قرمز، نه خط و نه بطریِ موج‌دارِ کوکاکولا؛ فقط بطری‌های صاف و شفافِ بی‌برچسب؛ هیچ قرمزی نزدیکِ بطری‌ها.</li>
+      <li>نه لوگوی برکشایر؛ لوگوی آخر فقط لوگوی تو.</li>
+      <li>صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image) و در کپشن گفته می‌شود.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–4.5",cx:172,cy:365,z:2.6,fa:"کسب‌وکارِ رؤیاییِ وارن بافت؟ یک جعبه <em>شکلات</em>.<span class=\"s2\">و ممکن بود سرِ <em>۵ میلیون دلار</em> از دستش برود.</span>",en:"Warren Buffett's dream business? A box of chocolates. And he could have lost it over $5 million.",cam:"از فریم اول در حرکت: نمای نزدیکِ جعبه‌ی سفید؛ روبان شل می‌شود و درِ جعبه کمی بالا می‌آید و نورِ گرم بیرون می‌زند؛ عقب‌کشیدنِ آرام. خطِ کوچک: «وارن بافت ۱۹۳۰–۲۰۲۶».",snd:"لغزیدنِ روبان، یک نتِ پیانو",tag:"Warren Buffett, 1930–2026"},
+ {t:"4.5–9",cx:400,cy:375,z:2.2,fa:"۱۹۷۲. صاحبانِ سیز کندیز، یک شکلات‌سازیِ آمریکایی، <em>۳۰ میلیون</em> دلار می‌خواستند.<span class=\"s2\">بافت نمی‌خواست بیشتر از ۲۵ میلیون بدهد.</span>",en:"1972. The family that owned See's Candies, an American candy company, wanted $30 million. Buffett didn't want to pay more than 25.",cam:"صندوقِ پشتِ پیشخوان یک فیش بیرون می‌دهد؛ دوربین با آن به راست تا میزِ ۱۹۷۲ می‌رود و روی کارتِ تاشده نزدیک می‌شود.",snd:"زنگِ صندوق، خش‌خشِ خودکار",tag:"1972"},
+ {t:"9–14",cx:405,cy:392,z:2.9,fa:"بعدها نوشت احتیاطِ بی‌جایش می‌توانست این معامله را <em>خراب کند</em>.<span class=\"s2\">(مکث) فروشنده‌ها همان ۲۵ میلیون را قبول کردند.</span>",en:"He later wrote that his \"misguided caution could have scuttled\" it. The sellers took the 25.",cam:"نزدیک‌تر به کارت؛ مکث؛ کارت می‌افتد و خودکار از میز می‌غلتد و روی زمین به راست می‌رود.",snd:"۱ ثانیه سکوت، تقِ نرم، غلتیدنِ خودکار",tag:"Berkshire letter, 2014"},
+ {t:"14–18.5",cx:615,cy:380,z:2.3,fa:"چرا این‌قدر دوستش داشت؟<span class=\"s2\">خودش گفت: «سیز کندیز یعنی <em>بوسه گرفتن</em>.»</span>",en:"Why did he love it? His words: \"See's Candies means getting kissed.\"",cam:"دنبالِ خودکار به راست از کنارِ ستون؛ در کمی بیشتر باز می‌شود؛ نزدیک‌شدنِ آرام به جعبه و گلِ سرخ کنارِ در.",snd:"قژقژِ در، ضربانِ گرمِ آرام",tag:"1998"},
+ {t:"18.5–23.5",cx:650,cy:370,z:1.9,fa:"شوخیِ خودش: روزِ ولنتاین هیچ‌کس نمی‌گوید:<span class=\"s2\">«عزیزم، این هم جعبه‌ی شکلات؛ <em>ارزان‌ترین پیشنهاد</em> را قبول کردم.»</span>",en:"His joke: on Valentine's, nobody says, \"Here's a box of candy, honey. I took the low bid.\"",cam:"مکث روی جعبه و گل؛ باد از درِ باز یک گلبرگ را برمی‌دارد و به راست می‌برد.",snd:"زنگِ ریز",tag:"2017"},
+ {t:"23.5–29.5",cx:843,cy:250,z:2.0,ov:'<div class="ov tick">$2 → $34</div>',fa:"بافت: «می‌توانیم همین فردا قیمتِ جعبه‌ها را بالا ببریم؛<span class=\"s2\">باز <em>همان جعبه</em> را می‌خرید.»</span>",en:"Chalk: 1972: under $2 a pound → Today: $34 for a one-lb box. On screen: \"We could raise the price of the boxes tomorrow and you'll buy the same box.\"",cam:"دنبالِ گلبرگ تا ظرفِ گچِ تخته‌سیاه؛ بالا رفتن تا تخته؛ گچ خودش می‌نویسد: «۱۹۷۲: زیرِ ۲ دلار برای هر پوند» ← «امروز: ۳۴ دلار، جعبه‌ی یک‌پوندی».",snd:"تقِ گچ",tag:"sees.com"},
+ {t:"29.5–34.5",cx:1035,cy:405,z:1.9,fa:"۲۵ میلیون دلار پرداخت.<span class=\"s2\">تا ۲۰۰۷، <em>۱٫۳۵ میلیارد</em> دلار سودِ پیش از مالیات داده بود.</span>",en:"He paid $25 million. By 2007 it had earned $1.35 billion before tax, cash Berkshire used to buy other businesses.",cam:"سکه‌ها از لبه‌ی ظرفِ گچ در ناودانی سرازیر می‌شوند که از ستون رد می‌شود و روی گاوصندوقِ باز می‌ریزد؛ نزدیک‌شدن.",snd:"غلتیدن و نشستنِ سکه‌ها",tag:"Berkshire letter, 2007"},
+ {t:"34.5–40",cx:1250,cy:400,z:1.8,fa:"قاعده‌ی تازه‌اش: <em>کسب‌وکارِ عالی</em>، با قیمتِ منصفانه.<span class=\"s2\">۱۶ سال بعد، <em>کوکاکولا</em>. برکشایر هیچ‌وقت حتی یک سهمش را نفروخت.</span>",en:"His new rule: wonderful businesses at fair prices. Sixteen years later: Coca-Cola. Berkshire never sold a share.",cam:"بالا تا لوله‌ی سقف: برقی فلزی (با صدای غلتیدن) در لوله به راست می‌رود، از زانویی رد می‌شود و پایین می‌آید؛ دوربین با آن تا جعبه‌های بطری. هیچ سکه‌ای کنارِ بطری‌ها بیرون نمی‌آید.",snd:"جرینگِ شیشه",tag:"1988"},
+ {t:"40–45.5",cx:1425,cy:385,z:2.0,fa:"مردم سیز را برای شکلاتش نمی‌خریدند؛ برای <em>بوسه</em> می‌خریدند.<span class=\"s2\">اگر کسی برندِ شما را هدیه بدهد، با آن چه <em>می‌گوید</em>؟</span>",en:"People didn't buy See's for the chocolate. They bought the kiss. If someone gave your brand as a gift, what would it say?",cam:"لامپِ teal چشمک می‌زند و روشن می‌شود؛ حرکت به راست و نزدیک‌شدن به مکعبِ سفید؛ یک روبانِ قرمز رویش می‌افتد.",snd:"وزوزِ لامپ، فقط پد",tag:""},
+ {t:"45.5–49",cx:792,cy:336,z:0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن با کمی بالا رفتن تا کلِ ردیف در قاب باشد: جعبه‌ی گرم در چپ، مکعبِ روبان‌دار در راست؛ بالا و پایینِ صحنه گسترش‌یافته برای متن و لوگو؛ فقط لوگوی تو.",snd:"ضربه‌ی نرم، سکوت",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>

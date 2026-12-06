@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-07",
+ "T": {
+  "topic_fa": "کسب‌وکارِ رؤیاییِ وارن بافت یک جعبه شکلات بود: سیز کندیز، ۲۵ میلیون دلار در ۱۹۷۲، ۱٫۳۵ میلیارد دلار سودِ پیش از مالیات تا ۲۰۰۷؛ «سیز کندیز یعنی بوسه گرفتن»",
+  "topic_en": "Warren Buffett (died 1 Dec 2026, aged 96) called See's Candies his dream business: he nearly lost it over $5M in 1972, paid $25M, and it earned $1.35B before tax by 2007. 'See's Candies means getting kissed.' Sixteen years later Berkshire bought Coca-Cola and never sold a share",
+  "topic_type": 3,
+  "pillar": "brand strategy: emotional value and pricing power",
+  "central_tension_fa": "منطقی‌ترین سرمایه‌گذارِ دنیا، کسب‌وکارِ محبوبش را روی یک حس ساخت.",
+  "central_tension_en": "The world's most rational investor built his favourite business on an emotion.",
+  "working_hook_fa": "کسب‌وکارِ رؤیاییِ وارن بافت؟ یک جعبه شکلات. و ممکن بود سرِ ۵ میلیون دلار از دستش برود.",
+  "working_hook_en": "Warren Buffett's dream business? A box of chocolates. And he could have lost it over $5 million.",
+  "one_line_simple_fa": "مردم سیز را برای شکلاتش نمی‌خریدند؛ برای بوسه می‌خریدند.",
+  "one_line_simple_en": "People didn't buy See's for the chocolate. They bought the kiss.",
+  "key_sources": [
+   {
+    "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+    "publisher": "Fox Business",
+    "date": "2026-12-01",
+    "claim": "Buffett died 1 Dec 2026 aged 96; Berkshire announced it"
+   },
+   {
+    "url": "https://www.coca-colacompany.com/media-center/Warren-Buffett-1930-2026",
+    "publisher": "The Coca-Cola Company",
+    "date": "2026-12-01",
+    "claim": "23M shares bought 1988-89; never sold a share; ~400M shares; five cans a day"
+   },
+   {
+    "url": "https://swap.stanford.edu/was/20151211033644mp_/http://www.berkshirehathaway.com/letters/2014ltr.pdf",
+    "publisher": "Berkshire Hathaway 2014 letter (Stanford web archive)",
+    "date": "2015-02-28",
+    "claim": "family wanted $30M; Buffett didn't want to pay more than $25M; 'misguided caution could have scuttled'; 'wonderful businesses at fair prices'"
+   },
+   {
+    "url": "https://theinvestmentsblog.blogspot.com/2009/09/sees-candy.html",
+    "publisher": "verbatim quote of Berkshire 2007 letter",
+    "date": "2008-02 (letter)",
+    "claim": "bought for $25M; pre-tax earnings since $1.35B; used to buy other businesses"
+   },
+   {
+    "url": "https://www.thewealthadvisor.com/article/warren-buffett-loves-using-valentines-day-explain-why-sees-candies-his-dream-business",
+    "publisher": "The Wealth Advisor (Business Insider)",
+    "date": "undated republication",
+    "claim": "'dream business'; 'See's Candies means getting kissed' (1998); 'I took the low bid' (2017); 'raise the price of the boxes tomorrow' (HBO); <$2/lb in 1972"
+   },
+   {
+    "url": "https://www.entrepreneur.com/business-news/on-valentines-day-warren-buffet-explains-why-sees-candy-is/346391",
+    "publisher": "Entrepreneur (Business Insider)",
+    "date": "2020-02-14",
+    "claim": "same quotes and sources"
+   },
+   {
+    "url": "https://www.sees.com/boxed-chocolates/200339.html",
+    "publisher": "See's Candies (official)",
+    "date": "2026-12-06",
+    "claim": "Assorted Chocolates 1 lb box $34.00"
+   },
+   {
+    "url": "https://www.merca20.com/?p=12623016",
+    "publisher": "Merca2.0",
+    "date": "2026-12-01/02",
+    "claim": "marketing press framed Buffett's death through the See's brand-value lesson (virality/coverage evidence)"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Acknowledge the death once, plainly (date line + caption); humour only in his own words. No likeness of Buffett/Munger, no See's/Coca-Cola/Berkshire logos or trade dress (plain white box, clear straight unlabelled bottles, no red near bottles). On screen: 'Berkshire never sold a share'; no claim that See's cash or See's lesson bought Coke. Caption: Munger said $30M was fair and pushed the 'wonderful businesses at fair prices' rule; 1972 vs today prices are nominal; set is AI-generated. Never name the UAE/Dubai.",
+  "storyboard_url": "https://claude.ai/artifact/SSxnnJckWtdteqAk5GghtJ",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "عکسِ رسمیِ جعبه‌ی یک‌پوندیِ «Assorted Chocolates» سیز کندیز از سایتِ خودِ برند",
+    "page_url": "https://www.sees.com/boxed-chocolates/200339.html",
+    "image_url": "https://www.sees.com/on/demandware.static/-/Sites-sees-catalog/default/dwda2a6414/images/year-round/assorted-chocolates-1lb-red-wrap.jpg",
+    "frame": "6 (price on the chalkboard; framed real product beside the chalk) and caption"
+   },
+   {
+    "id": "T-b",
+    "description": "اسکرین‌شاتِ بندِ «سیز» در نامه‌ی ۲۰۱۴ برکشایر (جمله‌های «۳۰ میلیون… ۲۵ میلیون» و «misguided caution could have scuttled»)",
+    "page_url": "https://swap.stanford.edu/was/20151211033644mp_/http://www.berkshirehathaway.com/letters/2014ltr.pdf",
+    "image_url": "",
+    "frame": "2-3 (the folded card on the 1972 desk becomes the real letter excerpt)"
+   }
+  ]
+ }
+}
