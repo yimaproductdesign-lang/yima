@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-10",
+ "T": {
+  "topic_fa": "ایرفرانس-کی‌ال‌ام برای شرکتِ مادرش اسمِ «Aravel» را اعلام کرد و اینترنت در آن «a ravel» یعنی کلافِ سردرگم شنید؛ ولی مسافر به‌سختی آن را می‌بیند. ۱۹۸۷ مادرِ یونایتد شد «اَلِجیس»، مسخره شد و حدود یک سال بعد برگشت.",
+  "topic_en": "Air France-KLM announced 'Aravel' as its new group name and the internet heard 'a ravel', a tangle; but passengers will barely see it. In 1987 United's parent became Allegis, was mocked ('Isn't that a new disease?') and was gone about a year later, at $8M+.",
+  "topic_type": 1,
+  "pillar": "brand architecture: parent name vs consumer brand",
+  "central_tension_fa": "همه به اسمی می‌خندند که مسافر به‌سختی می‌بیند.",
+  "central_tension_en": "Everyone's laughing at a name passengers will barely see.",
+  "working_hook_fa": "اسمِ تازه‌ی ایرفرانس-کی‌ال‌ام: Aravel. انگلیسی‌زبان‌ها خواندند: a ravel؛ یعنی کلافِ سردرگم.",
+  "working_hook_en": "Air France-KLM's new group name: Aravel. The internet read it as 'a ravel'. A tangle.",
+  "one_line_simple_fa": "اسم سوژه‌ی خنده شد؛ ولی مشکل نقشه بود.",
+  "one_line_simple_en": "The name was the punchline. The plan was the problem.",
+  "key_sources": [
+   {
+    "url": "https://runwaygirlnetwork.com/2026/12/press-release-air-france-klm-opens-new-era-as-aravel-group/",
+    "publisher": "Aravel Group press release (Runway Girl Network)",
+    "date": "2026-12-03",
+    "claim": "name, Art of Travel, Caravelle 1959 (Air France + SAS), airline brands retained, identity for financial/institutional/internal use, SAS from 2027 subject to approval; 103M customers 2025"
+   },
+   {
+    "url": "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning",
+    "publisher": "Creative Bloq",
+    "date": "2026-12-08",
+    "claim": "'Everyone's laughing'; a ravel = tangle; X reply 'A ravel. You're sure about that?'; hair care/detergent comparisons; Allegis comparison"
+   },
+   {
+    "url": "https://www.paddleyourownkanoo.com/2026/12/04/one-of-europes-largest-airline-groups-has-just-had-a-major-rebrand-and-avgeeks-are-very-divided/",
+    "publisher": "Paddle Your Own Kanoo",
+    "date": "2026-12-04",
+    "claim": "avgeeks divided; small group logo on aircraft only; rollout 2027; AGM vote April 2027"
+   },
+   {
+    "url": "https://crankyflier.com/2026/12/07/air-france-klm-to-aravel-a-rebranding-i-can-get-behind/",
+    "publisher": "Cranky Flier",
+    "date": "2026-12-07",
+    "claim": "far lower-cost and lower-impact: only holding company renamed"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/UAL_Corporation",
+    "publisher": "Wikipedia",
+    "date": "retrieved 2026-12-09",
+    "claim": "30 Apr 1987 → 26 May 1988; non-airline units sold"
+   },
+   {
+    "url": "https://proof.csmonitor.com/1987/0611/falle.html",
+    "publisher": "Christian Science Monitor",
+    "date": "1987-06-11",
+    "claim": "integrated travel company with Hilton, Westin, Hertz; Ferris resigned"
+   },
+   {
+    "url": "https://www.slate.com/articles/arts/the_motley_fool/1997/07/you_name_it.html",
+    "publisher": "Slate (Motley Fool)",
+    "date": "1997-07",
+    "claim": ">$8M there and back; 'Isn't that a new disease?'; about a year"
+   }
+  ],
+  "music_mood": "dark",
+  "framing_note": "Do not predict Aravel's fate; Aravel is a holding-company name (legal change at April 2027 AGM), airline brands unchanged, small group logo on aircraft. Fairness line contrasts it with Allegis. No AI-drawn logos or liveries; the official Aravel sign only from the owner's upload. Never name the UAE/Dubai.",
+  "storyboard_url": "https://claude.ai/artifact/WNEHRygASxKwjBVnkzkA3g",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "نشانِ رسمیِ «A»ی آراول (حرفِ A، سفید)، از بیانیه‌ی رسمیِ گروه",
+    "page_url": "https://runwaygirlnetwork.com/2026/12/press-release-air-france-klm-opens-new-era-as-aravel-group/",
+    "image_url": "https://runwaygirlnetwork.com/wp-content/uploads/2026/12/26017669E_AF_brandSignARAVELgroup_whiteRGB-e1796318156528-1024x649.jpg",
+    "frame": "4 (boardroom, small framed sign)"
+   },
+   {
+    "id": "T-b",
+    "description": "لوگوی کاملِ Aravel Group روی زمینه‌ی آبی، از همان بیانیه",
+    "page_url": "https://runwaygirlnetwork.com/2026/12/press-release-air-france-klm-opens-new-era-as-aravel-group/",
+    "image_url": "https://runwaygirlnetwork.com/wp-content/uploads/2026/12/Logo-Frise-Fond_Bleu-1024x576.jpg",
+    "frame": "1 (split-flap board reveal) and the cover"
+   }
+  ]
+ }
+}

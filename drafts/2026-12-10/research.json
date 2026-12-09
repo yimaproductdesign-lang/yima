@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-10",
+ "run": "stage1_evening",
+ "retrieved": "2026-12-09 (Asia/Dubai evening)",
+ "scoring_rule": "README 2026-11-11: trend 25, recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5; subjective components are estimates",
+ "candidates": [
+  {
+   "id": "aravel",
+   "title": "Air France-KLM's holding company becomes 'Aravel Group'; internet mocks 'a ravel' (= tangle); airline brands unchanged",
+   "type": 1,
+   "classification": "breaking",
+   "event_date": "2026-12-03",
+   "sources": [
+    {
+     "url": "https://runwaygirlnetwork.com/2026/12/press-release-air-france-klm-opens-new-era-as-aravel-group/",
+     "publisher": "Aravel Group press release (Runway Girl Network)",
+     "date": "2026-12-03",
+     "claim": "name, Art of Travel, Caravelle 1959 (Air France + SAS), airline brands retained, identity for financial/institutional/internal use, SAS from 2027 subject to approval; 103M customers 2025"
+    },
+    {
+     "url": "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-08",
+     "claim": "'Everyone's laughing'; a ravel = tangle; X reply 'A ravel. You're sure about that?'; hair care/detergent comparisons; Allegis comparison"
+    },
+    {
+     "url": "https://www.paddleyourownkanoo.com/2026/12/04/one-of-europes-largest-airline-groups-has-just-had-a-major-rebrand-and-avgeeks-are-very-divided/",
+     "publisher": "Paddle Your Own Kanoo",
+     "date": "2026-12-04",
+     "claim": "avgeeks divided; small group logo on aircraft only; rollout 2027; AGM vote April 2027"
+    },
+    {
+     "url": "https://crankyflier.com/2026/12/07/air-france-klm-to-aravel-a-rebranding-i-can-get-behind/",
+     "publisher": "Cranky Flier",
+     "date": "2026-12-07",
+     "claim": "far lower-cost and lower-impact: only holding company renamed"
+    },
+    {
+     "url": "https://www.newsminimalist.com/articles/air-france-klms-new-name-aravel-draws-mockery-and-confusion-8146d1e4",
+     "publisher": "News Minimalist",
+     "date": "2026-12-08",
+     "claim": "draws mockery and confusion"
+    }
+   ],
+   "virality_evidence": "10+ outlets in 6 days (Skift, Creative Bloq + Yahoo syndication, PYOK, OMAAT, DutchReview, Air Journal, Cranky Flier, InsideFlyer, 1000logos, Simple Flying thread, News Minimalist); X/reader reactions quoted. No search-volume data (not checked).",
+   "scores": {
+    "trend_virality": 19,
+    "brand_recognition": 18,
+    "curiosity_surprise": 13,
+    "story_drama": 13,
+    "freshness": 9,
+    "lesson": 9,
+    "verifiability": 5,
+    "total": 86
+   }
+  },
+  {
+   "id": "wrapped_copycats",
+   "title": "Spotify Wrapped 2026 (launched 2 Dec) and the copycats: Amazon 'Delivered', Apple Replay All Time, Duolingo, Tinder, Waymo",
+   "type": 2,
+   "classification": "breaking",
+   "event_date": "2026-12-02",
+   "sources": [
+    {
+     "url": "https://fortune.com/2026/12/02/spotify-wrapped-became-a-marketing-phenomenon-every-company-wanted-to-copy-now-it-must-get-the-ai-balance-right/",
+     "publisher": "Fortune",
+     "date": "2026-12-02",
+     "claim": "300M+ engaged and 630M+ shares in 2025; 2024 AI recap backlash; engagement growth 10% then 20%"
+    },
+    {
+     "url": "https://www.newsminimalist.com/articles/spotify-wrapped-2026-copycats-amazon-apple-deezer-and-more-6ac0ba8d",
+     "publisher": "News Minimalist",
+     "date": "2026-12-06",
+     "claim": "copycat list"
+    },
+    {
+     "url": "https://www.pepperagency.com/blog/tiktok-instagram-trends-for-december-2026-and-how-brands-can-actually-use-them",
+     "publisher": "Pepper Agency (TikTok Creative Center)",
+     "date": "2026-12-08",
+     "claim": "#spotifywrapped 789.1M views"
+    }
+   ],
+   "virality_evidence": "#spotifywrapped 368K posts / 789M views (TikTok Creative Center via Pepper); Fortune, Inc., Marketing-Interactive coverage",
+   "scores": {
+    "trend_virality": 24,
+    "brand_recognition": 20,
+    "curiosity_surprise": 8,
+    "story_drama": 8,
+    "freshness": 9,
+    "lesson": 8,
+    "verifiability": 5,
+    "total": 82
+   },
+   "note": "Highest virality but low surprise: covered every year; trendjacking angle used 2026-12-02. Rejected at Interesting gate (bland: 'everyone copies Wrapped')."
+  },
+  {
+   "id": "john_lewis_2026",
+   "title": "John Lewis 2026 Christmas ad backlash ('entitled kids', 20x dislikes reported)",
+   "type": 1,
+   "classification": "emerging",
+   "event_date": "2026-11",
+   "sources": [
+    {
+     "url": "https://www.examinerlive.co.uk/news/tv/john-lewis-christmas-advert-causes-34856048",
+     "publisher": "Examiner Live",
+     "date": "2026-11",
+     "claim": "boycott threats (headline only; not fetched)"
+    }
+   ],
+   "virality_evidence": "Multiple UK outlets + X trending page (search results only; primetimer page failed to load)",
+   "scores": {
+    "trend_virality": 18,
+    "brand_recognition": 11,
+    "curiosity_surprise": 7,
+    "story_drama": 11,
+    "freshness": 6,
+    "lesson": 7,
+    "verifiability": 3,
+    "total": 63
+   },
+   "note": "Used on 2026-12-01; UK-only brand; repeat within 7 days."
+  },
+  {
+   "id": "mcd_ai_ad",
+   "title": "McDonald's pulls AI Christmas ad 'The Most Terrible Time of the Year'",
+   "type": 1,
+   "classification": "evergreen",
+   "event_date": "2025-12",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/articles/mcdonalds-pulls-controversial-christmas-commercial-044500195.html",
+     "publisher": "The Cool Down / Yahoo",
+     "date": "2025-12-11",
+     "claim": "pulled within days"
+    }
+   ],
+   "virality_evidence": "Dated Dec 2025, not current; many copycat sites in 2026 search results are low-quality rewrites",
+   "scores": {
+    "trend_virality": 5,
+    "brand_recognition": 20,
+    "curiosity_surprise": 6,
+    "story_drama": 10,
+    "freshness": 1,
+    "lesson": 6,
+    "verifiability": 4,
+    "total": 52
+   },
+   "note": "Stale (a year old); AI-ad theme repeated (12-01, 12-04)."
+  },
+  {
+   "id": "allegis_1987",
+   "title": "United Airlines' parent renamed Allegis (1987), mocked ('a new disease?'), reverted ~13 months later, $8M+",
+   "type": 3,
+   "classification": "hidden_gem",
+   "event_date": "1987-04-30",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/UAL_Corporation",
+     "publisher": "Wikipedia",
+     "date": "retrieved 2026-12-09",
+     "claim": "30 Apr 1987 → 26 May 1988; non-airline units sold"
+    },
+    {
+     "url": "https://proof.csmonitor.com/1987/0611/falle.html",
+     "publisher": "Christian Science Monitor",
+     "date": "1987-06-11",
+     "claim": "integrated travel company with Hilton, Westin, Hertz; Ferris resigned"
+    },
+    {
+     "url": "https://www.slate.com/articles/arts/the_motley_fool/1997/07/you_name_it.html",
+     "publisher": "Slate (Motley Fool)",
+     "date": "1997-07",
+     "claim": ">$8M there and back; 'Isn't that a new disease?'; about a year"
+    }
+   ],
+   "virality_evidence": "Evergreen; used as the history layer of the Aravel pick",
+   "scores": {
+    "trend_virality": 4,
+    "brand_recognition": 16,
+    "curiosity_surprise": 13,
+    "story_drama": 13,
+    "freshness": 2,
+    "lesson": 9,
+    "verifiability": 4,
+    "total": 61
+   },
+   "note": "Merged into the Aravel topic as the 'before' case."
+  },
+  {
+   "id": "alphabet_2015",
+   "title": "Google's parent became Alphabet (2015) while Google kept its name",
+   "type": 3,
+   "classification": "evergreen",
+   "event_date": "2015-08-10",
+   "sources": [
+    {
+     "url": "https://blog.google/topics/alphabet/google-alphabet/",
+     "publisher": "Google blog",
+     "date": "2015-08-10",
+     "claim": "Alphabet parent, Google wholly-owned subsidiary"
+    }
+   ],
+   "virality_evidence": "none current",
+   "scores": {
+    "trend_virality": 2,
+    "brand_recognition": 20,
+    "curiosity_surprise": 4,
+    "story_drama": 4,
+    "freshness": 1,
+    "lesson": 8,
+    "verifiability": 5,
+    "total": 44
+   },
+   "note": "Caption only (the clean version of the move)."
+  },
+  {
+   "id": "tree_hut",
+   "title": "Tree Hut 'glow-up' rebrand called cheap/childish",
+   "type": 1,
+   "classification": "evergreen",
+   "event_date": "2025-12",
+   "sources": [
+    {
+     "url": "https://buchananpr.com/tree-hut-rebrand-lessons/",
+     "publisher": "Buchanan PR",
+     "date": "2026-01-22",
+     "claim": "rebrand Dec 2025; 'cheap', 'childish', 'downgrade'; no reversal reported"
+    }
+   ],
+   "virality_evidence": "no numbers; a year old",
+   "scores": {
+    "trend_virality": 6,
+    "brand_recognition": 7,
+    "curiosity_surprise": 6,
+    "story_drama": 9,
+    "freshness": 1,
+    "lesson": 7,
+    "verifiability": 3,
+    "total": 39
+   },
+   "note": "Stale; brand unknown to Persian audience."
+  },
+  {
+   "id": "instagram_trends_dec",
+   "title": "December social trends (#LunchInMyCity 406M views, Vlogmas, Elf on the Shelf, #homealonemeal)",
+   "type": 2,
+   "classification": "emerging",
+   "event_date": "2026-12-08",
+   "sources": [
+    {
+     "url": "https://www.pepperagency.com/blog/tiktok-instagram-trends-for-december-2026-and-how-brands-can-actually-use-them",
+     "publisher": "Pepper Agency",
+     "date": "2026-12-08",
+     "claim": "view counts per hashtag; no named brand executions"
+    }
+   ],
+   "virality_evidence": "TikTok Creative Center snapshot",
+   "scores": {
+    "trend_virality": 20,
+    "brand_recognition": 4,
+    "curiosity_surprise": 5,
+    "story_drama": 3,
+    "freshness": 10,
+    "lesson": 5,
+    "verifiability": 4,
+    "total": 51
+   },
+   "note": "No brand story; fails brand-fit and story gates."
+  },
+  {
+   "id": "kitkat_tracker",
+   "title": "KitKat 'Stolen KitKat Tracker' after a stolen truck of 413,793 bars",
+   "type": 2,
+   "classification": "emerging",
+   "event_date": "2026-11/12",
+   "sources": [],
+   "virality_evidence": "carried over from the 2026-12-07 candidate list; NOT re-retrieved today",
+   "scores": {
+    "estimate_only": true,
+    "total": null
+   },
+   "note": "Not re-verified this run; not scored."
+  },
+  {
+   "id": "decathlon_kintsugi",
+   "title": "Decathlon 'Restored Collection' of riot-damaged gear (kintsugi)",
+   "type": 2,
+   "classification": "emerging",
+   "event_date": "2026-11/12",
+   "sources": [],
+   "virality_evidence": "carried over from 2026-12-07 list; NOT re-retrieved today",
+   "scores": {
+    "estimate_only": true,
+    "total": null
+   },
+   "note": "Not re-verified this run; not scored."
+  },
+  {
+   "id": "converse_ad",
+   "title": "Converse pulls social ad after imagery backlash",
+   "type": 1,
+   "classification": "emerging",
+   "event_date": "2026",
+   "sources": [
+    {
+     "url": "https://ageedesign.com/article/converse-pulls-social-media-ad-after-unintended-visuals-spark-online-backlash",
+     "publisher": "ageedesign.com (search result only)",
+     "date": "2026",
+     "claim": "ad pulled (not fetched)"
+    }
+   ],
+   "virality_evidence": "already reviewed 2026-12-07; legal/brand-safety risk (racism claims)",
+   "scores": {
+    "estimate_only": true,
+    "total": null
+   },
+   "note": "Brand-safety risk; low-quality source."
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "Aravel: primary source (press release) + 4 independent outlets; the 'never see it' angle corrected to 'barely see' (small group logo on aircraft per PYOK); legal name pending April 2027 AGM. Allegis: Wikipedia dates + 1987 CS Monitor + 1997 Slate (secondary for the 'new disease' quote, attributed as a newspaper mall survey).",
+  "audience_psychology": "Laughing at a big brand's odd name is universal and shareable; the twist (you barely see it) rewards attention; the 1987 déjà vu adds a second laugh; the closing question turns to the viewer's own brand names. Persian viewers need the pun explained («کلافِ سردرگم»); Air France and KLM are well known to them.",
+  "brand_fit": "Brand architecture / naming: when to rename the parent vs the consumer brand. Squarely branding strategy; no politics, no UAE."
+ },
+ "gates": {
+  "brand_fit": {
+   "aravel": "pass",
+   "wrapped_copycats": "pass",
+   "instagram_trends_dec": "fail"
+  },
+  "story": {
+   "aravel": "pass: tension 'everyone mocks a name passengers barely see'; concrete image: a tangle of thread pulled straight through an airport",
+   "wrapped_copycats": "weak: no central conflict"
+  },
+  "interesting": {
+   "aravel": "pass: one line ('Everyone's laughing at a name you'll barely see') + surprising, verifiable payload (Allegis 1987, 'a new disease?', $8M, a year)",
+   "wrapped_copycats": "bland",
+   "john_lewis_2026": "repeat",
+   "mcd_ai_ad": "stale"
+  },
+  "rotation": "last three were types 2, 3, 3 → type 1 or 2 required; pick is type 1 (with a type-3 history layer)",
+  "no_repeat_7_days": "checked against drafts/2026-12-01..07 topics.json (12-08 and 12-09 have no drafts); Aravel/Allegis not covered"
+ },
+ "pick": {
+  "id": "aravel",
+  "with": [
+   "allegis_1987"
+  ],
+  "why": "highest-scoring candidate that passes all gates; fresh controversy with a hidden twist and a vivid historical rhyme"
+ }
+}

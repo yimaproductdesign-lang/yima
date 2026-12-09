@@ -1,0 +1,187 @@
+<title>Aravel Name Tangle</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;height:260px;aspect-ratio:1584/672}
+.route img{display:block;height:100%;width:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · Air France-KLM → Aravel · United → Allegis (1987) · 47.5 s · one take · red team: FIX → PASS</div>
+  <h1>همه به اسمی می‌خندند که مسافر به‌سختی می‌بیند<span>Everyone's laughing at a name you'll barely see</span></h1>
+  <p class="log">ایرفرانس-کی‌ال‌ام برای شرکتِ مادرش اسمِ تازه‌ای اعلام کرد: Aravel. انگلیسی‌زبان‌ها در آن «a ravel» شنیدند، یعنی کلافِ سردرگم. ولی ایرفرانس و کی‌ال‌ام اسمشان را نگه می‌دارند و مسافر فقط یک نشانِ کوچک می‌بیند. ۱۹۸۷ مادرِ یونایتد شد «اَلِجیس» تا پرواز و ماشین و هتل را یک‌جا بفروشد؛ یکی پرسید «اسمِ یک بیماریِ تازه است؟» و حدود یک سال بعد اسم برگشت. اسم سوژه‌ی خنده شد؛ مشکل نقشه بود.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · برشِ یک ساختمانِ فرودگاهِ مینیاتوری در شب، از چپ به راست؛ یک نخِ teal از اول تا آخر</span>
+    <span class="chip"><b>تنش</b> · همه به اسمی می‌خندند که مسافر به‌سختی می‌بیند</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده (≈۱۲۰ کلمه، کوتاه‌تر از کارت‌ها) · حال‌وهوا: dark</span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a check-in counter under a blank split-flap board with a tangle of teal thread, a departure gate with an unmarked white tail fin outside, a dark boardroom with a report and a model vintage jet, a 1980s travel agency desk under a warm lamp with a rotary phone and a hotel key, a bare shop front with a ladder and a crate of loose sign letters, and a quiet window with one teal bulb over a blank luggage tag. A teal thread runs along the floor through every room."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکزِ هر قاب. شروع روی تابلوی پروازها و کلافِ نخ (۱)، بعد فقط به راست، همراهِ همان نخ: پنجره‌ی گیت و دُمِ بی‌نشانِ هواپیما، اتاقِ هیئت‌مدیره و ماکتِ جت، میزِ آژانسِ مسافرتیِ ۱۹۸۷، جعبه‌ی حروفِ تابلو، و در آخر برچسبِ چمدان زیرِ لامپِ teal. تصویر با هوش مصنوعی ساخته شده و ۶۷۲ پیکسل ارتفاع دارد. در ساخت: ماکتِ جت قرینه می‌شود و نوارِ قرمز و نوشته‌اش پاک می‌شود، حروفِ جعبه پاک و ALLEGIS با تایپ اضافه می‌شود، نخِ آخر لایه‌ی جدا می‌شود تا برچسب را بلند کند، و بالا و پایینِ صحنه برای عقب‌کشیدنِ آخر گسترش پیدا می‌کند.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–9 s</b>خنده: «a ravel» یعنی کلافِ سردرگم؛ «مطمئنید؟»</div>
+  <div><b>9–19.5 s</b>چرخش و فهم: روی هواپیما تقریباً دیده نمی‌شود؛ اسمِ شرکتِ مادر است؛ ادای احترام به کاراول</div>
+  <div><b>19.5–33.5 s</b>دژاوو و نیش: ۱۹۸۷، اَلِجیس؛ «بیماریِ تازه؟»؛ یک سال و ۸ میلیون دلار</div>
+  <div><b>33.5–38 s</b>بینش: اسم سوژه‌ی خنده شد؛ مشکل نقشه بود</div>
+  <div><b>38–47.5 s</b>انصاف و چرخش به شما: مشتری، کدام اسمِ شما را به زبان می‌آورد؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>7 (FA 5)</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Accuracy</td><td>5</td><td class="up">8 → 9*</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">PASS</td></tr></table>
+    <p class="cap">* پس از پنج اصلاحِ کوچکِ دورِ دوم، که همه انجام شده (v2.1): متنِ گوینده‌ی جدا و کوتاه‌تر، کارتِ کاراول کوتاه‌تر، زمانِ قابِ «بیماری» بیشتر، جمله‌ی انصاف دقیق‌تر.</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلابِ فارسی جناس را توضیح نمی‌داد ← «انگلیسی‌زبان‌ها خواندند: a ravel؛ یعنی کلافِ سردرگم.»</li>
+      <li>«هرگز روی هواپیما نمی‌بینید» غلط بود (یک نشانِ کوچک روی هواپیما می‌آید) ← «تقریباً نمی‌بینید». «اسمش را عوض کرد» هم زیادی بود (اسمِ حقوقی آوریل ۲۰۲۷ به رأی می‌رود) ← «اسمِ تازه‌ی گروه».</li>
+      <li>افتِ بیننده در قاب ۴ ← دو قاب (شرکتِ مادر + کاراول) یکی شد؛ «چرا حالا؟» و «بانک» حذف شد؛ کاراول به نامِ ایرفرانس و اس‌ای‌اس.</li>
+      <li>«شامپو» ← «محصولِ مو یا پودرِ لباسشویی» (همان که منبع گفته)؛ «هیلتون» ← «هتل» (آن موقع هیلتونِ بین‌المللی بود)؛ «نظرسنجیِ خیابانی» ← «در یک مرکزِ خرید».</li>
+      <li>داستان ناعادلانه می‌گفت آراول هم شکست می‌خورد ← جمله‌ی انصاف: «آراول قرار نیست اسمِ تازه‌ای به مسافر بفروشد؛ اَلِجیس می‌خواست.»</li>
+      <li>پل‌ها روی همین تصویر درست شد: ماکتِ جت قرینه، کلیدها روی زمین، حروفِ ALLEGIS تایپی، نخی که برچسب را بلند می‌کند.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>همه‌ی اصلاح‌ها را پذیرفتم. یک انتخابِ خودم: «هتل‌ها و ماشین‌ها فروخته شدند؛ یونایتد، یونایتد ماند» را نگه داشتم، چون دلیلِ «مشکل نقشه بود» است؛ ردتیم در دورِ دوم موافقت کرد.</li>
+      <li>جمله‌ی پایانیِ ثابت «برای من بنویسید.» ماند.</li>
+      <li>آلفابتِ گوگل (۲۰۱۵، نسخه‌ی درستِ همین کار) و خریدِ اس‌ای‌اس فقط در کپشن می‌آیند تا ریل ساده بماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>اسم، «هنرِ سفر»، کاراول ۱۹۵۹ با ایرفرانس و اس‌ای‌اس، حفظِ برندهای ایرفرانس/کی‌ال‌ام/ترانساویا، آراول برای ارتباطاتِ مالی و سازمانی و داخلی: بیانیه‌ی آراول، ۳ دسامبر ۲۰۲۶ (بازنشر در Runway Girl Network)</li>
+      <li>«a ravel» یعنی درهم‌پیچیده؛ «A ravel. You're sure about that?»؛ شبیهِ برندِ محصولِ مو یا شوینده: Creative Bloq، ۸ دسامبر ۲۰۲۶</li>
+      <li>فقط یک نشانِ کوچکِ گروه روی هواپیما؛ اجرا از ۲۰۲۷؛ رأیِ مجمع آوریل ۲۰۲۷: Paddle Your Own Kanoo، ۴ دسامبر ۲۰۲۶؛ «کم‌هزینه و کم‌اثر»: Cranky Flier، ۷ دسامبر ۲۰۲۶</li>
+      <li>اَلِجیس از ۳۰ آوریل ۱۹۸۷ تا ۲۶ مه ۱۹۸۸؛ فروشِ شرکت‌های غیرهوایی: Wikipedia (UAL Corporation)؛ نقشه‌ی پرواز + هرتز + هیلتون + وستین: Christian Science Monitor، ۱۱ ژوئن ۱۹۸۷</li>
+      <li>بیش از ۸ میلیون دلار برای رفت و برگشت؛ «Isn't that a new disease?» (نظرسنجیِ شیکاگو تریبیون در مرکزِ خرید): Slate (Motley Fool)، ژوئیه ۱۹۹۷</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ لوگو یا رنگ‌بندیِ آراول، ایرفرانس، کی‌ال‌ام، ترانساویا، اس‌ای‌اس، یونایتد، هرتز یا هیلتون که هوش مصنوعی کشیده باشد؛ نشانِ رسمیِ آراول فقط اگر خودت بفرستی، کوچک و قاب‌دار در قاب ۴.</li>
+      <li>دُمِ هواپیما بی‌نشان؛ ماکتِ جت بی‌نوار و بی‌نوشته (ماکتِ عمومی، نه هواپیمای یک شرکت).</li>
+      <li>حروفِ جعبه پاک؛ ALLEGIS فقط تایپِ ساده.</li>
+      <li>هیچ آدم و چهره‌ای؛ صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image) و در کپشن گفته می‌شود.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–4.5",cx:175,cy:300,z:2.4,ov:'<div class="ov tick">ARAVEL</div>',fa:"اسمِ تازه‌ی ایرفرانس-کی‌ال‌ام: <em>Aravel</em>.<span class=\"s2\">انگلیسی‌زبان‌ها خواندند: a ravel؛ یعنی <em>کلافِ سردرگم</em>.</span>",en:"Air France-KLM's new group name: Aravel. The internet read it as \"a ravel\". A tangle.",cam:"از فریم اول در حرکت: نمای نزدیکِ تابلوی پروازها که پره‌هایش می‌چرخند و می‌نشینند؛ پایین آمدن تا کلافِ نخ روی پیشخوان.",snd:"تق‌تقِ تابلو، ضربانِ آرام",tag:"3 Dec 2026"},
+ {t:"4.5–9",cx:400,cy:430,z:2.2,fa:"یکی نوشت: «آ ریول؟ مطمئنید؟»<span class=\"s2\">بعضی گفتند شبیهِ اسمِ یک <em>محصولِ مو</em> یا پودرِ لباسشویی است.</span>",en:"One reply: \"A ravel. You're sure about that?\" Others said it sounds like a hair-care or detergent brand.",cam:"سرِ نخ به راست کشیده می‌شود؛ دوربین پایین و همراهِ نخ از کنارِ ستون وارد گیت می‌شود.",snd:"خش‌خشِ نخ، تیکِ نرم برای هر کارت",tag:"Creative Bloq"},
+ {t:"9–13.5",cx:470,cy:290,z:2.4,fa:"ولی این اسم را روی هواپیما <em>تقریباً نمی‌بینید</em>؛ فقط یک نشانِ کوچک.<span class=\"s2\">ایرفرانس، کی‌ال‌ام و ترانساویا اسم و هویتِ خودشان را نگه می‌دارند.</span>",en:"The twist: you'll barely see it on a plane. Just a small group logo. Air France, KLM and Transavia keep their names.",cam:"بالا رفتن و نزدیک‌شدن به دُمِ سفید و بی‌نشانِ هواپیما پشتِ پنجره.",snd:"زنگِ فرودگاه (بی‌اعلام)",tag:"PYOK"},
+ {t:"13.5–19.5",cx:705,cy:360,z:2.1,fa:"آراول بیشتر اسمِ <em>شرکتِ مادر</em> است: برای سهام‌دار و کارمند.<span class=\"s2\">و ادای احترام به <em>کاراول</em>، جتِ ۱۹۵۹ِ ایرفرانس و اس‌ای‌اس.</span>",en:"Aravel is mainly the parent company's name, for investors and staff. And a nod to the Caravelle, the jet Air France and SAS launched in 1959.",cam:"دنبالِ نخ به راست تا اتاقِ هیئت‌مدیره؛ از کنارِ گزارش و پلاکِ برنجی («Aravel Group» تایپی) رد می‌شود و کوتاه بالا می‌رود تا ماکتِ جت؛ بعد دوباره پایین روی نخ.",snd:"سُرخوردنِ کاغذ، هووشِ نرم",tag:"1959"},
+ {t:"19.5–24.5",cx:960,cy:385,z:2.2,fa:"این راه را یک بار رفته‌اند. ۱۹۸۷: مادرِ <em>یونایتد</em> شد «اَلِجیس».<span class=\"s2\">نقشه: پرواز، ماشینِ کرایه و هتل، همه زیرِ یک اسم.</span>",en:"This happened before. 1987: United Airlines' parent became Allegis. The plan: your flight, your rental car, your hotel, one company.",cam:"به راست تا میزِ آژانس زیرِ تنها نورِ گرم؛ نزدیک‌شدنِ آرام به تلفن، بلیت و کلیدِ هتل.",snd:"یک زنگِ تلفن",tag:"1987"},
+ {t:"24.5–29",cx:1010,cy:450,z:3.0,fa:"در نظرسنجیِ یک روزنامه در یک مرکزِ خرید، یکی پرسید:<span class=\"s2\">«این اسمِ یک <em>بیماریِ</em> تازه نیست؟»</span>",en:"In a newspaper's shopping-mall survey, someone asked: \"Isn't that a new disease?\"",cam:"مکث؛ نزدیک‌شدنِ ریز به کلیدِ ۱۰۴ که تاب می‌خورد. بعد نخ کلیدهای ماشین را از روی زمین می‌کشد و به راست می‌برد.",snd:"یک ضرب سکوت، بعد جمله",tag:"Chicago Tribune, via Slate"},
+ {t:"29–33.5",cx:1255,cy:480,z:2.4,ov:'<div class="ov tick" style="top:72%">A L L E G I S</div>',fa:"حدودِ یک سال بعد، اسم <em>برگشت</em>.<span class=\"s2\">بیش از ۸ میلیون دلار برای رفتن و برگشتن.</span>",en:"About a year later, the name was gone. Over $8 million to switch and switch back.",cam:"پایین و به راست تا جعبه؛ حروفِ تایپیِ ALLEGIS یکی‌یکی در جعبه می‌افتند.",snd:"تق‌تقِ حروف",tag:"1987–1988"},
+ {t:"33.5–38",cx:1220,cy:215,z:2.4,fa:"اسم شد سوژه‌ی خنده؛ ولی <em>مشکل نقشه بود</em>.<span class=\"s2\">هتل‌ها و ماشین‌ها فروخته شدند؛ یونایتد، یونایتد ماند.</span>",en:"The name was the punchline. The plan was the problem. Hotels and cars sold off. United stayed United.",cam:"از کنارِ نردبان بالا تا ریلِ خالیِ تابلو؛ مکث.",snd:"ضربان قطع می‌شود",tag:""},
+ {t:"38–43.5",cx:1440,cy:350,z:2.3,fa:"آراول قرار نیست اسمِ تازه‌ای به مسافر بفروشد؛ <em>اَلِجیس</em> می‌خواست.<span class=\"s2\">مشتری، کدام اسمِ شما را <em>به زبان می‌آورد</em>؟</span>",en:"Aravel isn't trying to sell passengers a new name. Allegis was. Which of your names does your customer actually say?",cam:"لامپِ teal روشن می‌شود؛ نخ صاف و کشیده می‌شود؛ حرکت به راست و نزدیک‌شدن به برچسبِ چمدان که با کشیدنِ نخ بلند می‌شود و تاب می‌خورد.",snd:"زخمه‌ی نخ، وزوزِ لامپ",tag:""},
+ {t:"43.5–47.5",cx:792,cy:336,z:0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن با کمی بالا رفتن تا کلِ ردیف در قاب باشد: کلاف در چپ، برچسبِ بلندشده در راست، نخِ درخشان در میان؛ فقط لوگوی تو.",snd:"ضربه‌ی نرم، سکوت",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>
