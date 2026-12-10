@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-11",
+ "T": {
+  "topic_fa": "مشهورترین جمله‌ی دنیای الماس، «A Diamond Is Forever»، را در ۱۹۴۷ فرانسس گرتی حدودِ ساعتِ ۳ صبح، بعد از دعای «خدایا، یک جمله برسان»، نوشت؛ زنی که هرگز ازدواج نکرد. از ۱۹۴۰ تا ۱۹۸۰ سهمِ عروس‌های آمریکاییِ با حلقه‌ی الماس از ۱۰٪ به حدودِ ۸۰٪ رسید. حالا ۶۱٪ حلقه‌های نامزدیِ آمریکا الماسِ آزمایشگاهی دارند و خودِ دی‌بیرز برای فروش است.",
+  "topic_en": "'A Diamond Is Forever' was written in 1947 by Frances Gerety, around 3 a.m., after praying 'Dear God, send me a line'. She never married. US brides with a diamond ring went from 10% (1940) to about 80% (1980). Now 61% of US engagement rings are lab-grown and De Beers itself is up for sale.",
+  "topic_type": 3,
+  "pillar": "positioning: a promise that sells the category, not the brand",
+  "central_tension_fa": "جمله الماس را فروخت، نه دی‌بیرز را. (برداشتِ من)",
+  "central_tension_en": "The line sold diamonds, not De Beers. (My reading.)",
+  "working_hook_fa": "مشهورترین جمله‌ی دنیای الماس را زنی نوشت که هرگز ازدواج نکرد.",
+  "working_hook_en": "The most famous line in diamonds was written by a woman who never married.",
+  "one_line_simple_fa": "سنگ را شد کپی کرد؛ جمله را نه. فقط حالا برای همه می‌فروشد.",
+  "one_line_simple_en": "The stone got copied. The sentence didn't. Now it sells for everyone.",
+  "key_sources": [
+   {
+    "url": "https://republicofmining.com/2015/11/02/how-diamonds-became-forever-by-j-courtney-sullivan-new-york-times-may-3-2015",
+    "publisher": "The New York Times (J. Courtney Sullivan), republished",
+    "date": "2013-05-03",
+    "claim": "1947; 'Dear God, send me a line'; 'Nobody jumped'; never married"
+   },
+   {
+    "url": "https://www.npr.org/transcripts/205839105",
+    "publisher": "NPR",
+    "date": "2013",
+    "claim": "around 3 a.m.; 1963 gold watches for the men; reportedly 'Where's mine?'; Ad Age slogan of the century 1999"
+   },
+   {
+    "url": "https://www.debeersgroup.com/about-us/our-history",
+    "publisher": "De Beers Group",
+    "date": "undated",
+    "claim": "1947: Gerety created the slogan; first US campaign 1939"
+   },
+   {
+    "url": "https://www.nationalgeographic.com/premium/article/diamond-engagement-rings-history-debeers-marketing",
+    "publisher": "National Geographic",
+    "date": "2024-03-21",
+    "claim": "never married; slogan read as 'don't resell'"
+   },
+   {
+    "url": "https://www.aljazeera.com/features/2025/9/14/how-the-diamond-engagement-ring-was-invented-and-sold-around-the-world",
+    "publisher": "Al Jazeera",
+    "date": "2025-09-14",
+    "claim": "10% (1940) → ~80% (1980) US brides; Japan <5% (1960) → 60% (1981)"
+   },
+   {
+    "url": "https://www.theknotww.com/press-releases/the-knot-worldwide-unveils-2026-real-weddings-study",
+    "publisher": "The Knot Worldwide",
+    "date": "2026-02-18",
+    "claim": "61% lab-grown centre stones, 10,474 US couples married in 2025"
+   },
+   {
+    "url": "https://www.jckonline.com/editorial-article/de-beers-second-half-2026/",
+    "publisher": "JCK",
+    "date": "2026-07-30",
+    "claim": "Anglo divesting De Beers; third consecutive year of write-downs"
+   },
+   {
+    "url": "https://wisevoter.com/world/2026/12/09/richemont-close-withdrawing-de-beers-bid",
+    "publisher": "Wisevoter citing Reuters",
+    "date": "2026-12-09",
+    "claim": "sale still not final (Richemont reviewing its role)"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Type 3 with news peg. Safe claims only: 1947 (De Beers' own page; others say 1948); 'around 3 a.m.' (NPR); 'Where's mine?' hedged as reported (only via Sullivan); 1940/1980/Japan figures juxtaposed, never claimed as caused by the line alone; 61% = The Knot survey; De Beers 'up for sale, value written down three years in a row', no buyer/price/status; 'the line sold diamonds, not De Beers' labelled opinion. 'A Diamond Is Forever' is a De Beers trademark, quoted editorially as type only; no AI De Beers logo/ad, no people or faces, no likeness of Gerety. Caption: sources, trademark note, Ad Age 1999, 'set is AI-generated'. Never name the UAE/Dubai/any emirate.",
+  "storyboard_url": "https://claude.ai/artifact/6qtwiw1p6TEDgcnjhjnJu7",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "آگهیِ واقعیِ ۱۹۴۷ «A Diamond Is Forever» از بالای صفحه‌ی تاریخچه‌ی رسمیِ دی‌بیرز (برای قابِ اولِ دیوارِ قاب‌ها، قابِ ۵)",
+    "page_url": "https://www.debeersgroup.com/about-us/our-history",
+    "image_url": "https://www.debeersgroup.com/~/media/Images/D/debeers-v2/banners/page-banners/about-us/leadership/history-page-header.webp?w=1600",
+    "frame": 5
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+<title>Diamond Line Storyboard</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;height:300px;aspect-ratio:1584/672}
+.route img{display:block;height:100%;width:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · De Beers · "A Diamond Is Forever" (1947) · 49.5 s · one take · red team: FIX → PASS</div>
+  <h1>۴ کلمه، ساعتِ ۳ صبح<span dir="ltr" style="display:inline-block">4 words. 3 a.m.</span></h1>
+  <p class="log">مشهورترین جمله‌ی دنیای الماس، «A Diamond Is Forever»، را در ۱۹۴۷ زنی نوشت که هرگز ازدواج نکرد: فرانسس گرتی، حدودِ ساعتِ ۳ صبح، بعد از این دعا: «خدایا، یک جمله برسان.» در ۱۹۴۰ از هر ده عروسِ آمریکایی یکی حلقه‌ی الماس داشت؛ تا ۱۹۸۰ هشت نفر. جمله سنگ نمی‌فروخت، قول می‌فروخت. حالا آزمایشگاه همان سنگ را می‌سازد و خودِ دی‌بیرز برای فروش است. به نظرِ من، جمله الماس را فروخت، نه دی‌بیرز را.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · برشِ یک صحنه‌ی مینیاتوری از چپ به راست؛ یک نوارِ کاغذ از ماشین‌تحریر تا جعبه‌ی حلقه</span>
+    <span class="chip"><b>تنش</b> · جمله الماس را فروخت، نه دی‌بیرز را</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده (کوتاه‌تر از کارت‌ها) · حال‌وهوا: reflective</span>
+    <span class="chip"><b>کاور</b> · «۴ کلمه، ۳ صبح» / <bdi dir="ltr">"4 words. 3 a.m."</bdi></span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a 1940s desk under a warm lamp with a typewriter, a clock and a cup; a jewellery shop window with a row of ring boxes; a wall of frames each showing a plain gold ring; a dark boardroom with a tray of gold watches; a lab with a glass bell jar glowing teal over a crystal; a bare white room with a plinth, an open empty ring box and a wooden crate. A strip of white paper runs from the typewriter along the floor."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکزِ هر قاب. شروع روی ماشین‌تحریر زیرِ تنها نورِ گرم (۱)، بعد فقط به راست، همراهِ نوارِ کاغذ: ویترینِ جواهرفروشی، دیوارِ قاب‌های حلقه، سینیِ ساعت‌های طلا، شیشه‌ی آزمایشگاه، و در آخر جعبه‌ی خالیِ حلقه که انتهای کاغذ در آن است. تصویر با هوش مصنوعی ساخته شده (۱۵۸۴×۶۷۲). در ساخت: تصویر ۴ برابر بزرگ می‌شود؛ نوارِ کاغذ یک لایه‌ی جدا تا خودِ جعبه ادامه پیدا می‌کند؛ حلقه‌های ویترین اول پوشانده می‌شوند تا فقط یکی سنگ داشته باشد؛ عقربه‌های ساعت روی ۳؛ یک جای خالیِ سینی نور می‌گیرد؛ کاغذِ چهار کلمه در قاب ۹ لایه‌ی جداست.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–9.5 s</b>غافلگیری و لبخند: جمله‌ی ازدواج، از زنی که ازدواج نکرد؛ «خدایا، یک جمله برسان»</div>
+  <div><b>9.5–18 s</b>حیرت: یک از ده ← هشت از ده؛ ژاپن</div>
+  <div><b>18–23.5 s</b>فهم: قول، نه سنگ؛ و «هرگز نفروشش»</div>
+  <div><b>23.5–29 s</b>نیش: ساعتِ طلا برای مردها؛ «پس مالِ من کو؟»</div>
+  <div><b>29–37.5 s</b>چرخش: آزمایشگاه سنگ را می‌سازد؛ دی‌بیرز برای فروش</div>
+  <div><b>37.5–49.5 s</b>بینش و نوبتِ شما: قولِ برندِ شما کدام را می‌فروشد؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>9</td><td class="up">9</td></tr>
+      <tr><td>Soul</td><td>8</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">PASS</td></tr></table>
+    <p class="cap">PASS به شرطِ شش اصلاحِ کوچکِ دورِ دوم، که همه انجام شده (v2.1).</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب ادعای علّی داشت («جمله‌ای که الماس را روی بیشترِ حلقه‌ها نشاند») ← «مشهورترین جمله‌ی دنیای الماس را زنی نوشت که هرگز ازدواج نکرد»؛ چهار کلمه از قابِ اول روی کاغذ روشن است (با ترجمه‌ی کوچکِ فارسی).</li>
+      <li>افتِ بیننده در ثانیه‌ی ۵: اول دعا، بعد اسم و سال به‌صورتِ زیرنویسِ کوچک.</li>
+      <li>«آن موقع یک از ده» غلط بود (عدد مالِ ۱۹۴۰ است) ← «در ۱۹۴۰».</li>
+      <li>«ابدی یعنی نفروش» تفسیر است ← «به گفته‌ی پژوهشگران، پیامِ پنهانش: هرگز نفروشش». «مالِ من کو؟» فقط از یک راوی است ← «می‌گویند پرسید».</li>
+      <li>پایانِ قبلی با خودش تناقض داشت (الماسِ آزمایشگاهی هم الماس است) ← «سنگ را شد کپی کرد، جمله را نه؛ فقط حالا برای همه می‌فروشد. قولِ برندِ شما، شما را می‌فروشد یا کلِ بازار را؟» (نظرِ من، در کپشن برچسب می‌خورد).</li>
+      <li>«شعارِ قرن» (۱۹۹۹) از قابِ ساعت‌ها و قابِ آزمایشگاه بیرون رفت تا هر قاب یک ایده داشته باشد؛ فقط در کپشن.</li>
+      <li>هیچ خریدار، قیمت یا وضعیتِ معامله‌ی دی‌بیرز نام برده نمی‌شود؛ «سه سال پشتِ سرِ هم کاهشِ ارزش».</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>همه‌ی اصلاح‌ها را پذیرفتم. سالِ ۱۹۴۷ را نگه داشتم (صفحه‌ی تاریخچه‌ی خودِ دی‌بیرز؛ بعضی منابع ۱۹۴۸ نوشته‌اند)؛ ردتیم موافقت کرد.</li>
+      <li>قابِ ۹ سه کارت دارد و زمانش به ۸٫۵ ثانیه رسید؛ کلِ ریل ۴۹٫۵ ثانیه.</li>
+      <li>جمله‌ی پایانیِ ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>۱۹۴۷، «Dear God, send me a line»، «Nobody jumped»، هرگز ازدواج نکرد: J. Courtney Sullivan، نیویورک‌تایمز، ۳ مه ۲۰۱۳</li>
+      <li>حدودِ ساعت ۳ صبح؛ ساعتِ طلای ۱۹۶۳ برای مردها و «Where's mine?»؛ شعارِ قرنِ Ad Age (۱۹۹۹): NPR، گفت‌وگو با Sullivan، ۲۰۱۳</li>
+      <li>«۱۹۴۷: فرانسس گرتی شعار را ساخت»؛ اولین کمپینِ آمریکا ۱۹۳۹: صفحه‌ی تاریخچه‌ی De Beers Group</li>
+      <li>هرگز ازدواج نکرد؛ پژوهشگران: شعار می‌گوید حلقه را نفروش: National Geographic، ۲۰۲۴؛ Sotheby's</li>
+      <li>۱۰٪ عروس‌های آمریکایی (۱۹۴۰) ← حدودِ ۸۰٪ (۱۹۸۰)؛ ژاپن زیرِ ۵٪ (۱۹۶۰) ← ۶۰٪ (۱۹۸۱): Al Jazeera، ۱۴ سپتامبر ۲۰۲۵</li>
+      <li>۶۱٪ حلقه‌های نامزدی با الماسِ آزمایشگاهی (۱۰٬۴۷۴ زوجِ آمریکاییِ ازدواج‌کرده در ۲۰۲۵): The Knot، ۱۸ فوریه ۲۰۲۶</li>
+      <li>فروشِ دی‌بیرز توسطِ Anglo American؛ سومین سالِ پیاپیِ کاهشِ ارزش: JCK، ۳۰ ژوئیه ۲۰۲۶؛ رویترز ۸ دسامبر ۲۰۲۶: معامله هنوز نهایی نیست</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ لوگو یا آگهیِ واقعیِ دی‌بیرز که هوش مصنوعی کشیده باشد؛ آگهیِ واقعیِ ۱۹۴۷ فقط اگر خودت بفرستی (T-a)، قاب‌دار و با منبع، در قابِ ۵.</li>
+      <li>قاب‌های دیوار فقط شکلِ ساده‌ی یک حلقه دارند؛ «A Diamond Is Forever» فقط به‌صورتِ تایپ (نقلِ ویرایشی؛ علامتِ تجاریِ دی‌بیرز، در کپشن گفته می‌شود).</li>
+      <li>هیچ آدم و چهره‌ای (نه تصویرِ گرتی)؛ صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image) و در کپشن گفته می‌شود.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–4.5",cx:205,cy:350,z:2.3,ov:'<div class="ov tick">A DIAMOND IS FOREVER<br><span style="font-family:var(--fa);font-size:13px">الماس ابدی است</span></div>',fa:"مشهورترین جمله‌ی دنیای الماس را<span class=\"s2\">زنی نوشت که <em>هرگز ازدواج نکرد</em>.</span>",en:"The most famous line in diamonds was written by a woman who never married.",cam:"از فریم اول در حرکت: نزدیک‌شدنِ آرام روی میز زیرِ نورِ گرم به ماشین‌تحریر؛ چهار کلمه روی کاغذ روشن است؛ عقربه‌ها روی ۳.",snd:"تقِ ماشین‌تحریر، تیک‌تاکِ ساعت",tag:"1947"},
+ {t:"4.5–9.5",cx:185,cy:345,z:3.0,ov:'<div class="ov tick" style="font-size:14px">Dear God, send me a line.</div>',fa:"حدودِ ساعت ۳ صبح بود و جمله‌ی آخر را نداشت.<span class=\"s2\">نوشت: «<em>خدایا، یک جمله برسان.</em>»</span>",en:"Around 3 a.m., she still had no closing line. She wrote: \"Dear God, send me a line.\"",cam:"نزدیک‌شدن به کاغذ؛ پایین آمدن همراهِ کاغذ که از ماشین بیرون می‌آید. زیرنویسِ کوچک: Frances Gerety · N.W. Ayer · 1947",snd:"زنگِ ماشین‌تحریر روی چهار کلمه",tag:"NYT · NPR"},
+ {t:"9.5–13.5",cx:480,cy:370,z:2.1,fa:"در ۱۹۴۰، از هر ده عروسِ آمریکایی<span class=\"s2\"><em>فقط یکی</em> حلقه‌ی الماس داشت.</span>",en:"In 1940, about one American bride in ten had a diamond ring.",cam:"همراهِ نوارِ کاغذ روی زمین به راست؛ بالا آمدن تا ویترین. فقط یک جعبه سنگ دارد.",snd:"زنگِ درِ مغازه",tag:"Al Jazeera"},
+ {t:"13.5–18",cx:530,cy:350,z:2.1,ov:'<div class="ov tick">10% → 80%</div>',fa:"تا ۱۹۸۰: <em>هشت از ده</em>.<span class=\"s2\">ژاپن: از کمتر از ۵٪ به ۶۰٪.</span>",en:"By 1980: eight in ten. Japan: from under 5% to 60%.",cam:"حرکتِ افقی در طولِ ردیف؛ سنگ‌ها جعبه‌به‌جعبه ظاهر می‌شوند.",snd:"کلیک‌های نرم",tag:"1940–1980"},
+ {t:"18–23.5",cx:730,cy:265,z:2.0,fa:"سنگ نمی‌فروخت؛ <em>قول</em> می‌فروخت: عشقی که تمام نمی‌شود.<span class=\"s2\">به گفته‌ی پژوهشگران، پیامِ پنهانش: <em>هرگز نفروشش</em>.</span>",en:"It didn't sell a stone. It sold a promise: love that lasts. Historians hear a second message: never sell it back.",cam:"بالا رفتنِ کوتاه تا قاب‌های حلقه؛ حرکتِ افقی، هر قاب گرم‌تر از قبلی. (اگر T-a برسد: آگهیِ واقعیِ ۱۹۴۷ در قابِ اول.)",snd:"خش‌خشِ کاغذ، پد بالا می‌آید",tag:"Nat Geo · Sotheby's"},
+ {t:"23.5–29",cx:965,cy:385,z:2.4,fa:"۱۹۶۳: آژانس به مردهای این پروژه ساعتِ طلا داد.<span class=\"s2\">می‌گویند او پرسید: «<em>پس مالِ من کو؟</em>»</span>",en:"1963: the agency gave the men on the account gold watches. She reportedly asked: \"Where's mine?\"",cam:"به راست تا اتاقِ هیئت‌مدیره؛ نزدیک‌شدن به سینی؛ مکث روی یک جای خالیِ روشن.",snd:"تیک‌تاکِ ساعت‌ها؛ یکی می‌ایستد",tag:"NPR (via Sullivan)"},
+ {t:"29–33.5",cx:1195,cy:320,z:2.1,fa:"حالا آزمایشگاه همان سنگ را می‌سازد.<span class=\"s2\"><em>۶۱٪</em> حلقه‌های نامزدیِ آمریکا در ۲۰۲۵: الماسِ آزمایشگاهی.</span>",en:"Now a lab can grow the stone. 61% of US engagement rings in 2025: lab-grown.",cam:"نورِ teal از راست؛ حرکت به راست و نزدیک‌شدن به کریستال زیرِ شیشه.",snd:"وزوزِ آزمایشگاه، تینگِ کریستال",tag:"The Knot, 2026"},
+ {t:"33.5–37.5",cx:1400,cy:500,z:2.0,fa:"و خودِ دی‌بیرز <em>برای فروش</em> است؛<span class=\"s2\">ارزشش سه سال پشتِ سرِ هم پایین آمده.</span>",en:"And De Beers itself is up for sale, its value written down three years in a row.",cam:"به راست تا اتاقِ سفید؛ مکث روی جعبه‌ی چوبی و جعبه‌ی خالیِ حلقه.",snd:"تاپِ جعبه",tag:"JCK · Reuters"},
+ {t:"37.5–43.2",cx:1365,cy:560,z:3.2,ov:'<div class="ov tick" style="top:66%;font-size:16px">A DIAMOND IS FOREVER</div>',fa:"سنگ را شد کپی کرد. جمله را نه؛<span class=\"s2\">فقط حالا <em>برای همه</em> می‌فروشد.</span>",en:"The stone got copied. The sentence didn't. Now it sells for everyone.",cam:"نزدیک‌شدن به جعبه‌ی حلقه؛ انتهای نوارِ کاغذ با چهار کلمه داخلِ آن است (لایه‌ی جدا).",snd:"یک ضربه‌ی کلید، پد",tag:"نظرِ من"},
+ {t:"43.2–46",cx:1365,cy:560,z:3.2,fa:"قولِ برندِ شما، <em>شما</em> را می‌فروشد<span class=\"s2\">یا کلِ بازار را؟</span>",en:"Does your promise sell your brand, or your whole category?",cam:"مکث روی همان کاغذ.",snd:"سکوتِ کوتاه",tag:""},
+ {t:"46–49.5",cx:792,cy:336,z:0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن با کمی بالا رفتن تا کلِ ردیف یک نوار وسطِ قاب شود: نورِ گرم در چپ، شیشه‌ی teal در راست، نوارِ کاغذ میانشان؛ جمله بالای نوار، لوگو پایین.",snd:"ضربه‌ی نرم، سکوت",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>

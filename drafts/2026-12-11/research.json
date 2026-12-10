@@ -1,0 +1,423 @@
+{
+ "date": "2026-12-11",
+ "run": "stage1_evening",
+ "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)",
+ "scoring_rule": "README 2026-11-11: trend 25, recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5. All subjective sub-scores are estimates.",
+ "rotation": {
+  "last_types": {
+   "2026-12-06": 3,
+   "2026-12-07": 3,
+   "2026-12-10": 1
+  },
+  "ok": "type 3 allowed (no type more than twice in a row)"
+ },
+ "candidates": [
+  {
+   "id": "diamond_forever",
+   "title": "'A Diamond Is Forever' was written ~3 a.m. in 1947 by Frances Gerety, who never married; 10%→80% of US brides with diamonds 1940→1980; now 61% lab-grown and De Beers is up for sale",
+   "topic_type": 3,
+   "class": "hidden_gem + news peg (De Beers sale, Reuters 8 Dec 2026)",
+   "event_date": "1947 / 2026-12-08",
+   "sources": [
+    {
+     "url": "https://republicofmining.com/2015/11/02/how-diamonds-became-forever-by-j-courtney-sullivan-new-york-times-may-3-2015",
+     "publisher": "The New York Times (J. Courtney Sullivan), republished",
+     "date": "2013-05-03",
+     "claim": "1947, 'Dear God, send me a line', 'just O.K.', 'Nobody jumped', never married, joined N.W. Ayer 1943",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.npr.org/transcripts/205839105",
+     "publisher": "NPR (interview with J. Courtney Sullivan)",
+     "date": "2013",
+     "claim": "around 3 a.m.; 1963 gold watches for the men, she reportedly asked 'Where's mine?'; never married; Ad Age slogan of the century 1999",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.debeersgroup.com/about-us/our-history",
+     "publisher": "De Beers Group (official history)",
+     "date": "undated",
+     "claim": "1947: Gerety created 'A diamond is forever'; first US campaign 1939",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.nationalgeographic.com/premium/article/diamond-engagement-rings-history-debeers-marketing",
+     "publisher": "National Geographic",
+     "date": "2024-03-21",
+     "claim": "never married; scholars: slogan suggests a ring should not be resold",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.aljazeera.com/features/2025/9/14/how-the-diamond-engagement-ring-was-invented-and-sold-around-the-world",
+     "publisher": "Al Jazeera",
+     "date": "2025-09-14",
+     "claim": "US brides with diamond ring 10% (1940) → ~80% (1980); Japan <5% (1960) → 60% (1981)",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.theknotww.com/press-releases/the-knot-worldwide-unveils-2026-real-weddings-study",
+     "publisher": "The Knot Worldwide",
+     "date": "2026-02-18",
+     "claim": "61% of engagement rings have lab-grown centre stones (10,474 US couples married in 2025)",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.jckonline.com/editorial-article/de-beers-second-half-2026/",
+     "publisher": "JCK",
+     "date": "2026-07-30",
+     "claim": "Anglo in final stages of divesting De Beers; valued $2.3B end-2025, third consecutive year of write-downs",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://wisevoter.com/world/2026/12/09/richemont-close-withdrawing-de-beers-bid",
+     "publisher": "Wisevoter citing Reuters",
+     "date": "2026-12-09",
+     "claim": "Reuters 8 Dec: Richemont close to withdrawing from the preferred-bidder consortium; Anglo wants to close by year-end; terms not public",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 17,
+    "recognition": 18,
+    "curiosity": 15,
+    "story": 15,
+    "freshness": 7,
+    "lesson": 9,
+    "verifiability": 5,
+    "total": 86
+   },
+   "notes": "Virality evidence: the Gerety story circulates widely as a 2026 viral fact post (spacedaily, siliconcanals, tweakyourbiz reposts — estimate; not counted); De Beers sale covered by Reuters, Bloomberg, JCK, Rapaport. Not called a 'trend'."
+  },
+  {
+   "id": "wrapped_copycats",
+   "title": "Spotify Wrapped 2026 and the brands copying it (KitKat 'top 0.1% fan', Toblerone 'better unwrapped', MINI 'No, this is a wrap')",
+   "topic_type": 2,
+   "class": "emerging",
+   "event_date": "2026-12-02",
+   "sources": [
+    {
+     "url": "https://www.marketing-interactive.com/spotify-wrapped-2026-has-brands-singing-their-own-tune",
+     "publisher": "Marketing-Interactive",
+     "date": "2026-12",
+     "claim": "11 brands' Wrapped spins",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.inc.com/kamya-marwah/spotify-wrapped-2026-copycat-recaps-shared-identity/91446282",
+     "publisher": "Inc.",
+     "date": "2026-12-03",
+     "claim": "copycats miss shared identity",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://www.pepperagency.com/blog/tiktok-instagram-trends-for-december-2026-and-how-brands-can-actually-use-them",
+     "publisher": "Pepper Agency",
+     "date": "2026-12",
+     "claim": "#spotifywrapped 789.1M views in 7 days",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 23,
+    "recognition": 19,
+    "curiosity": 9,
+    "story": 9,
+    "freshness": 9,
+    "lesson": 8,
+    "verifiability": 5,
+    "total": 82
+   },
+   "notes": "Strong trend evidence, but Spotify Wrapped was the topic on 2026-11-30; too close in idea."
+  },
+  {
+   "id": "heinz_trim",
+   "title": "Heinz 'Heinz Trim': shave the Heinz logo outline into your moustache (São Paulo)",
+   "topic_type": 2,
+   "class": "emerging",
+   "event_date": "2026-12-05",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/heinz-wants-you-to-shave-its-logo-into-your-beard",
+     "publisher": "Creative Bloq",
+     "date": "2026-12-07",
+     "claim": "barbershop activation, Africa Creative",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 9,
+    "recognition": 17,
+    "curiosity": 11,
+    "story": 8,
+    "freshness": 10,
+    "lesson": 5,
+    "verifiability": 4,
+    "total": 64
+   },
+   "notes": "Funny, thin; no results; single outlet."
+  },
+  {
+   "id": "john_lewis_2026",
+   "title": "John Lewis 2026 Christmas ad backlash ('ungrateful kids')",
+   "topic_type": 1,
+   "class": "emerging",
+   "event_date": "2026-11",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/the-john-lewis-christmas-advert-is-getting-a-mauling",
+     "publisher": "Creative Bloq",
+     "date": "2026-11",
+     "claim": "mauling",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    },
+    {
+     "url": "https://news.designrush.com/john-lewis-saatchi-2026-christmas-ad-backlash",
+     "publisher": "DesignRush",
+     "date": "2026-11",
+     "claim": "System1 5.6 stars",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 16,
+    "recognition": 12,
+    "curiosity": 8,
+    "story": 10,
+    "freshness": 5,
+    "lesson": 8,
+    "verifiability": 5,
+    "total": 64
+   },
+   "notes": "UK-centric; similar to 12-01 Christmas ad topic."
+  },
+  {
+   "id": "converse_ad",
+   "title": "Converse pulls Chuck 70 ad over alleged KKK imagery, apologises",
+   "topic_type": 1,
+   "class": "breaking",
+   "event_date": "2026-12",
+   "sources": [
+    {
+     "url": "https://www.pbs.org/newshour/nation/converse-apologizes-and-pulls-sneaker-ad-that-critics-said-included-racist-imagery",
+     "publisher": "PBS NewsHour",
+     "date": "2026-12",
+     "claim": "ad pulled, apology",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 18,
+    "recognition": 18,
+    "curiosity": 6,
+    "story": 8,
+    "freshness": 9,
+    "lesson": 6,
+    "verifiability": 5,
+    "total": 70
+   },
+   "notes": "Brand-safety: racist imagery is a poor fit for a light educational reel; rejected at brand-fit gate."
+  },
+  {
+   "id": "visa_identity",
+   "title": "Visa new identity by Base Design ('To V or Not to V')",
+   "topic_type": 1,
+   "class": "emerging",
+   "event_date": "2026-12-07",
+   "sources": [
+    {
+     "url": "https://www.underconsideration.com/brandnew/",
+     "publisher": "UnderConsideration Brand New",
+     "date": "2026-12-07",
+     "claim": "review, 43 comments",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 10,
+    "recognition": 20,
+    "curiosity": 8,
+    "story": 6,
+    "freshness": 10,
+    "lesson": 7,
+    "verifiability": 4,
+    "total": 65
+   },
+   "notes": "Visa covered on 2026-11-27."
+  },
+  {
+   "id": "disney_hu_dis",
+   "title": "Disney+ Canada cut its own logo in half ('Hu Dis?') and got praise",
+   "topic_type": 1,
+   "class": "evergreen-ish",
+   "event_date": "2026-09-21",
+   "sources": [
+    {
+     "url": "https://www.inc.com/temilola-agbede/disney-logo-redesign-marketing-strategy/91419707",
+     "publisher": "Inc.",
+     "date": "2026-12",
+     "claim": "billboards, Hulu inside Disney+",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 8,
+    "recognition": 19,
+    "curiosity": 13,
+    "story": 10,
+    "freshness": 3,
+    "lesson": 8,
+    "verifiability": 4,
+    "total": 65
+   },
+   "notes": "Clever, but ~11 weeks old; regional."
+  },
+  {
+   "id": "tesla_iud",
+   "title": "Tesla logo 'looks like an IUD' resurfaces",
+   "topic_type": 1,
+   "class": "recycled meme",
+   "event_date": "2026-11-29",
+   "sources": [
+    {
+     "url": "https://www.creativebloq.com/news/everyones-saying-the-same-thing-about-the-tesla-logo-again",
+     "publisher": "Creative Bloq",
+     "date": "2026-11-29",
+     "claim": "old comparison resurfaces",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 8,
+    "recognition": 20,
+    "curiosity": 7,
+    "story": 4,
+    "freshness": 7,
+    "lesson": 2,
+    "verifiability": 3,
+    "total": 51
+   },
+   "notes": "Political/sexual framing; low lesson; rejected."
+  },
+  {
+   "id": "panem_trend",
+   "title": "'Panem Today, Panem Tomorrow' TikTok format",
+   "topic_type": 2,
+   "class": "emerging",
+   "event_date": "2026-12-03",
+   "sources": [
+    {
+     "url": "https://virlo.ai/trends/panem-today-panem-tomorrow-panem-forever",
+     "publisher": "Virlo",
+     "date": "2026-12-10",
+     "claim": "216 videos, ~50.3M views, peaked 7 Dec; no brands",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 12,
+    "recognition": 10,
+    "curiosity": 5,
+    "story": 3,
+    "freshness": 10,
+    "lesson": 3,
+    "verifiability": 3,
+    "total": 46
+   },
+   "notes": "No brand participation documented; fading."
+  },
+  {
+   "id": "post_office_frome",
+   "title": "UK Post Office Christmas ad filmed a fake branch in a town that has none",
+   "topic_type": 1,
+   "class": "emerging",
+   "event_date": "2026-11-13",
+   "sources": [
+    {
+     "url": "https://www.yahoo.com/news/world/articles/backlash-fake-post-office-christmas-122924316.html",
+     "publisher": "BBC via Yahoo",
+     "date": "2026-11-13",
+     "claim": "Frome residents",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 8,
+    "recognition": 10,
+    "curiosity": 12,
+    "story": 12,
+    "freshness": 5,
+    "lesson": 7,
+    "verifiability": 5,
+    "total": 59
+   },
+   "notes": "Funny irony but local UK brand; low recognition for Persian audience."
+  },
+  {
+   "id": "liberty_biberty",
+   "title": "Liberty Mutual's 'Liberty Biberty' mascot: 74% linked it to the brand in three months",
+   "topic_type": 2,
+   "class": "emerging",
+   "event_date": "2026-07 / 2026-12-08",
+   "sources": [
+    {
+     "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+     "publisher": "Marketing Dive",
+     "date": "2026-12-08",
+     "claim": "74% association per CMO",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 8,
+    "recognition": 9,
+    "curiosity": 8,
+    "story": 6,
+    "freshness": 6,
+    "lesson": 8,
+    "verifiability": 4,
+    "total": 49
+   },
+   "notes": "US-only brand."
+  },
+  {
+   "id": "jaguar_type01",
+   "title": "Jaguar's rebrand two years on, now with the Type 01",
+   "topic_type": 1,
+   "class": "follow-up",
+   "event_date": "2026-11",
+   "sources": [
+    {
+     "url": "https://marketingweek.com/jaguars-rebrand-product",
+     "publisher": "Marketing Week",
+     "date": "2026-11",
+     "claim": "rebrand makes more sense with product",
+     "retrieved": "2026-12-10T20:50-21:00+04:00 (Asia/Dubai)"
+    }
+   ],
+   "scores_estimate": {
+    "trend": 12,
+    "recognition": 18,
+    "curiosity": 7,
+    "story": 8,
+    "freshness": 5,
+    "lesson": 8,
+    "verifiability": 4,
+    "total": 62
+   },
+   "notes": "Covered as a candidate twice before; no new public reaction this week."
+  }
+ ],
+ "lenses": {
+  "verification_red_team": "Gerety facts rest on NYT + NPR (Sullivan, who also wrote a novel on her) + De Beers' own page + Nat Geo; 'Where's mine?' only via Sullivan → hedged 'reportedly'. 1947 (De Beers, NYT) vs 1948 (Wikipedia, Nat Geo) → use De Beers' 1947. '10%→80%' from Al Jazeera (secondary; widely repeated) → juxtaposed, no causal claim. 61% is a survey of 10,474 US couples → cite The Knot. De Beers sale: no buyer, price or status named.",
+  "audience_psychology": "Irony with a human face (the marriage line by a woman who never married), a prayer for a line, an injustice ('Where's mine?'), and a twist the viewer can apply (does your promise sell you or your category?). Engagement-ring diamonds are a familiar custom for Persian and international viewers; Japan figure shows the custom was made, not inherited.",
+  "brand_fit": "Pure branding/positioning: a slogan that sold a category's meaning; category vs brand; copywriting craft. Owner is a brand strategist; copywriter-centred story fits his voice."
+ },
+ "gates": {
+  "brand_fit": "pass (Converse, Tesla rejected)",
+  "story": "diamond_forever: tension 'the line sold diamonds, not De Beers'; image: a typewriter at 3 a.m. whose paper ends in an empty ring box",
+  "interesting": "one line: 'The most famous line in diamonds was written by a woman who never married.' Payload: 3 a.m. prayer, 1 in 10 → 8 in 10, 'Where's mine?', 61% lab-grown, De Beers for sale — all verifiable",
+  "repeat_7_days": "no overlap (Wrapped 11-30 and Visa 11-27 candidates dropped for overlap)",
+  "both_audiences": "yes"
+ },
+ "pick": "diamond_forever"
+}
