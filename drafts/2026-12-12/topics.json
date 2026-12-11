@@ -1,0 +1,79 @@
+{
+ "date": "2026-12-12",
+ "T": {
+  "topic_fa": "اسپاتیفای رپد: تبلیغی که مردم مجانی پستش می‌کنند",
+  "topic_en": "Spotify Wrapped: the ad people post for free",
+  "topic_type": 2,
+  "pillar": "customer-as-hero / shareable brand experience",
+  "central_tension_fa": "پرپست‌ترین تبلیغِ سال از برند حرف نمی‌زند؛ اسپاتیفای فقط لوگوی گوشه‌ی کارت است و ستاره مشتری است.",
+  "central_tension_en": "The most-shared marketing of the year isn't about the brand; Spotify is just the logo in the corner and the customer is the star.",
+  "working_hook_fa": "هفته‌ی پیش یک تبلیغ پست کردید. مجانی.",
+  "working_hook_en": "Last week you posted an ad. For free.",
+  "one_line_simple_fa": "مردم تبلیغِ اسپاتیفای را مجانی پست می‌کنند، چون کادویی است با اسمِ خودشان.",
+  "one_line_simple_en": "People post Spotify's ad for free because it's a gift with their own name on it.",
+  "key_sources": [
+   {
+    "url": "https://forbes.com.br/forbes-tech/2026/12/spotify-wrapped-atinge-recorde-de-635-milhoes-de-compartilhamentos-em-24-horas/",
+    "publisher": "Forbes Brasil (Spotify data)",
+    "date": "2026-12-03",
+    "claim": "635M+ shares in first 24 h, more than all of 2025; 225M+ users"
+   },
+   {
+    "url": "https://newsroom.spotify.com/2026-02-10/spotify-q4-2025-intakter/",
+    "publisher": "Spotify",
+    "date": "2026-02-10",
+    "claim": "2025 campaign: 300M+ engaged users, 630M+ shares, 56 languages"
+   },
+   {
+    "url": "https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day",
+    "publisher": "TechCrunch",
+    "date": "2025-12-04",
+    "claim": "Shares count in-app shares, screenshots and downloads"
+   },
+   {
+    "url": "https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/",
+    "publisher": "Spotify Newsroom",
+    "date": "2024-12-04",
+    "claim": "2015 Year in Music 5M+ unique users; renamed Wrapped 2016; in-app 2019"
+   },
+   {
+    "url": "https://fortune.com/2026/12/02/spotify-wrapped-became-a-marketing-phenomenon-every-company-wanted-to-copy-now-it-must-get-the-ai-balance-right/",
+    "publisher": "Fortune",
+    "date": "2026-12-02",
+    "claim": "2024 AI audio recap felt cheap; engagement growth 10% (5-yr low), 20% in 2025; Strava and supermarkets copied the model; 'by far the biggest tailwind'"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Spotify_Wrapped",
+    "publisher": "Wikipedia",
+    "date": "2026",
+    "claim": "2019 story format; Apple Music Replay, YouTube Music; critics call it free advertising"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "'Free ad' is my take (critics: Atlantic 2018, Guardian 2021). Say 'shares', never 'posts' or 'people' for 635M. AI 2024 juxtaposed, not causal. 'Made their own', not 'copied'. No Spotify logo/UI/green; trademark named editorially. Post by ~20 Dec while 'last week' holds.",
+  "storyboard_url": "https://claude.ai/artifact/Tpdd194RwAFLjVFjCceqHm",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "تصویرِ رسمیِ نخستین نسخه‌ی ۲۰۱۵ «Year in Music» اسپاتیفای",
+    "page_url": "https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/",
+    "image_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2024/12/Spotify-Wrapped-2015-1024x717.jpg",
+    "frame": 3
+   },
+   {
+    "id": "T-b",
+    "description": "تصویرِ رسمیِ Wrapped 2019، اولین نسخه به شکلِ استوری",
+    "page_url": "https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/",
+    "image_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2024/12/Spotify-Wrapped-2019-1024x625.jpg",
+    "frame": 5
+   },
+   {
+    "id": "T-c",
+    "description": "نمونه‌ی رسمیِ کارتِ خلاصه‌ی Wrapped (Summary share card)",
+    "page_url": "https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/",
+    "image_url": "https://storage.googleapis.com/pr-newsroom-wp/1/2024/12/SummaryShareCard-2-1024x576.jpg",
+    "frame": 4
+   }
+  ]
+ }
+}

@@ -1,0 +1,189 @@
+<title>Wrapped Gift Storyboard</title>
+<meta name="claude:search" content="A Persian and English storyboard for an Instagram reel shot as one continuous camera move over a miniature diorama. It shows the camera path on the set, nine frames with on-screen lines, camera and sound notes, the emotional arc, red-team scores and sources. Dark screening-room look, like a film director's shot board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;width:max(100%,720px);aspect-ratio:1584/672}
+.route img{display:block;width:100%;height:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;inset-inline-end:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;inset-inline-start:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;inset-inline-end:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · Spotify Wrapped 2026 · 44.5 s · one take · red team: FIX → PASS</div>
+  <h1>یک تبلیغ پست کردید. مجانی.<span dir="ltr" style="display:inline-block">You posted an ad. For free.</span></h1>
+  <p class="log">هفته‌ی پیش صدها میلیون نفر یک کمپینِ اسپاتیفای را روی استوریِ خودشان گذاشتند: به گفته‌ی اسپاتیفای بیش از ۶۳۵ میلیون اشتراک‌گذاری در ۲۴ ساعت، بیشتر از کلِ پارسال. «رپد» یعنی کادوپیچ‌شده: اسپاتیفای سالِ خودتان را کادو می‌کند؛ خودش فقط لوگوی گوشه‌ی کارت است و ستاره شمایید. شروعش ۲۰۱۵ یک سایتِ ساده بود با ۵ میلیون بازدیدکننده؛ سالی که سرسری‌اش کردند، رشدِ تعامل به کمترینِ پنج سال رسید. پرسشِ آخر برای شما: اگر مشتری سالش با برندِ شما را ببیند، پستش می‌کند؟</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · برشِ یک صحنه‌ی مینیاتوری از چپ به راست؛ یک ریسه‌ی کارت از گوشی تا جعبه‌ی کادوی خالی</span>
+    <span class="chip"><b>تنش</b> · پرپست‌ترین تبلیغِ سال از برند حرف نمی‌زند؛ از مشتری حرف می‌زند</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده · حال‌وهوا: reflective</span>
+    <span class="chip"><b>کاور</b> · «۶۳۵ میلیون بار هم‌رسانی، در یک روز» / <bdi dir="ltr">"635 million shares. One day."</bdi></span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a night bedroom with a glowing phone on the bed and a burst of coloured paper cards; a small desk under a dim lamp with an envelope and a desk calendar; a standing mirror and a small blue gift box; a folding screen covered with rows of portrait cards; a cold steel booth with a machine printing a grey card; shelves of the same gift box in different colours; a warm table under a bare bulb with an open empty gift box and a blank card. A garland of small cards runs through all of it."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکزِ هر قاب. شروع روی گوشیِ روشن و انفجارِ کارت‌ها (۱)، بعد فقط به راست، همراهِ ریسه‌ی کارت‌ها: میزِ ۲۰۱۵، آینه، دیوارِ کارت‌های استوری، اتاقکِ سردِ دستگاه، قفسه‌ی کادوهای هم‌شکل، و در آخر میزِ گرم با جعبه‌ی خالی و کارتِ سفید. تصویر با هوش مصنوعی ساخته شده (۱۵۸۴×۶۷۲). در ساخت: ۴ برابر بزرگ می‌شود؛ کارت‌های پرنده، کارتِ «شما» در شیشه‌ی آینه، کارتِ ۲۰۱۵، کارتِ خاکستریِ دستگاه، دیواره‌ی اتاقک و کارتِ teal مسافر لایه‌های جدا هستند.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–8 s</b>لبخندِ کج و حیرت: شما مجانی تبلیغ کردید؛ و ۶۳۵ میلیون نفرِ دیگر</div>
+  <div><b>8–13.5 s</b>کیف: رپد یعنی کادوپیچ؛ ۵ میلیون در یک سال ← ۲۲۵ میلیون در یک روز</div>
+  <div><b>13.5–22.5 s</b>فهم: ستاره شمایید؛ از اول برای پست‌شدن طراحی شده</div>
+  <div><b>22.5–28.5 s</b>نیش: ۲۰۲۴، خلاصه‌ی هوش مصنوعی؛ کمترین رشد در پنج سال</div>
+  <div><b>28.5–32.5 s</b>شناخت: همه نسخه‌ی خودشان را ساختند؛ انتظارِ دسامبر کپی نمی‌شود</div>
+  <div><b>32.5–44.5 s</b>نوبتِ شما: مشتری سالش با شما را پست می‌کند؟</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>4</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td class="up">7</td></tr>
+      <tr><td>Information</td><td>7</td><td class="up">8</td></tr>
+      <tr><td>Soul</td><td>5</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>8</td><td class="up">9</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td class="up">9</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">PASS</td></tr></table>
+    <p class="cap">PASS با هفت اصلاحِ کوچکِ دورِ دوم که همه انجام شده (v2.1).</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب یک عددِ کهنه درباره‌ی اسپاتیفای بود ← «هفته‌ی پیش یک تبلیغ پست کردید. مجانی.»؛ ۶۳۵ میلیون شد اثباتِ قابِ ۲.</li>
+      <li>کاورِ «۶۳۵ میلیون اشتراک» یعنی «مشترک» ← «هم‌رسانی / اشتراک‌گذاری»؛ هیچ‌جا «اشتراک» تنها نیست.</li>
+      <li>روحِ گم‌شده اضافه شد: «رپد یعنی کادوپیچ‌شده»؛ و ۵ میلیون نفر (۲۰۱۵) در برابرِ ۲۲۵ میلیون نفر در یک روز (هم‌واحد).</li>
+      <li>«از اسپاتیفای حرف نمی‌زند» نادرست بود (لوگو روی کارت هست) ← «اسپاتیفای فقط لوگوی گوشه‌ی کارت است. ستاره شمایید.»</li>
+      <li>«با یک لمس» حذف شد؛ «سپردند به هوش مصنوعی» ← «خلاصه‌ی صوتیِ هوش مصنوعی آمد»، علیت ادعا نمی‌شود و «۲۰۲۵: دوباره ۲۰٪» اضافه شد.</li>
+      <li>«کپی کردند» ← «نسخه‌ی خودشان را ساختند»؛ و پانچ‌لاینِ غلطِ «آینه کپی نمی‌شود» ← «انتظارِ هر دسامبر کپی نمی‌شود».</li>
+      <li>تصویر: کارتِ teal «شما» داخلِ آینه تا با دیوارِ کارت‌ها یکی نشود؛ بزرگ‌نمایی ۴ برابر پیش از ساخت.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>قلابِ «پست کردید» برای فارسی هم ماند؛ برای کسی که اسپاتیفای ندارد، قابِ ۲ در ثانیه‌ی ۳٫۵ می‌گوید «فقط شما نبودید».</li>
+      <li>از قابِ ۶ «آمارهای محبوب رفت» را برداشتم تا شلوغ نشود.</li>
+      <li>جمله‌ی پایانیِ ثابت «برای من بنویسید.» ماند. بهتر است تا حدودِ ۲۰ دسامبر منتشر شود تا «هفته‌ی پیش» درست بماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>بیش از ۶۳۵ میلیون اشتراک‌گذاری در ۲۴ ساعتِ اول، بیشتر از کلِ کمپینِ ۲۰۲۵؛ بیش از ۲۲۵ میلیون کاربر: <a href="https://forbes.com.br/forbes-tech/2026/12/spotify-wrapped-atinge-recorde-de-635-milhoes-de-compartilhamentos-em-24-horas/">Forbes Brasil</a> (داده‌ی اسپاتیفای)، ۳–۴ دسامبر ۲۰۲۶</li>
+      <li>کمپینِ ۲۰۲۵: بیش از ۳۰۰ میلیون کاربر، بیش از ۶۳۰ میلیون اشتراک‌گذاری: <a href="https://newsroom.spotify.com/2026-02-10/spotify-q4-2025-intakter/">Spotify Q4 2025</a>؛ <a href="https://fortune.com/2026/12/03/spotify-wrapped-2026-bad-bunny-marketing/">Fortune</a>، ۳ دسامبر ۲۰۲۶</li>
+      <li>«اشتراک‌گذاری» شاملِ اسکرین‌شات و دانلود هم هست: <a href="https://techcrunch.com/2025/12/04/spotify-says-wrapped-2025-is-its-biggest-yet-with-200m-users-in-its-first-day">TechCrunch</a>، ۴ دسامبر ۲۰۲۵</li>
+      <li>۲۰۱۵ «Year in Music» با بیش از ۵ میلیون کاربر؛ ۲۰۱۶ نامِ Wrapped؛ ۲۰۱۹ داخلِ اپ: <a href="https://newsroom.spotify.com/2024-12-04/10-years-spotify-wrapped/">Spotify Newsroom</a>، ۴ دسامبر ۲۰۲۴</li>
+      <li>۲۰۱۹ به شکلِ استوری؛ Apple Music Replay و YouTube Music؛ منتقدان: «تبلیغِ مجانی» (Atlantic 2018، Guardian 2021): <a href="https://en.wikipedia.org/wiki/Spotify_Wrapped">Wikipedia</a></li>
+      <li>۲۰۲۴ خلاصه‌ی صوتیِ هوش مصنوعی، «ارزان» به نظرِ کاربران، رشدِ تعامل ۱۰٪ (کمترین در پنج سال)، ۲۰۲۵: ۲۰٪؛ استراوا و سوپرمارکت‌ها؛ «بزرگ‌ترین بادِ موافقِ کسب‌وکارِ ما» (Gyllenhammar، فقط در کپشن): <a href="https://fortune.com/2026/12/02/spotify-wrapped-became-a-marketing-phenomenon-every-company-wanted-to-copy-now-it-must-get-the-ai-balance-right/">Fortune</a>، ۲ دسامبر ۲۰۲۶</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ لوگو، رابطِ اپ، تایپوگرافیِ Wrapped یا کارتِ واقعیِ Wrapped که هوش مصنوعی کشیده باشد؛ کارتِ واقعی فقط اگر خودت بفرستی (T-a تا T-c)، قاب‌دار، با منبع، عکسِ هنرمندها تار یا کارتِ فقط‌عدد.</li>
+      <li>شمارنده teal است، نه سبزِ اسپاتیفای؛ نامِ برندها فقط به‌صورتِ متن، هرگز روی یک جعبه‌ی رنگیِ مشخص.</li>
+      <li>هیچ آدم و چهره‌ای؛ صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image) و در کپشن گفته می‌شود؛ «Spotify Wrapped» علامتِ تجاریِ اسپاتیفای، نامِ ویرایشی.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–3.5",cx:200,cy:380,z:2.3,fa:"هفته‌ی پیش یک تبلیغ پست کردید.<span class=\"s2\"><em>مجانی</em>.</span>",en:"Last week you posted an ad. For free.",cam:"از فریم اول در حرکت: نزدیک‌شدن و بالا رفتن از گوشیِ روشن میانِ کارت‌های پرنده؛ متن از فریم اول روی تصویر.",snd:"لرزشِ پیاپیِ گوشی، خش‌خشِ کاغذ",tag:""},
+ {t:"3.5–8",cx:310,cy:260,z:2.2,ov:'<div class="ov tick">635,000,000</div>',fa:"فقط شما نبودید: <em>۶۳۵ میلیون</em> اشتراک‌گذاری در ۲۴ ساعت.<span class=\"s2\">بیشتر از کلِ پارسال.</span>",en:"Not just you: 635 million shares in 24 hours. More than all of last year.",cam:"بالا تا ارتفاعِ ریسه و شروعِ حرکت به راست؛ کارت‌ها روی ریسه می‌نشینند. شمارنده teal (نه سبزِ اسپاتیفای).",snd:"تقِ گیره‌ها",tag:"Spotify via Forbes"},
+ {t:"8–13.5",cx:480,cy:405,z:2.4,ov:'<div class="ov tick">2015 → 2026</div>',fa:"رپد یعنی <em>کادوپیچ‌شده</em>: سالِ خودتان، کادو.<span class=\"s2\">۲۰۱۵: بیش از ۵ میلیون نفر. امسال: <em>۲۲۵ میلیون</em> در یک روز.</span>",en:"Wrapped means gift-wrapped: your own year, as a present. 2015: 5M+ people. This year: 225 million in one day.",cam:"به راست و پایین تا میز زیرِ چراغِ کم‌نور؛ نزدیک‌شدن به پاکت. کارتِ تمیزِ «2015» از تقویم بیرون می‌پرد (لایه‌ی جدا).",snd:"تقِ چراغ، کشیدنِ روبان، خش‌خشِ پاکت",tag:"Spotify Newsroom"},
+ {t:"13.5–18.5",cx:640,cy:370,z:2.2,ov:'<div class="ov logo" style="top:58%">شما · YOU</div>',fa:"رازِ اول: اسپاتیفای فقط لوگوی گوشه‌ی کارت است.<span class=\"s2\">ستاره <em>شما</em>یید.</span>",en:"Why it works, one: Spotify is just the logo in the corner. The star is you.",cam:"به راست تا آینه؛ نزدیک‌شدن به شیشه (حداکثر ۲ برابر)؛ بیرون آمدن از کنارِ جعبه‌ی کادوی آبی.",snd:"درخششِ شیشه",tag:"نظرِ من"},
+ {t:"18.5–22.5",cx:830,cy:320,z:2.0,fa:"رازِ دوم: از ۲۰۱۹ قدِ <em>استوری</em> شد.<span class=\"s2\">از اول برای پست‌شدن طراحی شده.</span>",en:"Two: since 2019 it's shaped like a story. Made to be posted.",cam:"حرکتِ افقی در طولِ دیوارِ کارت‌های عمودی؛ یک کارت teal می‌شود و بیرون می‌لغزد.",snd:"تقِ گیره‌ها",tag:"2019"},
+ {t:"22.5–28.5",cx:1040,cy:430,z:2.2,ov:'<div class="ov tick" style="color:#9fb6c0;text-shadow:none">10% · 2024</div>',fa:"۲۰۲۴: خلاصه‌ی صوتیِ <em>هوش مصنوعی</em> آمد. خیلی‌ها گفتند بی‌کیفیت شده.<span class=\"s2\">رشدِ تعامل: کمترین در پنج سال. ۲۰۲۵: دوباره ۲۰٪.</span>",en:"2024: an AI audio recap. Many said it felt cheap. Engagement growth: slowest in five years. 2025: back to 20%.",cam:"به داخلِ اتاقکِ فلزی؛ نزدیک‌شدن به شکاف؛ کارتِ خاکستری لنگ‌لنگان بیرون می‌آید. هنگامِ خروج یک کارتِ teal «2025: 20%» روی ریسه می‌نشیند.",snd:"وزوزِ دستگاه، گیرِ چاپ، تاپِ کدر",tag:"Fortune"},
+ {t:"28.5–32.5",cx:1230,cy:370,z:2.1,fa:"اپل، یوتیوب، استراوا، حتی سوپرمارکت‌ها نسخه‌ی خودشان را ساختند.<span class=\"s2\">قالب کپی می‌شود؛ <em>انتظارِ هر دسامبر</em> نه.</span>",en:"Apple, YouTube, Strava, even supermarkets made their own. The format copies. The December wait doesn't.",cam:"حرکت به راست در طولِ قفسه‌ها: همان جعبه با رنگ‌های مختلف؛ هیچ نامی روی جعبه‌ای نمی‌نشیند.",snd:"ضربه‌های نرم روی جعبه‌ها",tag:"Wikipedia · Fortune"},
+ {t:"32.5–39.5",cx:1420,cy:420,z:2.5,fa:"حالا برندِ شما:<span class=\"s2\">اگر مشتری‌تان «سالش با شما» را ببیند، <em>پستش می‌کند؟</em></span>",en:"Now your brand: if your customers saw their year with you, would they post it?",cam:"نزدیک‌شدن به میزِ گرم زیرِ لامپ: جعبه‌ی کادوی باز و خالی، کارتِ سفیدِ ایستاده کنارش.",snd:"وزوزِ لامپ، بعد سکوت",tag:""},
+ {t:"39.5–44.5",cx:792,cy:336,z:0,ov:'<div class="ov logo">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"عقب‌کشیدن با کمی بالا رفتن تا کلِ صحنه یک نوار وسطِ قاب شود: نورِ گوشی در چپ، لامپِ گرم در راست، ریسه میانشان؛ لوگو بالا، جمله پایین.",snd:"ضربه‌ی نرم",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.filter(b=>b.z).map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>

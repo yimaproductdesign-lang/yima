@@ -1,0 +1,36 @@
+# Storyboard v1 — «۶۳۵ میلیون بار، در ۲۴ ساعت» / "635 million shares in 24 hours" (2026-12-12)
+
+Topic type 2 (viral moment brands ride / copy), live peg: Spotify Wrapped 2026 launched 2–3 Dec 2026; Spotify told Forbes it drew 635M+ shares in its first 24 hours, more than the whole 2025 campaign (Spotify Q4 2025 release: 630M+ shares across the 2025 campaign). Shares count in-app shares, screenshots and downloads (TechCrunch, 2025 method).
+
+Logline: Every December hundreds of millions of people post a Spotify campaign on their own stories, because it is not about Spotify; it is about them. It started in 2015 as a plain site 5 million people visited; the one year Spotify cut corners with AI, growth hit a five-year low.
+Central tension: The most-shared marketing of the year never talks about the brand. (Opinion framing: "my take: the year's biggest free ad".)
+One line (simple): People post Spotify's ad for free because the ad is a mirror.
+Format: 9:16, ~45 s, ONE continuous take over ONE set (`storyboard/set_strip.jpg`, 1584×672, AI-generated), read left to right. A string garland with small blank coloured cards runs through every area (the bridge): (A) night bedroom, phone glowing on the bed, cards bursting out, x≈80–290 → (B) small desk under a dim lamp, one envelope, desk calendar, x≈380–570 → (C) standing mirror reflecting the cards; small blue gift box, x≈580–720 → (D) tall wall of portrait 9:16 cards in rows, x≈720–935 → (E) cold steel booth, a machine printing one dull grey card, x≈945–1145 → (F) shelves of look-alike gift boxes, x≈1150–1310 → (G) warm table under the single bulb: an open empty gift box and one blank card, x≈1310–1510.
+Emotional arc: astonishment (635M in a day) → smile (it began as a small site) → insight (it's a mirror) → craft (shaped to be posted) → sting (the AI shortcut, five-year low) → recognition (everyone copies it) → turn to you (would your customers post their year with you?).
+Sound plan (mood: reflective): phone buzz cascade + paper flutter from frame 1; lamp click, envelope rustle; soft glass shimmer at the mirror; clothes-pin clicks along the wall; machine hum and a stuttering print; soft taps on boxes; bulb hum; silence under the question; soft hit on CTA. EN reel: VO (shorter than cards). FA: music only.
+Cover: FA «۶۳۵ میلیون *اشتراک*، در یک روز» / EN "635 million *shares*. One day."; kicker «اسپاتیفای رپد» / "Spotify Wrapped"; object: the glowing phone with cards.
+
+| # | Time | Camera | On screen (action) | FA line | EN line | Sound | Bridge to next |
+|---|------|--------|--------------------|---------|---------|-------|----------------|
+| 1 | 0–4 s | Already moving: push in and rise from the glowing phone with the burst of cards | Phone on bed, cards flying up; overlay counter "635,000,000" in teal | اسپاتیفای رپد: *۶۳۵ میلیون* اشتراک‌گذاری / فقط در ۲۴ ساعت. | Spotify Wrapped: *635 million* shares / in 24 hours. | phone buzz cascade, paper flutter | follow one card up to the garland |
+| 2 | 4–8.5 s | Tilt up with the cards to the garland, start tracking right | Cards settle on the garland | بیشتر از کلِ کمپینِ پارسال. / به نظرِ من: *بزرگ‌ترین تبلیغِ مجانیِ* سال. | More than all of last year's campaign. / My take: the year's *biggest free ad*. | flutter settles, pins click | garland leads right, down to the desk |
+| 3 | 8.5–13 s | Track right and drop to the desk under the dim lamp; push to the envelope | Envelope; calendar (overlay page "2015") | شروعش ۲۰۱۵ بود: یک سایتِ ساده به اسمِ «سالِ موسیقی». / *۵ میلیون* نفر سر زدند. | It began in 2015 as a plain "Year in Music" site. / About *5 million* people stopped by. | lamp click, envelope rustle | the mirror's edge catches the garland's colours on the right |
+| 4 | 13–18.5 s | Track right into the mirror; push in on the reflection | Mirror reflecting the coloured cards (no people) | رازِ اول: از اسپاتیفای حرف نمی‌زند. / آینه است؛ از *شما* حرف می‌زند. | Why it works, one: it never talks about Spotify. / It's a mirror. It talks about *you*. | soft glass shimmer | track right along the garland to the card wall |
+| 5 | 18.5–23.5 s | Lateral track along the wall of portrait cards | Rows of 9:16 cards; one lights teal and slides out (overlay) | رازِ دوم: از ۲۰۱۹ قدِ *استوری* ساخته شد. / آماده‌ی پست، با یک لمس. | Two: since 2019 it's shaped like a *story*. / Ready to post in one tap. | clothes-pin clicks | cold blue light spills in from the right |
+| 6 | 23.5–28.5 s | Track into the steel booth; push to the slot | Machine prints one dull grey card, stutters | ۲۰۲۴: خلاصه‌ی صوتی را به *هوش مصنوعی* سپردند. / کاربرها گفتند «ارزان». رشد: کمترینِ پنج سال. | 2024: they handed the audio recap to *AI*. / Users called it cheap. Growth: a five-year low. | machine hum, stutter, dull thunk | the grey card drifts right onto the garland |
+| 7 | 28.5–33 s | Track right along the shelves of look-alike boxes | Identical gift boxes, all plain | اپل، یوتیوب، استراوا، حتی سوپرمارکت‌ها *کپی‌اش* کردند. / قالب را می‌شود کپی کرد؛ آینه را نه. | Apple, YouTube, Strava, even supermarkets *copied* it. / You can copy the format. Not the mirror. | soft taps on boxes | the warm bulb pulls the camera to the table |
+| 8 | 33–40 s | Push in on the warm table: open empty gift box, the blank card | Blank card on the box (two cards of text) | حالا برندِ شما: / اگر مشتری «سالش با شما» را ببیند، *پستش می‌کند؟* | Your brand, then: / if your customers saw their year with you, would they *post* it? | bulb hum, then silence | pull back |
+| 9 | 40–45 s | Pull back and rise until the whole set is a band mid-frame: phone glow left, warm bulb right, the garland joining them | Full set; owner's logo only | برای من بنویسید. | Write to me. | soft hit | — |
+
+Bookend: frame 1 is a burst of cards out of a phone; the last close-up is one blank card waiting for the viewer's own brand; the pull-back shows the garland carrying the cards from the phone to it.
+
+Facts used (all checked 2026-12-11):
+- 635M+ shares in the first 24 h; 225M+ users interacted; "more than the whole 2025 campaign": Forbes Brasil (Spotify data shared with Forbes), 3–4 Dec 2026.
+- 2025 campaign: 300M+ engaged users, 630M+ shares, 56 languages: Spotify Q4 2025 results (newsroom, 10 Feb 2026); Fortune 2–3 Dec 2026.
+- 2025 first day: 200M+ users, 500M+ shares (counts in-app shares, screenshots and downloads): TechCrunch, 4 Dec 2025.
+- 2015 "Spotify Year in Music", more than 5 million unique users; renamed Wrapped 2016: Spotify newsroom, 4 Dec 2024 (decade of Wrapped).
+- 2019 built into the app and modelled on social stories: Wikipedia (citing Swant 2019, Cinjakov 2021); Spotify newsroom 2024 (built into the app in 2019).
+- 2024: AI-generated audio recap, some liked metrics removed, users said inaccurate / felt cheap; engagement growth fell to 10%, weakest in five years; back to 20% in 2025: Fortune, 2 Dec 2026.
+- Copycats: Apple Music Replay, YouTube Music (Wikipedia); Strava and supermarkets (Fortune).
+- Exec: Wrapped is "by far the biggest tailwind we have as a business" (Gustav Gyllenhammar, Fortune) — caption only.
+- "Free advertising" criticism: The Atlantic 2018 ("a masterful coup of free advertising"), The Guardian 2021 — via Wikipedia; on screen it is labelled as my take.

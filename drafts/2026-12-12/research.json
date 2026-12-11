@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-11T17:30Z",
+ "scoring": "README 2026-11-11: trend/virality 25, brand recognition 20, curiosity 15, story 15, freshness 10, lesson 10, verifiability 5. Subjective sub-scores are estimates.",
+ "candidates": [
+  {
+   "id": "c01",
+   "title": "Spotify Wrapped 2026: 635M+ shares in 24 h, more than all of 2025",
+   "topic_type": 2,
+   "publisher": "Forbes Brasil (Spotify data); Fortune; Spotify newsroom",
+   "url": "https://forbes.com.br/forbes-tech/2026/12/spotify-wrapped-atinge-recorde-de-635-milhoes-de-compartilhamentos-em-24-horas/",
+   "event_date": "2026-12-03",
+   "claim": "635M+ shares first 24 h; 225M+ users; 2025 campaign 630M+ shares; 2015 Year in Music 5M+ users; 2024 AI recap, engagement growth 10% (5-yr low), 20% in 2025",
+   "classification": "breaking",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 23,
+    "brand_recognition": 19,
+    "curiosity_surprise": 12,
+    "story_drama": 13,
+    "freshness": 9,
+    "lesson": 10,
+    "verifiability": 5,
+    "total": 91
+   },
+   "note": "Chosen. Virality evidence: Spotify-reported share counts, wide coverage (Forbes, Fortune, Axios, NME, ABC)."
+  },
+  {
+   "id": "c02",
+   "title": "Coca-Cola's 2026 holiday ad goes human ('Enjoy Joy') after two AI years that tested at the top",
+   "topic_type": 1,
+   "publisher": "Creative Bloq; Marketing Dive; The Drum (opinion)",
+   "url": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
+   "event_date": "2026-12-07",
+   "claim": "Top YouTube comments all mention AI; 2024/2025 AI ads scored 5.9 stars (System1, via The Drum); Coke exec: 'one of our top-tested ads in history'",
+   "classification": "emerging",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 18,
+    "brand_recognition": 20,
+    "curiosity_surprise": 13,
+    "story_drama": 13,
+    "freshness": 8,
+    "lesson": 9,
+    "verifiability": 3,
+    "total": 84
+   },
+   "note": "Strong tension (comments vs tests) but the human-vs-AI theme was covered on 12-04, and reports conflict (The Drum, 9 Nov: AI trucks run a third year in the UK). Keep for later."
+  },
+  {
+   "id": "c03",
+   "title": "Pantone Colour of the Year 2027: Aqua Splash",
+   "topic_type": 3,
+   "publisher": "NPR / KPBS; Deseret; Dezeen",
+   "url": "https://www.nprillinois.org/2026-12-01/pantone-waves-in-aqua-splash-as-color-of-the-year-2027",
+   "event_date": "2026-12-01",
+   "claim": "PANTONE 14-4812, fourth blue-green pick; first COTY 1999 (Cerulean); last year's Cloud Dancer called tone-deaf",
+   "classification": "breaking",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 14,
+    "brand_recognition": 15,
+    "curiosity_surprise": 9,
+    "story_drama": 7,
+    "freshness": 9,
+    "lesson": 7,
+    "verifiability": 5,
+    "total": 66
+   },
+   "note": "Low drama; hidden-business angle needs more evidence."
+  },
+  {
+   "id": "c04",
+   "title": "John Lewis 2026 Christmas ad backlash ('20x more dislikes than likes')",
+   "topic_type": 1,
+   "publisher": "Primetimer; Gazette; Reel 360",
+   "url": "https://www.primetimer.com/features/john-lewis-christmas-advert-2026-garners-whopping-20x-more-dislikes-than-likes-as-concept-sparks-online-backlash",
+   "event_date": "2026-11",
+   "claim": "Ad criticised as materialistic; dislike ratio claim",
+   "classification": "emerging",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 15,
+    "brand_recognition": 9,
+    "curiosity_surprise": 9,
+    "story_drama": 11,
+    "freshness": 6,
+    "lesson": 7,
+    "verifiability": 3,
+    "total": 60
+   },
+   "note": "UK-only recognition; ratio figure unverified."
+  },
+  {
+   "id": "c05",
+   "title": "Universal Orlando Harry Potter 'let go' ad",
+   "topic_type": 1,
+   "publisher": "AV Club; LGBTQ Nation",
+   "url": "https://www.avclub.com/harry-potter-world-commercial-viral-jk-rowling-trans-rights",
+   "event_date": "2026-12",
+   "claim": "Ad read as dismissing a boycott",
+   "classification": "emerging",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 16,
+    "brand_recognition": 18,
+    "curiosity_surprise": 9,
+    "story_drama": 12,
+    "freshness": 9,
+    "lesson": 5,
+    "verifiability": 3,
+    "total": 72
+   },
+   "note": "Rejected at brand-fit gate: politically charged, brand-safety risk."
+  },
+  {
+   "id": "c06",
+   "title": "Liberty Mutual 'Liberty Biberty' mascot: mocked, yet 74% linked it to the brand in 3 months",
+   "topic_type": 1,
+   "publisher": "Marketing Dive",
+   "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+   "event_date": "2026-12-08",
+   "claim": "74% recall per CMO; memes and a protest",
+   "classification": "evergreen",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 10,
+    "brand_recognition": 7,
+    "curiosity_surprise": 12,
+    "story_drama": 11,
+    "freshness": 6,
+    "lesson": 9,
+    "verifiability": 4,
+    "total": 59
+   },
+   "note": "US-only brand; internal metric."
+  },
+  {
+   "id": "c07",
+   "title": "Intuit sells Mailchimp to Bending Spoons for under a third of its 2021 price",
+   "topic_type": 3,
+   "publisher": "Marketing Dive",
+   "url": "https://www.marketingdive.com/topic/brand-strategy/",
+   "event_date": "2026-11-23",
+   "claim": "Sale price < 1/3 of 2021 $12B deal",
+   "classification": "emerging",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 8,
+    "brand_recognition": 12,
+    "curiosity_surprise": 10,
+    "story_drama": 9,
+    "freshness": 6,
+    "lesson": 8,
+    "verifiability": 4,
+    "total": 57
+   },
+   "note": "More M&A than branding."
+  },
+  {
+   "id": "c08",
+   "title": "KFC x Dune '12th Spice' collaboration",
+   "topic_type": 2,
+   "publisher": "Marketing Dive",
+   "url": "https://www.marketingdive.com/topic/brand-strategy/",
+   "event_date": "2026-11-30",
+   "claim": "Multichannel tie-in",
+   "classification": "commercial",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 12,
+    "brand_recognition": 18,
+    "curiosity_surprise": 8,
+    "story_drama": 7,
+    "freshness": 7,
+    "lesson": 6,
+    "verifiability": 4,
+    "total": 62
+   },
+   "note": "Commercial tie-in, thin story."
+  },
+  {
+   "id": "c09",
+   "title": "Spotify 20th-anniversary logo backlash (with inauthentic amplification)",
+   "topic_type": 1,
+   "publisher": "Cyabra",
+   "url": "https://cyabra.com/blog/spotifys-logo-change-real-backlash-inauthentic-amplification/",
+   "event_date": "2026-05-14",
+   "claim": "23% of negative profiles inauthentic; 500K interactions peak",
+   "classification": "hidden_gem",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 6,
+    "brand_recognition": 19,
+    "curiosity_surprise": 10,
+    "story_drama": 9,
+    "freshness": 1,
+    "lesson": 7,
+    "verifiability": 4,
+    "total": 56
+   },
+   "note": "Stale; vendor data."
+  },
+  {
+   "id": "c10",
+   "title": "TikTok trend 'Collaborate with every brand that comments' / brands as reply guys",
+   "topic_type": 2,
+   "publisher": "Trendhaus; Modern Retail",
+   "url": "https://trendhaus.ai/tiktok-trends/month/2026-12",
+   "event_date": "2026-12-05",
+   "claim": "Creator invites travel brands to comment",
+   "classification": "emerging",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 13,
+    "brand_recognition": 9,
+    "curiosity_surprise": 9,
+    "story_drama": 8,
+    "freshness": 9,
+    "lesson": 8,
+    "verifiability": 2,
+    "total": 58
+   },
+   "note": "Evidence thin; no named brand outcomes."
+  },
+  {
+   "id": "c11",
+   "title": "Reese's Peanut Butter Tree farm holiday campaign",
+   "topic_type": 2,
+   "publisher": "Marketing Dive",
+   "url": "https://www.marketingdive.com/topic/brand-strategy/",
+   "event_date": "2026-12-03",
+   "claim": "Episodic social + experiential",
+   "classification": "commercial",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 8,
+    "brand_recognition": 15,
+    "curiosity_surprise": 8,
+    "story_drama": 7,
+    "freshness": 8,
+    "lesson": 6,
+    "verifiability": 4,
+    "total": 56
+   },
+   "note": "Bland."
+  },
+  {
+   "id": "c12",
+   "title": "Starbucks Korea 'Tank Day' tumbler posters (Adweek top controversies 2026)",
+   "topic_type": 1,
+   "publisher": "Adweek",
+   "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
+   "event_date": "2026-05",
+   "claim": "Launch posters sparked outrage",
+   "classification": "evergreen",
+   "retrieved_at": "2026-12-11T13:00-17:30Z (approx., this run)",
+   "score_estimate": {
+    "trend_virality": 8,
+    "brand_recognition": 19,
+    "curiosity_surprise": 10,
+    "story_drama": 12,
+    "freshness": 2,
+    "lesson": 7,
+    "verifiability": 3,
+    "total": 61
+   },
+   "note": "Rejected: political/historical sensitivity, stale."
+  }
+ ],
+ "lenses": {
+  "verification_redteam": "c01 numbers are Spotify-reported via Forbes/Spotify newsroom (not independent); 'shares' include screenshots and downloads; 2024 AI drop reported by Fortune as context, not proven cause. c02 has conflicting reports on the 2026 ad. c05/c12 brand-safety.",
+  "audience_psychology": "c01 is a self-recognition moment: the viewer likely posted or saw friends post Wrapped last week; 'you advertised for free' is a wry self-own people forward. Persian viewers without Spotify are caught by 'Not just you'.",
+  "brand_fit": "c01 teaches a usable principle for any business owner (make the customer the star; build it to be shared), fits the teal accent and 'reflective' mood; no political risk."
+ },
+ "gates": {
+  "brand_fit": {
+   "pass": [
+    "c01",
+    "c02",
+    "c03",
+    "c06",
+    "c07",
+    "c08"
+   ],
+   "fail": [
+    "c05",
+    "c12"
+   ]
+  },
+  "story_gate": "c01: tension 'the most-shared ad never stars the brand' + concrete image (a gift box with your own year inside; Wrapped = gift-wrapped)",
+  "interesting_gate": "c01 one line: 'People post Spotify's ad for free because it's a gift with their own name on it.' Payload: 635M shares in a day, 5M (2015) vs 225M in one day, 2024 five-year-low. Not Bland/Random/Confusing.",
+  "repeat_check": "Last 7 days (12-05..12-11): The Ordinary/REI Black Friday, Rudolph/Michelin/Guinness, See's Candies, Aravel, A Diamond Is Forever. No overlap. c02 avoided for overlap with 12-04 (handmade vs AI).",
+  "rotation": "Recent types 3,3,1,3 → type 2 today."
+ },
+ "pick": "c01"
+}
