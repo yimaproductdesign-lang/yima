@@ -1,0 +1,36 @@
+# Storyboard v1 — «پرنده گذرنامه ندارد» / "A bird has no passport" (new euro banknotes, 2026-12-17)
+
+Logline: On Monday, nearly 10 million Europeans helped pick the next euro notes, and Beethoven, Curie and Da Vinci lost to six birds. It isn't new: since 2002 the bridges on euro notes have been imaginary on purpose, because a real bridge belongs to one country. A Dutch town even built them for real. The lesson: a symbol many people must share can't belong to any one of them.
+
+Format: 9:16, ~46 s, ONE continuous camera move over one miniature tabletop set read left to right (set_strip.jpg): a wall of empty gilded frames with a kingfisher → a drafting table under a warm lamp (bridge sketch + open book) → a Dutch canal with seven pastel bridges → the canal becomes one river: mountain spring, waterfall, sandy bank, stork, mud flat, sea with a gannet. Teal = water; one warm light = the lamp.
+
+Emotional arc: surprise (Da Vinci lost to a bird?) → curiosity (the bridges you've held don't exist) → smile (a town built them; the designer wished they'd been "a bit more serious") → understanding (why: nobody's landmark = everyone's) → release (the river runs to the sea) → reflection (whose is your brand's symbol?).
+
+Sound plan: room tone + a single wing flutter on frame 1; pencil scratch and lamp click at the drafting table; footsteps on concrete / bicycle bell at the canal (light laugh beat); water rises from a trickle to a waterfall to waves as the camera travels right (the score swells with the water); a gull/gannet call at the sea; soft hit on the CTA. Mood: reflective. FA reel: music only. EN reel: voice-over.
+
+| # | Time | Camera | On screen (action) | FA line | EN line | Sound | Bridge to next |
+|---|------|--------|--------------------|---------|---------|-------|----------------|
+| 1 | 0–3.5 s | Already moving: slow push + slight rise toward the last empty gilded frame | Wall of empty gilded frames, lit; a kingfisher lands on the edge of the last frame (teal flash) | اروپا می‌توانست داوینچی را روی پولش بگذارد. / مردم یک *پرنده* انتخاب کردند. | Europe could have put Da Vinci on its money. / People picked a *bird*. | wing flutter, room tone | track right along the frames |
+| 2 | 3.5–8 s | Lateral track right along the empty frames | Small brass plates under the empty frames: Beethoven · Curie · Callas · Da Vinci (text only, no faces) | دوشنبه، نزدیک *۱۰ میلیون* رأی: / بتهوون، کوری و داوینچی باختند؛ به شش پرنده. | Monday, nearly *10 million* votes: / Beethoven, Curie and Da Vinci lost. To six birds. | low pulse | the frames end; the lamp's warm light spills in from the right |
+| 3 | 8–13 s | Continue right and down onto the drafting table | Warm lamp, a pencil sketch of an arched bridge | عجیب نیست. پل‌های اسکناسِ یورو از ۲۰۰۲ / *وجود ندارند*. | It's not new. Since 2002, the bridges on euro notes / *don't exist*. | lamp click, pencil scratch | push into the sketch |
+| 4 | 13–19 s | Push in on the sketch and the open book | The pencil line of the bridge; the book open beside it | عمداً. پلِ واقعی مالِ یک کشور است؛ / پلِ خیالی *مالِ همه*. | On purpose. A real bridge belongs to one country. / An imaginary one belongs to *everyone*. | pencil stops | follow the pencil line off the paper to the right, onto the canal |
+| 5 | 19–25 s | Glide right and drop to canal level | Seven small pastel concrete bridges in a row over a canal | بعد یک شهرِ کوچکِ هلندی / هر *هفت پل* را واقعاً ساخت. | Then a small Dutch town / built all *seven*. For real. | footsteps on concrete, bicycle bell | push close to the yellow modern bridge |
+| 6 | 25–29 s | Close on one bridge | The yellow bridge, water moving underneath | طراحِ اسکناس خندید. / فقط گفت کاش *کمی جدی‌تر* ساخته بودند. | The note's designer was amused. / He just wished they'd built them *a bit more seriously*. | light laugh beat (music dips) | the canal water flows right; follow the water |
+| 7 | 29–35 s | Track right with the water, rising past the waterfall and the stork | The canal becomes a river: mountain spring, waterfall, sandy bank, stork over the river | حالا پل‌ها می‌روند و یک *رود* می‌آید: / از کوه تا دریا، شش پرنده روی شش اسکناس. | Now the bridges go and a *river* comes in: / mountain to sea, six birds on six notes. | water swells, wings | arrive at the sea |
+| 8 | 35–40 s | Push in on the waves and the gannet | Sea waves, a gannet diving | چرا پرنده؟ پرنده *گذرنامه* ندارد. / مالِ هیچ کشوری نیست؛ پس مالِ همه است. | Why a bird? A bird has no *passport*. / It's nobody's, so it's everyone's. | wave, gannet call | pull back |
+| 9 | 40–44 s | Long pull-back, rising, the whole set becomes a strip in the middle of the frame | Frames → lamp → bridges → river → sea, all side by side | نمادِ برندِ شما مالِ کیست؟ / مالِ شما، یا مالِ *همه‌ی* مشتری‌هایتان؟ | Whose is your brand's symbol? / Yours, or *everyone* you serve? | music settles | hold |
+| 10 | 44–47 s | Hold on the wide strip; the kingfisher flies left→right across the whole set (bookend) | Logo, CTA, signature | برای من بنویسید. | Write to me. | soft hit | — |
+
+Bookend: opens on a bird landing on an empty frame meant for a famous face; ends with the same bird crossing the whole set, frames to sea.
+
+Facts used (sources):
+- 14 Dec 2026, ECB Governing Council chose "Rivers and birds" (Design H, Atelier Goppel-Toperngpong, Regensburg); nearly 10 million people took part in the survey; the losing "European culture" theme featured Beethoven, Curie, Da Vinci, Callas (Cervantes per To Vima); six birds €5–€200 (wallcreeper, kingfisher, bee-eaters, white stork, avocet, gannet) along a river from a mountain spring to the sea; notes expected in the early 2030s; current notes stay valid. (Euronews 14 Dec; To Vima 14 Dec; bluewin/dpa 14 Dec; Il Foglio 14 Dec; Creative Bloq 16 Dec; Euronext/Reuters 24 Jul shortlist)
+- Design H had the highest approval across the eurozone and in all age groups; a separate representative survey of 21,000 also backed it (Il Foglio 14 Dec; bluewin).
+- Social criticism: birds replacing famous people; AI-made alternatives with Eiffel Tower, Colosseum, Da Vinci posted (Creative Bloq 16 Dec).
+- First-series bridges/windows/gateways are imaginary; "member-state neutral", "country-specific persons or landmarks were not an option" (Euronews 14 Dec; 99% Invisible; Dezeen 2013).
+- Robert Kalina (Austrian National Bank) designed them; chosen 3 Dec 1996 (Wikipedia; Numismatic News). Reportedly his first drafts drew on real bridges from a book and had to be redrawn (Wikipedia; Numismatic News) — not used on screen.
+- Spijkenisse (near Rotterdam): designer Robin Stam built all seven bridges, opened 2011–2013, exact copies in coloured concrete (Dezeen 2013; Euronews Travel 27 Jul 2026).
+- Kalina was amused but wished they had been built "a bit more seriously" (99% Invisible).
+- "A bird has no passport", "nobody's so everyone's" = my reading, labelled as opinion; the ECB's own words: rivers and birds "symbolise freedom and our connection with nature" (Lagarde via bluewin/Il Foglio).
+
+Visual rules: no banknote reproduction (no real or AI-drawn euro notes: reproduction rules of the ECB apply), no ECB/EU logos, no faces of Beethoven/Curie/Da Vinci (names as text on plates only), no real people. Set is AI-generated (Figma, gemini-3.1-flash-image), said in the caption.

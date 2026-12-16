@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-17",
+ "T": {
+  "topic_fa": "اسکناس‌های تازه‌ی یورو: داوینچی به یک پرنده باخت؛ و پل‌هایی که هیچ‌وقت وجود نداشتند",
+  "topic_en": "New euro notes: Da Vinci lost to a bird, and the bridges that were never real",
+  "topic_type": "1 (famous-brand controversy) with a type-3 hidden gem",
+  "pillar": "visual identity: a shared symbol vs a brand symbol",
+  "central_tension_fa": "نمادی که ۲۱ کشور شریکش‌اند نمی‌تواند قهرمانِ یکی‌شان باشد؛ پول باید مالِ همه باشد، ولی برند باید مالِ کسی باشد.",
+  "central_tension_en": "A symbol 21 countries share can't carry any one country's hero; money has to belong to everyone, a brand doesn't.",
+  "working_hook_fa": "۲۱ کشور، یک اسکناس. عکسِ کی برود رویش؟ داوینچی؟ … یک پرنده.",
+  "working_hook_en": "21 countries, one banknote. Whose face? Da Vinci? … A bird.",
+  "one_line_simple_fa": "پولِ اروپا داوینچی را کنار گذاشت و پرنده انتخاب کرد، چون نمادی که ۲۱ کشور شریک‌اند نمی‌تواند مالِ یکی باشد.",
+  "one_line_simple_en": "Europe's money skipped Da Vinci for a bird, because a symbol 21 countries share can't belong to one of them.",
+  "key_sources": [
+   {
+    "url": "https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+    "publisher": "European Central Bank",
+    "date": "2026-12-14",
+    "claim": "Design H 'Rivers and birds' selected by the Governing Council; nearly 10M survey responses + 21,000 representative survey; most positive across the euro area and all age groups; first notes early 2030s; earlier series stay valid"
+   },
+   {
+    "url": "https://euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows",
+    "publisher": "Euronews",
+    "date": "2026-12-14",
+    "claim": "Six birds €5–€200 along a river from mountain spring to sea; current bridges, doorways and windows are imaginary since 2002; 1,241 applications"
+   },
+   {
+    "url": "https://www.tovima.com/finance/ecb-unveils-new-euro-banknote-designs-callas-beethoven-left-out/",
+    "publisher": "To Vima",
+    "date": "2026-12-14",
+    "claim": "Losing culture concept: Callas, Beethoven, Marie Curie, Da Vinci, Cervantes"
+   },
+   {
+    "url": "https://www.creativebloq.com/news/the-new-euro-banknote-designs-are-more-clever-than-you-might-think",
+    "publisher": "Creative Bloq",
+    "date": "2026-12-16",
+    "claim": "Social criticism of birds replacing famous people; AI alternatives with the Eiffel Tower, Colosseum, Da Vinci"
+   },
+   {
+    "url": "https://99percentinvisible.org/article/fact-follows-fiction-real-bridges-based-euro-banknote-artwork/",
+    "publisher": "99% Invisible",
+    "date": "n/a (retrieved 2026-12-16)",
+    "claim": "Robert Kalina designed the 2002 notes; no national favouritism, no country-specific persons or landmarks; Kalina amused but wished the Spijkenisse bridges were built 'a bit more seriously'"
+   },
+   {
+    "url": "https://www.dezeen.com/2013/06/05/the-bridges-of-europe-robin-stam-copied-from-euro-banknotes/amp/",
+    "publisher": "Dezeen",
+    "date": "2013-06-05",
+    "claim": "Robin Stam built all seven bridges in Spijkenisse near Rotterdam, exact copies in dyed concrete"
+   },
+   {
+    "url": "https://en.wikipedia.org/wiki/Robert_Kalina",
+    "publisher": "Wikipedia (+ Numismatic News)",
+    "date": "n/a",
+    "claim": "Kalina's first drafts were based on real bridges from a book and had to be redrawn (used as 'reportedly')"
+   }
+  ],
+  "music_mood": "reflective",
+  "framing_note": "Votes were a public survey before the ECB Governing Council's 14 Dec decision (don't say the vote decided it). Bridges 'aren't real' (designs), not 'don't exist' (they were built in Spijkenisse). Kalina 'amused', not 'laughed'. 'A bird has no passport' = my take. New notes early 2030s; current notes stay valid; reverse sides show EU institution buildings. No banknote images, no faces, no ECB/EU logos; set is AI illustration, say so in caption. Never name the UAE.",
+  "storyboard_url": "https://claude.ai/artifact/KjVwix7dPre3ESu3cbGzZ9",
+  "image_requests": [
+   {
+    "id": "T-a",
+    "description": "تصویرِ رسمیِ طرحِ برنده‌ی اسکناس‌های تازه (ترجیحاً اسکناسِ ۱۰ یورویی با ماهی‌خورک) از صفحه‌ی رسانه‌ای بانک مرکزی اروپا",
+    "page_url": "https://multimedia.ecb.europa.eu/web/ef30724bbfa66e6d/-new-banknote-design-and-unveiling-event/",
+    "image_url": null,
+    "frame": "8 (river) as a framed, credited insert; or 2"
+   },
+   {
+    "id": "T-b",
+    "description": "عکسِ پل‌های واقعیِ ساخته‌شده در اسپایکنیسه (عکسِ اصلیِ مقاله‌ی دیزین)",
+    "page_url": "https://www.dezeen.com/2013/06/05/the-bridges-of-europe-robin-stam-copied-from-euro-banknotes/amp/",
+    "image_url": "https://static-2026.dezeen.com/uploads/2013/06/dezeen_Bridges-of-Europe-by-Robin-Stam_15.jpg",
+    "frame": "6–7"
+   }
+  ]
+ }
+}

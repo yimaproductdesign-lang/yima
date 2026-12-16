@@ -1,0 +1,192 @@
+<title>Bird Passport Storyboard</title>
+<meta name="claude:search" content="A Persian and English storyboard for an Instagram reel shot as one continuous camera move over a miniature diorama. It shows the camera path on the set, nine frames with on-screen lines, camera and sound notes, the emotional arc, red-team scores and sources. Dark screening-room look, like a film director's shot board.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=Inter:wght@400;600&display=swap">
+<style>
+/* Layout: a dark screening room. The set with the camera path is the spine; frames hang under it. Single dark look by choice. */
+:root{
+  --night:#0f1418; --panel:#161d22; --line:#26323a; --ink:#e9edef; --mute:#8fa0a8;
+  --teal:#4f9fb2; --amber:#e3a857;
+  --fa:'Vazirmatn',Tahoma,sans-serif; --en:'Inter',system-ui,sans-serif;
+  color-scheme:dark;
+}
+body{background:var(--night);color:var(--ink);font-family:var(--fa);line-height:1.75;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding-block:28px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+header{display:grid;gap:6px;margin-bottom:22px}
+.kick{font-family:var(--en);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal)}
+h1{font-size:clamp(28px,5vw,46px);font-weight:800;margin:0;line-height:1.25;text-wrap:balance}
+h1 span{font-family:var(--en);font-weight:600;color:var(--mute);font-size:.5em;margin-inline-start:10px}
+.log{font-size:18px;max-width:62ch;margin:4px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;color:var(--mute)}
+.chip b{color:var(--ink);font-weight:600}
+h2{font-size:20px;margin:36px 0 12px;font-weight:800}
+.route{direction:ltr;overflow-x:auto;border:1px solid var(--line);border-radius:6px;background:#0c1013}
+.route .rw{position:relative;width:max(100%,720px);aspect-ratio:1584/672}
+.route img{display:block;width:100%;height:auto;max-width:none}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.cap{font-size:13px;color:var(--mute);margin-top:8px;max-width:80ch}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.arc div{border-top:2px solid var(--line);padding-top:6px;font-size:14px}
+.arc div b{display:block;font-size:12px;color:var(--teal);font-family:var(--en);letter-spacing:.08em}
+.frames{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.f{display:grid;gap:8px;min-width:0;align-content:start}
+.shot{position:relative;aspect-ratio:9/16;max-width:100%;border-radius:8px;overflow:hidden;background:#05080a;border:1px solid var(--line)}
+.shot .bg{position:absolute;inset:0;background-repeat:no-repeat}
+.shot .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,10,.85) 0%,rgba(5,8,10,.4) 36%,rgba(5,8,10,0) 58%)}
+.shot .t{position:absolute;top:7%;inset-inline:7%;font-weight:800;font-size:15px;line-height:1.55;color:#fff;text-wrap:balance}
+.shot .t .s2{display:block;margin-top:6px;font-weight:600;opacity:.92}
+.shot .t em{font-style:normal;background:linear-gradient(transparent 58%,rgba(79,159,178,.75) 58%)}
+.shot .tag{position:absolute;bottom:40px;left:8px;direction:ltr;font:600 10.5px/1 var(--en);color:#fff;background:rgba(0,0,0,.6);border-radius:3px;padding:4px 6px;letter-spacing:.03em}
+.shot .ov{position:absolute;inset-inline:10%;text-align:center;direction:ltr;font:800 15px/1.2 var(--en);color:#fff}
+.shot .ov.tick{top:60%;font-size:20px;color:var(--amber);letter-spacing:.04em;text-shadow:0 0 12px rgba(227,168,87,.7)}
+.shot .ov.logo{top:50%;font-family:var(--fa);font-size:17px;color:#fff;text-shadow:0 0 18px rgba(79,159,178,.9)}
+.shot .n{position:absolute;bottom:8px;right:8px;font:600 12px/1 var(--en);background:var(--amber);color:#1a1206;border-radius:999px;padding:5px 8px}
+.shot .tm{direction:ltr;position:absolute;bottom:8px;left:8px;font:600 11px/1 var(--en);color:#fff;background:rgba(0,0,0,.55);border-radius:999px;padding:5px 8px}
+.d{font-size:13.5px;color:var(--mute);display:grid;gap:3px}
+.d .en{font-family:var(--en);color:var(--ink);direction:ltr;text-align:left;font-size:13px}
+.d b{color:var(--ink);font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;min-width:0}
+.box h3{margin:0 0 8px;font-size:16px}
+.box ul{margin:0;padding-inline-start:18px;font-size:14px}
+.box li{margin-bottom:4px}
+.score{width:100%;border-collapse:collapse;font-family:var(--en);font-size:13px;font-variant-numeric:tabular-nums;direction:ltr}
+.score td,.score th{border-bottom:1px solid var(--line);padding:5px 4px;text-align:left}
+.score th{color:var(--mute);font-weight:600}
+.score .up{color:var(--amber);font-weight:600}
+.ask{margin-top:30px;border:1px solid var(--amber);border-radius:8px;padding:16px 18px;font-size:16px}
+</style>
+
+<div class="wrap" dir="rtl" lang="fa">
+<header>
+  <div class="kick">Storyboard v2.1 · New euro banknotes · 49 s · one take · red team: FIX → FIX (light), fixes applied</div>
+  <h1>پرنده گذرنامه ندارد<span dir="ltr" style="display:inline-block;margin-inline-start:14px">A bird has no passport</span></h1>
+  <p class="log">۲۱ کشور یک پول دارند؛ عکسِ کی رویش برود؟ ۱۴ دسامبر، بعد از نزدیکِ ۱۰ میلیون رأی، بانک مرکزی اروپا طرحِ «رودها و پرنده‌ها» را انتخاب کرد و بتهوون، ماری کوری و داوینچی به شش پرنده باختند. یورو از ۲۰۰۲ همین کار را کرده: پل‌های روی اسکناس‌هایش خیالی‌اند، چون پلِ واقعی مالِ یک کشور است؛ و نزدیکِ روتردام هر هفت پل را واقعاً ساختند. چرخشِ آخر برای صاحب‌کسب‌وکار: پول باید مالِ همه باشد؛ برند نه.</p>
+  <div class="meta">
+    <span class="chip"><b>یک برداشت</b> · برشِ یک صحنه‌ی مینیاتوری از چپ به راست: قاب‌های خالی ← میزِ طراح ← هفت پل ← رود تا دریا</span>
+    <span class="chip"><b>تنش</b> · نمادی که ۲۱ کشور شریک‌اند نمی‌تواند قهرمانِ یکی باشد؛ برند برعکس</span>
+    <span class="chip"><b>ریل فارسی</b> فقط موسیقی · <b>ریل انگلیسی</b> با صدای گوینده · حال‌وهوا: reflective</span>
+    <span class="chip"><b>کاور</b> · «داوینچی باخت. به یک پرنده.» / <bdi dir="ltr">"Da Vinci lost. To a bird."</bdi></span>
+  </div>
+</header>
+
+<h2>مسیر دوربین روی صحنه</h2>
+<div class="route"><div class="rw"><img src="set_strip.jpg" alt="The whole set, left to right: a dark wooden wall with five empty gilded frames and a kingfisher perched in the fourth; a drafting table under a warm brass lamp with a pencil sketch of an arched bridge and an open book; a canal with seven pastel concrete footbridges in different styles; a river with a mountain waterfall, a sandy bank with nest holes, a white stork, a mud flat, and sea waves with a diving gannet."><svg viewBox="0 0 1584 672" preserveAspectRatio="none" id="path"></svg></div></div>
+<p class="cap">خط teal مسیر دوربین است و شماره‌ها مرکزِ هر قاب. شروع تنگ روی ماهی‌خورک در قابِ «داوینچی» (۱)، عقب‌کشیدن روی دیوار، بعد به راست: میزِ طراح زیرِ چراغِ همیشه‌روشن، کتاب، هفت پل، بالا تا آبشار، پایین تا ساحلِ شنی و لک‌لک، دریا و گنت؛ در آخر عقب‌کشیدنِ بلند. تصویر با هوش مصنوعی ساخته شده (۱۵۸۴×۶۷۲؛ پنج عددِ راهنمایی که مدل خودش کشیده بود پاک شد). در ساخت: <b>بزرگ‌نماییِ ۴ برابر الزامی است</b>؛ پلاک‌های برنجی، خطِ مداد، موجِ آب زیرِ پل و درخششِ آخر لایه‌های جدا هستند.</p>
+
+<h2>قوس حسی</h2>
+<div class="arc">
+  <div><b>0–8 s</b>حیرتِ خنده‌دار: داوینچی به یک پرنده باخت</div>
+  <div><b>8–20 s</b>کنجکاوی و طعنه: پل‌ها خیالی‌اند؛ طرح‌های اول زیادی واقعی بودند</div>
+  <div><b>20–29 s</b>لبخند: هر هفت پل را ساختند؛ «کمی جدی‌تر»</div>
+  <div><b>29–37.5 s</b>اصطکاک: رود می‌آید؛ خیلی‌ها برج ایفل می‌خواستند</div>
+  <div><b>37.5–49 s</b>فهم و چرخش: پرنده از مرز رد می‌شود؛ پول مالِ همه، برند نه</div>
+</div>
+
+<h2>قاب‌ها</h2>
+<div class="frames" id="frames"></div>
+
+<h2>ردتیم (بازبین مستقل، دو دور)</h2>
+<div class="cols">
+  <div class="box">
+    <h3>امتیازها</h3>
+    <table class="score"><tr><th></th><th>v1</th><th>v2</th></tr>
+      <tr><td>Hook</td><td>5</td><td class="up">8</td></tr>
+      <tr><td>Retention</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Simplicity</td><td>6</td><td>6</td></tr>
+      <tr><td>Information</td><td>8</td><td class="up">9</td></tr>
+      <tr><td>Soul</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Continuity</td><td>5</td><td class="up">7</td></tr>
+      <tr><td>Accuracy</td><td>6</td><td class="up">8</td></tr>
+      <tr><td>Verdict</td><td>FIX</td><td class="up">FIX (light)</td></tr></table>
+    <p class="cap">دورِ دوم: «با این اصلاح‌ها رد می‌شود». هر ۱۵ اصلاح در v2.1 انجام شده؛ v2.1 دوباره بازبینی نشده. انتظارِ بازبین بعد از اصلاح: سادگی ۸، ماندگاری ۸، پیوستگی ۸، دقت ۹.</p>
+  </div>
+  <div class="box">
+    <h3>چیزهایی که ردتیم عوض کرد</h3>
+    <ul>
+      <li>قلاب: دیوارِ تاریک و پرنده‌ی ریز ← نمای تنگِ پرنده در قابِ «داوینچی»: «۲۱ کشور، یک اسکناس. عکسِ کی برود رویش؟ … یک پرنده.»</li>
+      <li>«عجیب نیست» (افتِ ثانیه‌ی ۸) ← حلقه‌ی باز: «یورو از ۲۰۰۲ یک راز دارد»؛ «وجود ندارند» ← «واقعی نیستند» چون بعد ساخته شدند.</li>
+      <li>روحِ گم‌شده اضافه شد: طرح‌های اولِ کالینا از پل‌های واقعیِ یک کتاب بود (با «ظاهراً»)، و مخالفت: «خیلی‌ها هم خوششان نیامد؛ با هوش مصنوعی برج ایفل گذاشتند».</li>
+      <li>درس عوض شد: «خنثی باش» توصیه‌ی بدی برای برند است ← «پول باید مالِ همه باشد؛ برند نه. برندِ شما مالِ کیست؟»</li>
+      <li>دقت: رأی‌ها پیش از تصمیمِ ۱۴ دسامبر بود؛ «شهرِ کوچک» ← «نزدیکِ روتردام»؛ «خندید» ← «خوشش آمد»؛ «اوایلِ دهه‌ی ۲۰۳۰، اسکناس‌های فعلی معتبر می‌مانند»؛ «گذرنامه ندارد» برچسبِ «به نظرِ من» گرفت.</li>
+      <li>متنِ فارسی از ۳٫۲ به حدودِ ۲٫۶ کلمه در ثانیه رسید؛ صدای انگلیسی از ۱۹۵ به حدودِ ۱۶۵ کلمه در دقیقه.</li>
+      <li>ساخت: «پایین رفتن تا سطحِ کانال» و ورقِ متحرک ممکن نبود ← نزدیک‌شدن روی پلِ زرد و خطِ مداد؛ چراغ همیشه روشن؛ پایان با درخششِ گرم روی پرنده.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>تصمیم‌های من در برابر ردتیم</h3>
+    <ul>
+      <li>«پلِ خیالی مالِ همه» در قابِ ۴ ماند؛ بدون آن «چرا» گفته نمی‌شود.</li>
+      <li>عنوان «گذرنامه» ماند (بازبین «پاسپورت» را اختیاری گذاشت).</li>
+      <li>پلاکِ قابِ پنجم: CERVANTES (منبع: To Vima).</li>
+      <li>جمله‌ی پایانیِ ثابت «برای من بنویسید.» ماند.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="cols" style="margin-top:20px">
+  <div class="box">
+    <h3>منابع</h3>
+    <ul>
+      <li>انتخابِ طرحِ H «رودها و پرنده‌ها»، نزدیکِ ۱۰ میلیون پاسخ و نظرسنجیِ ۲۱ هزار نفری، بیشترین استقبال در همه‌ی گروه‌های سنی، اوایلِ دهه‌ی ۲۰۳۰، اسکناس‌های فعلی معتبر: <a href="https://ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html">ECB</a>، ۱۴ دسامبر ۲۰۲۶</li>
+      <li>شش پرنده از کوه تا دریا، پل‌ها و پنجره‌های فعلی «خیالی»: <a href="https://euronews.com/2026/12/14/ecb-unveils-new-euro-banknotes-featuring-rivers-and-birds-to-replace-bridges-and-windows">Euronews</a>، ۱۴ دسامبر</li>
+      <li>طرحِ فرهنگ با کالاس، بتهوون، ماری کوری، داوینچی و سروانتس: <a href="https://www.tovima.com/finance/ecb-unveils-new-euro-banknote-designs-callas-beethoven-left-out/">To Vima</a>، ۱۴ دسامبر؛ <a href="https://live.euronext.com/en/financial-news/beethoven-or-birds-ecb-unveils-new-banknote-designs">Reuters via Euronext</a>، ۲۴ ژوئیه</li>
+      <li>انتقاد در شبکه‌ها و نسخه‌های هوش مصنوعی با برج ایفل و کولوسئوم: <a href="https://www.creativebloq.com/news/the-new-euro-banknote-designs-are-more-clever-than-you-might-think">Creative Bloq</a>، ۱۶ دسامبر</li>
+      <li>کالینا، بی‌طرفیِ ملی، «کمی جدی‌تر»: <a href="https://99percentinvisible.org/article/fact-follows-fiction-real-bridges-based-euro-banknote-artwork/">99% Invisible</a>؛ ساختِ هفت پل در اسپایکنیسه توسطِ رابین استام: <a href="https://www.dezeen.com/2013/06/05/the-bridges-of-europe-robin-stam-copied-from-euro-banknotes/amp/">Dezeen</a>، ۲۰۱۳؛ <a href="https://euronews.com/travel/2026/07/27/you-can-visit-every-bridge-on-the-back-of-euro-banknotes-and-theyre-all-in-one-town">Euronews Travel</a></li>
+      <li>طرح‌های اولِ کالینا از کتابِ پل‌های واقعی (با «ظاهراً»): <a href="https://en.wikipedia.org/wiki/Robert_Kalina">Wikipedia</a>؛ <a href="https://www.numismaticnews.net/decoding-euro-bank-notes">Numismatic News</a></li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>خط قرمزهای تصویری</h3>
+    <ul>
+      <li>هیچ اسکناسی، واقعی یا ساخته‌ی هوش مصنوعی: نه شکلِ اسکناس، نه رقمِ €، نه شماره‌سریال، نه نوشته‌ی EURO؛ طرحِ واقعیِ H بازسازی نمی‌شود. تصویرِ رسمیِ طرح فقط اگر خودت بفرستی (T-a)، قاب‌دار، با منبع.</li>
+      <li>هیچ چهره‌ای: بتهوون، کوری، داوینچی فقط نام روی پلاک. برج ایفل و کولوسئوم فقط به‌صورتِ واژه، هرگز تصویر.</li>
+      <li>نه لوگوی بانک مرکزی اروپا یا اتحادیه. صحنه با هوش مصنوعی ساخته شده (Figma، gemini-3.1-flash-image)؛ کپشن: «تصویرسازی، نه طرحِ واقعیِ اسکناس». پشتِ اسکناس‌های تازه ساختمان‌های اتحادیه است؛ هرگز ننویس «ساختمانِ واقعی ندارد».</li>
+    </ul>
+  </div>
+</div>
+
+<div class="ask">اگر استوری‌بورد درست است بنویس «تأیید»، اگر نه شماره‌ی قاب و تغییرش را بگو. بدون تأیید، ساخت صبح انجام نمی‌شود.</div>
+</div>
+<script>
+// cx,cy: shot centre in set px; z: zoom (1 = set height fills the frame; 0 = whole set letterboxed)
+const IMG={s:['set_strip.jpg',1584,672]};
+const B=[
+ {t:"0–3.5",cx:325,cy:215,z:3.0,ov:'<div class="ov tick" style="top:62%;font-size:13px;color:#e9d9b0;text-shadow:none">LEONARDO DA VINCI</div>',fa:"۲۱ کشور، یک اسکناس. عکسِ کی برود رویش؟<span class=\"s2\">داوینچی؟ … <em>یک پرنده</em>.</span>",en:"21 countries, one banknote. Whose face? Da Vinci? … A bird.",cam:"از فریم اول در حرکت: نمای تنگِ ماهی‌خورک در قابِ چهارم با پلاکِ «LEONARDO DA VINCI»، نزدیک‌شدنِ آرام؛ نورِ گرم روی قابِ طلایی.",snd:"بال‌زدن، صدای اتاق",tag:""},
+ {t:"3.5–8",cx:215,cy:250,z:1.25,fa:"نزدیکِ <em>۱۰ میلیون</em> رأی؛<span class=\"s2\">بتهوون، ماری کوری و داوینچی به شش پرنده باختند.</span>",en:"Nearly 10 million votes. Beethoven, Curie, Da Vinci: all lost to six birds.",cam:"عقب‌کشیدن و کمی به چپ: هر پنج قاب؛ پلاک‌ها BEETHOVEN · MARIE CURIE · MARIA CALLAS · DA VINCI · CERVANTES (فقط نام).",snd:"پالسِ بم",tag:"ECB · 14 Dec 2026"},
+ {t:"8–12",cx:480,cy:310,z:1.9,fa:"یورو از ۲۰۰۲ یک راز دارد:<span class=\"s2\">پل‌های روی اسکناس‌هایش <em>واقعی نیستند</em>.</span>",en:"Since 2002, the euro's had a secret: its bridges aren't real.",cam:"به راست و پایین تا میزِ طراح؛ چراغ از اول روشن است.",snd:"یک تقِ چراغ، خش‌خشِ مداد",tag:"Euronews"},
+ {t:"12–16",cx:415,cy:335,z:3.0,fa:"عمداً. پلِ واقعی مالِ یک کشور است؛<span class=\"s2\">پلِ خیالی <em>مالِ همه</em>.</span>",en:"On purpose: real bridges belong to one country. Imaginary ones, to everyone.",cam:"نزدیک‌شدن روی طرحِ مدادیِ پل.",snd:"مداد می‌ایستد",tag:"99% Invisible"},
+ {t:"16–20",cx:580,cy:345,z:3.0,fa:"ظاهراً اولین طرح‌های طراح، پل‌های واقعی بودند؛<span class=\"s2\"><em>مجبور شد از نو بکشد</em>.</span>",en:"Reportedly, Robert Kalina's first drafts used real bridges. He had to redraw them.",cam:"لغزیدنِ آرام روی کتابِ باز؛ یک خطِ مداد از صفحه راه می‌افتد و به راست، از روی درخت‌ها، تا کانال می‌رود.",snd:"صدای ورق",tag:"Wikipedia · Numismatic News"},
+ {t:"20–24.5",cx:790,cy:350,z:1.6,fa:"بعد، نزدیکِ روتردام،<span class=\"s2\">هر <em>هفت پل</em> را واقعاً ساختند.</span>",en:"Then, near Rotterdam, all seven got built. For real.",cam:"به راست، بعد پایین و نزدیک روی پلِ زردِ جلو؛ برچسبِ لاتین «Spijkenisse, 2011–2013».",snd:"قدم روی بتن، زنگِ دوچرخه",tag:"Spijkenisse · Dezeen"},
+ {t:"24.5–29",cx:780,cy:455,z:3.0,fa:"طراحِ اسکناس‌ها خوشش آمد؛<span class=\"s2\">فقط گفت کاش «<em>کمی جدی‌تر</em>» ساخته بودند.</span>",en:"Kalina was amused. He just wished they'd been built “a bit more seriously.”",cam:"مکث نزدیک روی پلِ زرد با موجِ آب زیرش (لایه‌ی جدا).",snd:"موسیقی پایین می‌آید (لحظه‌ی خنده)",tag:"99% Invisible"},
+ {t:"29–33",cx:1065,cy:265,z:2.2,ov:'<div class="ov tick" style="top:64%;font-size:12px;color:#e9edef;text-shadow:none;font-family:Vazirmatn,sans-serif">اسکناس‌های فعلی معتبر می‌مانند</div>',fa:"از اوایلِ دهه‌ی ۲۰۳۰:<span class=\"s2\">به‌جای پل، <em>یک رود</em>؛ از کوه تا دریا.</span>",en:"From the early 2030s: no bridges. A river, mountain to sea.",cam:"عبور از خطِ درخت‌ها و بالا تا آبشار (شروعِ مسیرِ S).",snd:"آب بالا می‌آید",tag:"ECB"},
+ {t:"33–37.5",cx:1085,cy:405,z:2.2,fa:"خیلی‌ها هم خوششان نیامد؛<span class=\"s2\">با هوش مصنوعی <em>برج ایفل و کولوسئوم</em> گذاشتند جایش.</span>",en:"Not everyone liked it. People made AI versions with the Eiffel Tower, the Colosseum.",cam:"مستقیم پایین تا ساحلِ شنی با لانه‌ها، بعد به راست تا لک‌لک.",snd:"همهمه زیرِ موسیقی",tag:"Creative Bloq"},
+ {t:"37.5–41.5",cx:1420,cy:440,z:2.6,fa:"به نظرِ من، پرنده <em>گذرنامه</em> ندارد؛<span class=\"s2\">از همه‌ی مرزها رد می‌شود.</span>",en:"My take? A bird has no passport. It crosses every border.",cam:"نزدیک‌شدن به موج‌ها و گنت (قاب کمی به چپ).",snd:"موج، صدای گنت",tag:"نظرِ من"},
+ {t:"41.5–46",cx:792,cy:336,z:0,fa:"پول باید مالِ همه باشد؛ برند نه.<span class=\"s2\">برندِ <em>شما</em> مالِ کیست؟</span>",en:"Money has to belong to everyone. A brand doesn't. So whose is yours?",cam:"عقب‌کشیدنِ بلند با کمی بالا رفتن تا کلِ صحنه نواری وسطِ قاب شود؛ دیوار و میز بالا و پایین گسترش داده می‌شوند.",snd:"موسیقی می‌نشیند",tag:""},
+ {t:"46–49",cx:792,cy:336,z:0,ov:'<div class="ov logo" style="top:72%">بهنود کاویان</div>',fa:"برای من بنویسید.",en:"Write to me.",cam:"مکث روی نوار؛ درخششِ کوتاهِ گرم روی ماهی‌خورک و پلاکش (بستنِ دایره با قاب ۱)؛ لوگو و جمله در نوارِ پایین.",snd:"ضربه‌ی نرم",tag:""}
+];
+const box=document.getElementById('frames');
+B.forEach((b,i)=>{
+  const f=document.createElement('div');f.className='f';
+  f.innerHTML=`<div class="shot"><div class="bg"></div><div class="shade"></div>${b.ov||''}<div class="t">${b.fa}</div>${b.tag?`<span class="tag">${b.tag}</span>`:''}<span class="n">${i+1}</span><span class="tm">${b.t} s</span></div>
+  <div class="d"><div class="en">${b.en}</div><div><b>دوربین:</b> ${b.cam}</div><div><b>صدا:</b> ${b.snd}</div></div>`;
+  box.appendChild(f);
+});
+// camera path on the set
+const svg=document.getElementById('path');
+const pts=B.filter(b=>b.z).map(b=>[b.cx,b.cy]);
+svg.innerHTML=`<polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="#4f9fb2" stroke-width="4" stroke-dasharray="10 8" opacity=".9"/>`+
+ pts.map((p,i)=>`<g><circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#e3a857"/><text x="${p[0]}" y="${p[1]+6}" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="17" fill="#1a1206">${i+1}</text></g>`).join('');
+function place(){
+  document.querySelectorAll('.shot').forEach((s,i)=>{
+    const b=B[i],[src,IW,IH]=IMG.s,W=s.clientWidth,H=s.clientHeight,bg=s.querySelector('.bg');
+    const sc=b.z?H*b.z/IH:W/IW,w=IW*sc,h=IH*sc;
+    let x=W/2-b.cx*sc,y=b.z?H/2-b.cy*sc:H*0.62-h/2;
+    {x=Math.min(0,Math.max(W-w,x));if(b.z)y=Math.min(0,Math.max(H-h,y));}
+    bg.style.backgroundImage=`url(${src})`;bg.style.backgroundSize=`${w}px ${h}px`;bg.style.backgroundPosition=`${x}px ${y}px`;
+  });
+}
+addEventListener('resize',place);addEventListener('load',place);place();
+</script>
